@@ -1,0 +1,15 @@
+Wikis
+=====
+
+My ideal wiki is edited with vim, uses markdown (or something similar, might
+want to checkout the alternatives some time), doesn't store annoying metadata
+(so pages are plain text files), can be hosted in the world so I can see it
+from anywhere, can be edited through the web, and can be hosted internal to
+whatever organization I'm in.
+
+Some links:
+- [markdown flavour](http://github.github.com/github-flavored-markdown/)
+- <http://michaelchelen.net/articles/git-wiki-gollum-smeagol.html>
+
+
+
