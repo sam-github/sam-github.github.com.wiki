@@ -1,0 +1,214 @@
+# Git Notes
+
+When making a new repo, try
+
+    git add .
+
+instead of
+
+    git add *
+
+read man page for git rev-parse
+
+try gitk --all
+
+alias:
+
+dump cat-file -p
+type cat-file -t
+
+git remote prune
+
+git remote show origin
+
+git config
+
+    color.interactive
+    help.autocorrect =3D -1
+
+pull.rebase
+           When true, rebase branches on top of the fetched branch,
+instead of merging the default branch from the default
+           remote when "git pull" is run. See "branch.<name>.rebase"
+
+push.default, looks usefule
+
+
+read all these:
+
+    remote.<name>.*
+
+    status.submodulesummary
+
+    submodule.*
+
+git fetch -p
+
+http://sitaramc.github.com/1-basic-usage/gitk.html
+
+
+## Essential git
+
+Commands you should know how to use:
+
+    git clone URL
+    git fetch
+    git merge
+    git pull
+    git pull --rebase (and why you should usually do it)
+    git checkout PATH (same as svn revert)
+    git checkout -b NEW (new branch from current)
+    git checkout -b NEW EXISTING
+    git push
+    git push -f (unsafe!)
+    git push -f LOCALBRNAME:REMBRANCHNAME
+    git rebase -i
+    git br -d
+    git br -D (unsafe!)
+
+## Git books
+
+- [Peepcode GIT](peepcode-git.pdf): excellent description of git, short, dense, and technical
+- [Pro GIT](http://git-scm.com/book): I skimmed it, it reads more like a more user-friendly
+  form of the man pages, intermixed with a lot of practical advice about specific situations.
+  Probably better as a reference or second resource after reading the Peepcode book.
+  [pdf](pro-git.en.pdf), [epub](pro-git.epub), [mobi](pro-git.en.mobi).
+
+
+## Git branching models
+
+There are no end to the ways in which git can be used, here's two git-based
+work flows.
+
+- [git-flow](http://nvie.com/posts/a-successful-git-branching-model/), a common 
+  model for professional development.
+- [github-flow](http://scottchacon.com/2011/08/31/github-flow.html), the 
+  workflow supported by github, which is simpler, but results in lots of merge commit 
+  messages.
+
+## Git GUIs
+
+- gitg
+- git-cola
+- qgit
+- tig
+
+## Git Submodules
+
+git notes about alternative to submodules:
+
+  http://google-opensource.blogspot.ca/2008/11/gerrit-and-repo-android-source.html
+
+## Importing thirdparty sources into git
+
+### Beep4j
+
+- Use an svn.authors file, there is one [here](), and add any authors you need 
+  to it for the opensource repo (git-svn will complain if unknown committers are
+  present if you use an authors file).
+
+- clone command:
+
+    git svn --authors-file=svn.authors clone --stdlayout https://beep4j.svn.sourceforge.net/svnroot/beep4j upstream-beep4j
+
+- Log file will show the svn commit ID, after the "@" sign:
+
+    git-svn-id: https://beep4j.svn.sourceforge.net/svnroot/beep4j/trunk@95 d7438593-4222-0410-ba80-f9f40b83a4aa
+
+There may be missing commit IDs for svn commits which aren't meaningful in git, 
+such as adding and removing empty directories.
+
+### Pull from both locations
+
+git svn clone can't follow across svn move's within a repository.
+
+You need to git svn clone two repos, first:
+
+    git svn clone svn://svn/wt/some/location git-one
+
+then from the new location after the repo was reorganized
+
+    git svn clone svn://svn/wt/thirdparty/some/location
+
+This give you two wurldtech repos and an upstream source repot, you'll now have 
+to graft them together, using git graft, or cherry-picking.
+
+## Pull from CVS
+
+    git cvsimport -C git-beepy -k -A ~/w/git.authors -v -d:pserver:anonymous@beepy.cvs.sourceforge.net:/cvsroot/beepy beepy
+
+## Strip things from git that shouldn't be public
+
+    git filter-branch -f --prune-empty --tree-filter 'find . -name CVS | xargs rm -rf debian ChangeLog ChangeLog.cvs ChangeLog.svn cvs.patch' HEAD
+
+## Stick development histories together
+
+See <http://newartisans.com/2008/04/diving-into-git/#unique-entry-id-65>
+
+## git log
+
+Use --decorate and --stats.
+
+## git replace
+
+Can be used to graft histories together.
+
+Decent description is at <http://progit.org/2010/03/17/replace.html>, though 
+most of the post is actually about how to split histories apart and manipulate 
+them, useful in itself.
+
+## git mercurial interop
+
+Install hg-git from <http://hg-git.github.com/>
+
+Pull mercurial history:
+
+    hg clone https://bitbucket.org/liamdevine/luasocket_ipv6_lua_51_52 luasocket-hg
+
+Name branch:
+
+    hg branch mercurial-tracking-branch
+    hg update mercurial-tracking-branch
+    hg branch
+
+Create a ~/.hgrc file:
+
+    [extensions]
+    bookmarks =
+    git =
+
+    [ui]
+    username = Sam Roberts <vieuxtech@gmail.com>
+
+cat .hgtags, if it has tags with spaces, remove them, or remot .hgtags, and 
+recommit:
+
+    hg commit
+
+Push to github:
+
+    hg push git+ssh://git@github.com/sam-github/luasocket.git
+
+
+
+Tutorial: <http://mercurial.selenic.com/wiki/GitConcepts>
+
+- add remote to .hg/hgrc
+- hg update <remotename>
+- hg heads
+- hg update <branchname>
+- hg log
+- hg push git+ssh://git@github.com/schacon/hg-git.git
+
+
+http://mercurial.selenic.com/wiki/GitConcepts
+
+    git fetch repo refs/replace/*:refs/replace/*
+
+### Or, using hg-fast-export
+
+clone this: <http://repo.or.cz/w/fast-export.git>
+
+    git clone git://repo.or.cz/fast-export.git hg-fast-export
+
+

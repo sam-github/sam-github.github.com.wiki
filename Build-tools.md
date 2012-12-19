@@ -1,0 +1,34 @@
+Build Tools
+===========
+
+I hate autoconf, and the little I've seen of cmake hasn't made me love it.
+
+Need something better, something that does tiny lua projects, and bigger stuff.
+
+http://www.lugod.org/presentations/autotools/presentation/autotools.pdf
+
+Subject: premake
+
+http://industriousone.com/sample-script
+
+
+## autosetup
+
+ http://msteveb.github.com/autosetup/
+
+
+## mk-configure
+
+Consider using mk-configure as a replacement for autotools.
+
+- <http://sourceforge.net/projects/mk-configure>
+- <https://github.com/cheusov/mk-configure>
+
+It is a portable general purpose build automation system that has
+support for Lua.
+
+You can find simple examples under
+
+    examples/hello_lua{,2,3}
+
+directories on github.
