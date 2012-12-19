@@ -26,6 +26,12 @@ Gollum is looking pretty good right now....
 
 ## Tables
 
+| head | other
+| this | that
+| joe  | boy
+
+
+
 
 |             |          Grouping           |
 |First Header | Second Header | Third Header |
