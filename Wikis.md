@@ -8,7 +8,9 @@ from anywhere, can be edited through the web, and can be hosted internal to
 whatever organization I'm in.
 
 Some links:
-- [markdown flavour](http://github.github.com/github-flavored-markdown/)
+- [github markdown flavour](http://github.github.com/github-flavored-markdown/)
+- [github gollum info](https://github.com/github/gollum)
+
 - <http://michaelchelen.net/articles/git-wiki-gollum-smeagol.html>
 
 
