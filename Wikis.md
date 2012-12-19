@@ -27,14 +27,13 @@ Gollum is looking pretty good right now....
 ## Tables
 
 
-|             |          Grouping           ||
-First Header  | Second Header | Third Header |
- ------------ | :-----------: | -----------: |
-Content       |          *Long Cell*        ||
-Content       |   **Cell**    |         Cell |
+|             |          Grouping           |
+|First Header | Second Header | Third Header |
+|------------ | :-----------: | -----------: |
+|Content       |          *Long Cell*        |
+|Content       |   **Cell**    |         Cell |
+|New section   |     More      |         Data |
+|And more      |            And more          |
 
-New section   |     More      |         Data |
-And more      |            And more          |
-[Prototype table]
 
 
