@@ -22,6 +22,8 @@ Gollum is looking pretty good right now....
 - <https://github.com/minad/olelo>
 - <https://github.com/sr/git-wiki>
 
+gitit - git backed wiki?
+
 
 
 ## Tables
