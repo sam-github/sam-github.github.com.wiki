@@ -13,6 +13,10 @@ Some links:
 
 - <http://michaelchelen.net/articles/git-wiki-gollum-smeagol.html>
 
+- Should redo my [homepage](http://sam-github.github.com/) with Jeckyl,
+  and link it to octetcloud.com, including replacing the wiki I have now.
+
+
 ## Note taking apps
 
 evaluate: Braindump, a "note taking" application
@@ -20,7 +24,6 @@ evaluate: Braindump, a "note taking" application
 http://askubuntu.com/questions/19230/microsoft-onenote-alternative
 
 Karm, lua scriptable task manager
-
 
 
 ## Wikis
@@ -35,6 +38,9 @@ gitit - git backed wiki?
 
 
 ## Tables
+
+Don't work with gollum! This is a problem, we need tables
+
 
 | head | other
 | this | that
