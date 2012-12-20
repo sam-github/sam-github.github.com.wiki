@@ -16,9 +16,16 @@ I'd like to find better:
 
 ## My luadoc
 
-[[luadoc|luadoc.rb]]
+- [my luadoc](https://gist.github.com/4348213)
 
-TODO **push luadoc.rb to a gist**
+
+## Docco
+
+- [Home](https://github.com/jashkenas/docco)
+- <http://jashkenas.github.com/docco/>
+
+Interesting literate programming tool... seems to be implementations
+in several languages, including [lua](http://rgieseke.github.com/locco/)
 
 
 ## ldoc

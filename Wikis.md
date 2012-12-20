@@ -13,6 +13,14 @@ Some links:
 
 - <http://michaelchelen.net/articles/git-wiki-gollum-smeagol.html>
 
+## Note taking apps
+
+evaluate: Braindump, a "note taking" application
+
+http://askubuntu.com/questions/19230/microsoft-onenote-alternative
+
+Karm, lua scriptable task manager
+
 
 
 ## Wikis
