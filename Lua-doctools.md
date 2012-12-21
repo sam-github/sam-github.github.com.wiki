@@ -34,6 +34,14 @@ in several languages, including [lua](http://rgieseke.github.com/locco/)
 - <http://steved-imaginaryreal.blogspot.com/2011/12/documenting-lua.html>
 - <http://stevedonovan.github.com/winapi/api.html>
 
+- "first comment must be a doc comment" - this is silly, the first comment
+  should be the standard copyright statement...
+- <https://github.com/geoffleyland/LDoc>, removes above restriction, should
+  us it instead
+- has tons of issues reported... Steve isn't dealing well with the requests
+- Kind of annoying to use, randomly ignores doc text, needs lots of
+  trial and error.
+
 
 ## restructured text
 
