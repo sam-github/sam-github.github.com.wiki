@@ -35,6 +35,10 @@ lua-TestMore
 - Home: <https://github.com/fperrad/lua-TestMore>
 - Docs: <http://fperrad.github.com/lua-TestMore/testmore.html>
 
+busted
+------
+
+- Home: <http://olivinelabs.com/busted/>
 
 lunit.lua
 ---------
