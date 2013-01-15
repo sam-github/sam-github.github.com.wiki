@@ -7,9 +7,13 @@ Need something better, something that does tiny lua projects, and bigger stuff.
 
 http://www.lugod.org/presentations/autotools/presentation/autotools.pdf
 
-Subject: premake
+## premake
 
-http://industriousone.com/sample-script
+- <http://industriousone.com/sample-script>
+
+## ninja
+
+- <http://martine.github.com/ninja/>
 
 
 ## autosetup
