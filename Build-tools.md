@@ -5,20 +5,38 @@ I hate autoconf, and the little I've seen of cmake hasn't made me love it.
 
 Need something better, something that does tiny lua projects, and bigger stuff.
 
-http://www.lugod.org/presentations/autotools/presentation/autotools.pdf
+
+## autosetup
+
+A TCL interpreter base thingy that does platform tests, and generates
+a build file.  Build file could be in any language (such as gmake, or
+perhaps ninja?).
+
+Looks nice, but not enough specific support for Lua.
+
+- Home: <http://msteveb.github.com/autosetup/>
+- Example Lua Project: <git@github.com:sam-github/udns-lua.git>
+
 
 ## premake
 
 - <http://industriousone.com/sample-script>
 
+
 ## ninja
 
+Fast make replacement, perhaps us
 - <http://martine.github.com/ninja/>
 
 
-## autosetup
+## autotools/libabc
 
- http://msteveb.github.com/autosetup/
+Maybe autotools aren't actually so bad?
+
+I'm skeptical, but at least, that's what the libabc authors say, maybe give it a try.
+
+- libabc: <https://git.kernel.org/?p=linux/kernel/git/kay/libabc.git>
+- tutorial: <http://www.lugod.org/presentations/autotools/presentation/autotools.pdf>
 
 
 ## mk-configure
