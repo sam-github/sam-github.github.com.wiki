@@ -1,4 +1,89 @@
 # Network related reading
 
+- [low latency 
+sockets](http://www.linuxplumbersconf.org/2012/wp-content/uploads/2012/09/2012-lpc-Low-Latency-Sockets-slides-brandeburg.pdf)
+
+
+The race to the lowest latency has sparked user space stacks. Most bypass the
+kernel stack:
+
+Examples include OpenOnload® application acceleration,
+Mellanox Messaging Accelerator (VMA), RoCEE/IBoE,
+RDMA/iWarp, and others [1]
+[1] see notes for links to above products
+
+
+
+
+## Incoming
+
+- netperf
+
 - [Recently-revised IETF I-Ds about IPv6 security](http://seclists.org/fulldisclosure/2013/Jan/135)
+
+ ntar binding, new version of pcap format
+
+ http://www.winpcap.org/ntar/
+
+  Security Assessment of the Internet Protocol version 4
+
+  http://tools.ietf.org/html/draft-ietf-opsec-ip-security-02
+
+
+read - Ensuring data reaches disk
+
+https://lwn.net/Articles/457667/
+
+eventfd/signalfd
+
+epoll, time to learn the linux stuff.
+
+websockets...
+
+http://tools.ietf.org/html/draft-ietf-hybi-thewebsocketprotocol-17
+
+packet generators
+
+ostinato: http://code.google.com/p/ostinato/
+
+mausezahn: https://github.com/uweber/mausezahn
+
+ tcptrace a vortex/swirl connection
+
+
+and ask vortex about my vortex benchmark, also write the benchmarks against zmq.
+
+tcpflow, check against this:
+
+http://queue.acm.org/detail.cfm?id"09336
+
+mine http-parser for swirl api ideas
+
+https://github.com/ry/http-parser
+
+mapreduce
+
+http://labs.google.com/papers/mapreduce.html
+
+
+ read: meet the lockers
+
+http://lwn.net/Articles/453685/#Comments
+
+rest
+
+http://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm
+
+http://readthedocs.org/docs/restful-api-design/en/latest/intro.html
+http://readthedocs.org/docs/restful-api-design/en/latest/scope.html
+
+http://kinderman.net/2010/06/23/approaching-pure-rest-learning-to-love-hateoas
+
+
+linux socket options to access TCP stats, and amount of  buffered data
+
+http://linuxgazette.net/136/pfeiffer.html
+
+man 7 tcp, TCP_INFO and SIOCOUTQ
+
 
