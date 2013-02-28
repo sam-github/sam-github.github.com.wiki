@@ -1,5 +1,5 @@
-Comments on lua unit test frameworks
-====================================
+Comments on lua and C unit test frameworks
+==========================================
 
 Found names of frameworks at <http://lua-users.org/wiki/UnitTesting>.
 
@@ -34,6 +34,15 @@ lua-TestMore
 
 - Home: <https://github.com/fperrad/lua-TestMore>
 - Docs: <http://fperrad.github.com/lua-TestMore/testmore.html>
+
+
+btest
+-----
+
+- Home: <http://www.bro-ids.org/development/README.btest.html>
+
+Tool to run shell-based tests.
+
 
 busted
 ------
