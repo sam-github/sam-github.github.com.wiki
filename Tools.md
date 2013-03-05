@@ -1,5 +1,6 @@
 # Notes on Tools
 
+
 ## Window Managers
 
 ### Awesome
@@ -12,7 +13,27 @@ Try it out, it looks awsome.
 
 Maybe good, too.
 
+
 ## Todo and Project
 
 - <http://taskjuggler.org/>
+
+
+## Libraries
+
+### Crypto
+
+- axTLS <http://sourceforge.net/p/axtls/code/229/tree/>
+
+
+### Option Parsing
+
+- [docopt](http://docopt.org)
+
+
+## Virtualization
+
+- Vagrant
+- Qemu: Light weight replacement for vmware? See qemu-kvm example
+  [here](http://en.opensuse.org/SDB:KIWI_Cookbook_Own_Cloud)
 
