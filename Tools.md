@@ -42,4 +42,9 @@ Maybe good, too.
 
 - [NoSQL DB overviews](http://kkovacs.eu/cassandra-vs-mongodb-vs-couchdb-vs-redis?imm_mid=0a2ec6&cmp=em-velocity-newsletters-vlny-cfp-20130307-direct)
 
+## Protocols
+
+- Parsing using [ragel](http://www.complang.org/ragel/):
+    - mongrel's http parser: <https://github.com/zedshaw/mongrel2/blob/master/src/http11/http11_parser.rl>
+    - generate .rl from abnf: <http://www.2p.cz/en/abnf_gen/>
 
