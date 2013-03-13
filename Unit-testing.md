@@ -49,6 +49,14 @@ busted
 
 - Home: <http://olivinelabs.com/busted/>
 
+Telescope
+---------
+
+- Home: <https://github.com/norman/telescope>
+
+Mongrel2's Tir is using it, give it another look?
+
+
 lunit.lua
 ---------
 

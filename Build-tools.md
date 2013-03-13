@@ -6,6 +6,11 @@ I hate autoconf, and the little I've seen of cmake hasn't made me love it.
 Need something better, something that does tiny lua projects, and bigger stuff.
 
 
+## gnu make
+
+- <http://evbergen.home.xs4all.nl/nonrecursive-make.html>
+- <https://github.com/dmoulding/boilermake>
+
 ## autosetup
 
 A TCL interpreter base thingy that does platform tests, and generates

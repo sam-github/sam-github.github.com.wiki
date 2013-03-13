@@ -12,10 +12,12 @@ Mellanox Messaging Accelerator (VMA), RoCEE/IBoE,
 RDMA/iWarp, and others [1]
 [1] see notes for links to above products
 
-
+http://queue.acm.org/detail.cfm?id=1814327
 
 
 ## Incoming
+
+- <http://www.aosabook.org/en/nginx.html>
 
 - netperf
 

@@ -37,3 +37,9 @@ Maybe good, too.
 - Qemu: Light weight replacement for vmware? See qemu-kvm example
   [here](http://en.opensuse.org/SDB:KIWI_Cookbook_Own_Cloud)
 
+
+## Databases
+
+- [NoSQL DB overviews](http://kkovacs.eu/cassandra-vs-mongodb-vs-couchdb-vs-redis?imm_mid=0a2ec6&cmp=em-velocity-newsletters-vlny-cfp-20130307-direct)
+
+
