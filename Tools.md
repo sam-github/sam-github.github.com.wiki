@@ -48,3 +48,8 @@ Maybe good, too.
     - mongrel's http parser: <https://github.com/zedshaw/mongrel2/blob/master/src/http11/http11_parser.rl>
     - generate .rl from abnf: <http://www.2p.cz/en/abnf_gen/>
 
+## C Data Structures
+
+- sglib: <http://www.xref-tech.com/sglib>
+
+
