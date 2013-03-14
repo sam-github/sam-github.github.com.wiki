@@ -1,4 +1,15 @@
-# Network related reading
+# Reading, one day, when I have time...
+
+
+## Character encoding
+
+- <http://nuclearsquid.com/writings/ruby-1-9-encodings/>
+- <http://yehudakatz.com/2010/05/05/ruby-1-9-encodings-a-primer-and-the-solution-for-rails/>
+- <http://blog.grayproductions.net/articles/ruby_19s_three_default_encodings>
+- <http://blog.grayproductions.net/articles/ruby_19s_string>
+
+
+## Incoming
 
 - [low latency 
 sockets](http://www.linuxplumbersconf.org/2012/wp-content/uploads/2012/09/2012-lpc-Low-Latency-Sockets-slides-brandeburg.pdf)
@@ -14,8 +25,6 @@ RDMA/iWarp, and others [1]
 
 http://queue.acm.org/detail.cfm?id=1814327
 
-
-## Incoming
 
 - <http://www.aosabook.org/en/nginx.html>
 
