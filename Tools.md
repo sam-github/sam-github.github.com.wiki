@@ -1,6 +1,12 @@
 # Notes on Tools
 
 
+## Vim
+
+- [lua-inspect](http://peterodding.com/code/vim/lua-inspect/)
+- [git gutter](https://github.com/airblade/vim-gitgutter)
+
+
 ## Window Managers
 
 ### Awesome
@@ -22,6 +28,7 @@ Alternative approach to tiling.
 
 - <http://taskjuggler.org/>
 
+- make list of txttodo tools to evaluate
 
 ## Libraries
 
