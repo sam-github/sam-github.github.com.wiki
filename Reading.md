@@ -11,6 +11,8 @@
 
 ## Incoming
 
+- <http://gcc.gnu.org/codingconventions.html>
+
 - [low latency 
 sockets](http://www.linuxplumbersconf.org/2012/wp-content/uploads/2012/09/2012-lpc-Low-Latency-Sockets-slides-brandeburg.pdf)
 
