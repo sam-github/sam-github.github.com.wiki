@@ -13,6 +13,10 @@ Try it out, it looks awsome.
 
 Maybe good, too.
 
+### tmux & screen
+
+Alternative approach to tiling.
+
 
 ## Todo and Project
 

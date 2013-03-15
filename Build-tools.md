@@ -11,6 +11,7 @@ Need something better, something that does tiny lua projects, and bigger stuff.
 - <http://evbergen.home.xs4all.nl/nonrecursive-make.html>
 - <https://github.com/dmoulding/boilermake>
 
+
 ## autosetup
 
 A TCL interpreter base thingy that does platform tests, and generates
@@ -30,7 +31,8 @@ Looks nice, but not enough specific support for Lua.
 
 ## ninja
 
-Fast make replacement, perhaps us
+Fast make replacement, perhaps use:
+
 - <http://martine.github.com/ninja/>
 
 
@@ -59,3 +61,4 @@ You can find simple examples under
     examples/hello_lua{,2,3}
 
 directories on github.
+

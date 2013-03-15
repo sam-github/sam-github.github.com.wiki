@@ -28,6 +28,18 @@ RDMA/iWarp, and others [1]
 http://queue.acm.org/detail.cfm?id=1814327
 
 
+Rewrite pack patches for overflow like below:
+
+- <http://www.pixelbeat.org/programming/gcc/integer_overflow.html>
+- <https://lwn.net/Articles/510443/>
+
+
+- [new user-space connection tracking helper infrastructure ](https://lwn.net/Articles/500196/)
+
+
+- can vmslice(2) be used to move from PF PACKET ring buffer, to packet socket?
+
+
 - <http://www.aosabook.org/en/nginx.html>
 
 - netperf
