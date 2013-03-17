@@ -112,3 +112,142 @@ http://linuxgazette.net/136/pfeiffer.html
 man 7 tcp, TCP_INFO and SIOCOUTQ
 
 
+
+Github todo:
+
+- Get luasocket API docs showing up
+- Use github links for libnet versions
+- Change name to octet?
+- Start using my sam@octetcloud.com email address?
+- http://help.github.com/set-your-user-name-email-and-github-token/
+
+
+http://pragprog.com/book/bhtmux/tmux
+
+libnet packages on github:
+
+https://github.com/downloads/rrthomas/luaposix/luaposix-5.1.15.tar.gz
+
+For anyone else trying to release nicely via github (i.e. with
+source/binary distributions, not just git tags), there's a handy
+script to upload releases, but you have to find the recent fork which
+updates it to use the JSON interface, as the official XML-based
+version doesn't work any more:
+
+https://github.com/nmathewson/upload/tree/switch_to_json
+
+Once you've actually got used to all this stuff it's much easier to
+use than LuaForge, which I wish well in its new catalogue-only format.
+
+
+
+# Network related reading
+
+- [Recently-revised IETF I-Ds about IPv6 security](http://seclists.org/fulldisclosure/2013/Jan/135)
+
+Projects:
+
+# Read
+
+- container_of() macro
+- sphinx doc tool
+- Terminator window manager
+- fsnotify
+- fadvise
+- kvm/lxc/openvz - for work?
+- LTTng, v2 + libust (user space tracing)
+- ilog()
+- awesome
+- terminator
+
+# Db
+
+- sql2dot
+- sqlite3: text search
+- tree structure,
+http://dev.mysql.com/tech-resources/articles/hierarchical-data.html
+- map/reduce
+- sqlite3: finish the book
+
+# linux ipc -> in luasocket
+- rs232
+- netlink
+- dbus
+- ipv6+getaddrinfo
+- unix domain (docs)
+
+# web
+
+- django
+- rails
+- sinatra
+- mongrel2/tir
+
+# protocols
+- ipv6/na
+- dhcp and dhcpv6 (trace and read)
+- upnp (libupnp) (in ruby?)
+
+
+# mq
+- beep:
+  - swirl->python/twisted?
+  - benchmark+tcptrace+github
+- zmq
+- amq
+- d-bus -> lua
+
+
+Todo:
+
+- split libnet-lua from libnet, and split others in thirdparty
+
+Kernel tools:
+
+- crash
+- cramfs, best fs source
+- lxr
+- kernel makefiles support cscope/cbrowser: make cscope
+- ketchup
+- git quiltimport
+
+
+Sat2:
+
+- GPIO pins?
+- use mdev
+- module-less?
+- use perf tools (perf/ftrace/lttng) to look at storms
+
+
+Openembedded:
+
+- bitbake adt-installer
+- AUTOREV
+- HOB
+- buildbot: yoto-autobuilder
+
+
+Download LFS material:
+
+LF320
+LF331
+
+Links:
+
+- elinux.org
+
+- C http servers:
+  - libsoup
+
+# ipv6:
+
+- need dns (use ipv4 with AAAA records, use dhcpv6, statically configure)
+- deepspace6.net/docs/ipv6-satatus_page_apps.html
+
+- ipv6 tunneling: 6to4 (can't work behind ipv4 nat), 6in4, teredo (can
+work behind ipv4 nat)
+- ipv6 tunnel providers: tunnelbroker.net, sixxs.net, gogonet.gogo6.com
+- radvd
+- <http://www.linux.com/learn/tutorials/428331-ipv6-crash-course-for-linux>
+- <http://www.linux.com/learn/tutorials/308738-weekend-project-transition-to-ipv6>
