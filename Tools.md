@@ -3,8 +3,27 @@
 
 ## Vim
 
+
+- x [pathogen](https://github.com/tpope/vim-pathogen)
+- x [vim-git](https://github.com/tpope/vim-git.git)
+- x [git gutter](https://github.com/airblade/vim-gitgutter)
+    - need :set number to display it
+    - doesn't update as I change the buffer
+
+- [sensible](https://github.com/tpope/vim-sensible)
+- [markdown](https://github.com/tpope/vim-markdown)
+- [commentary](https://github.com/tpope/vim-commentary)
+- [speeddating](https://github.com/tpope/vim-speeddating)
+- [surround](https://github.com/tpope/vim-surround)
+
+### Clojure
+
+- <https://github.com/tpope/vim-fireplace>
+- <https://github.com/guns/vim-clojure-static>
+
+### Lua
+
 - [lua-inspect](http://peterodding.com/code/vim/lua-inspect/)
-- [git gutter](https://github.com/airblade/vim-gitgutter)
 
 
 ## Window Managers
