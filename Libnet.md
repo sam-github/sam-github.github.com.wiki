@@ -1,11 +1,8 @@
 # libnet TODO
 
-- merge debian-patch-00?
-
-~/w/libnet % git cherry unstable debian-patch-00
-+ ad4783c43694d1141bc0f5df16c95e7a20aaaa4f
-+ 693c656a6370a71c74a57f2abcf8f0411b7dbdca
-
+- Coverity Scan set up to do either nightly or post-commit runs on libnet: http://scan.coverity.com
+- Clang static humiliator?
+- run autoscan, is it helpful?
 - isic: see what the deal is
 - next release: 1.2, remove deprecated functions and macros
 - remove libnet-types.h
