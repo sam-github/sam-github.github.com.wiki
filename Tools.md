@@ -82,4 +82,10 @@ Alternative approach to tiling.
 
 - sglib: <http://www.xref-tech.com/sglib>
 
+## Documentation
+
+### showoff, markdown based slide show
+
+- Example: <https://github.com/kalv/vancouver-ruby-async>
+
 
