@@ -5,6 +5,7 @@
 - Coverity Scan set up to do either nightly or post-commit runs on libnet: <http://scan.coverity.com>
 - Clang static humiliator?
 - run autoscan, is it helpful?
+- libnet ip offset, an empty function nuke it
 - isic: see what the deal is
 - next release: 1.2, remove deprecated functions and macros
 - remove libnet-types.h
