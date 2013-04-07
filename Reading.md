@@ -11,6 +11,9 @@
 
 ## Incoming
 
+- <http://vimeo.com/groups/waza2012/videos/49718712>
+- <http://nick-black.com/dankwiki/index.php/Libtorque>
+
 - <http://gcc.gnu.org/codingconventions.html>
 
 - [low latency 

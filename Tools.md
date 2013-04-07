@@ -47,6 +47,10 @@ Maybe good, too.
 Alternative approach to tiling.
 
 
+## Synchronization
+
+- <http://sparkleshare.org/>
+
 ## Todo and Project
 
 - <http://taskjuggler.org/>
@@ -79,7 +83,7 @@ Alternative approach to tiling.
 ## Protocols
 
 - Parsing using [ragel](http://www.complang.org/ragel/):
-    - mongrel's http parser: <https://github.com/zedshaw/mongrel2/blob/master/src/http11/http11_parser.rl>
+    - mongrel http parser: <https://github.com/zedshaw/mongrel2/blob/master/src/http11/http11_parser.rl>
     - generate .rl from abnf: <http://www.2p.cz/en/abnf_gen/>
 
 ## C Data Structures
