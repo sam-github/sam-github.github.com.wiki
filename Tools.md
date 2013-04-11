@@ -3,6 +3,7 @@
 
 ## Vim
 
+- <http://henry.precheur.org/2008/4/18/Indenting Python with VIM.html>
 
 - x [pathogen](https://github.com/tpope/vim-pathogen)
 - x [vim-git](https://github.com/tpope/vim-git.git)
