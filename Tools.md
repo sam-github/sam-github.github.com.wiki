@@ -30,12 +30,11 @@
 
 - [lua-inspect](http://peterodding.com/code/vim/lua-inspect/)
 
-
 ## Window Managers
 
 ### Awesome
 
-Try it out, it looks awsome.
+Try it out, it looks awesome.
 
 - <https://lwn.net/Articles/467559/>
 
@@ -58,6 +57,15 @@ Alternative approach to tiling.
 
 - make list of txttodo tools to evaluate
 
+## Time Tracking
+
+- gtimelog, looks like a good, simple tool
+    - has an interface into tasks.txt, maybe I can change it so it use todo.txt
+      formatted todo lists
+    - Can append time entries using this script:
+
+         echo "`date "+%F %R"`: $1" >> ~/.gtimelog/timelog.txt
+
 ## Libraries
 
 ### Crypto
@@ -79,8 +87,6 @@ Alternative approach to tiling.
 
 ## Databases
 
-- [NoSQL DB overviews](http://kkovacs.eu/cassandra-vs-mongodb-vs-couchdb-vs-redis?imm_mid=0a2ec6&cmp=em-velocity-newsletters-vlny-cfp-20130307-direct)
-
 ## Protocols
 
 - Parsing using [ragel](http://www.complang.org/ragel/):
@@ -96,5 +102,4 @@ Alternative approach to tiling.
 ### showoff, markdown based slide show
 
 - Example: <https://github.com/kalv/vancouver-ruby-async>
-
 
