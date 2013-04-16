@@ -25,6 +25,9 @@ http://askubuntu.com/questions/19230/microsoft-onenote-alternative
 
 Karm, lua scriptable task manager
 
+## Blogging platforms
+
+- mediagoblin
 
 ## Wikis
 
