@@ -14,6 +14,8 @@
 - [commentary](https://github.com/tpope/vim-commentary)
 - [speeddating](https://github.com/tpope/vim-speeddating)
 - [surround](https://github.com/tpope/vim-surround)
+- [syntastic](https://github.com/scrooloose/syntastic)
+- [jshint](https://github.com/walm/jshint.vim)
 
 ### ctags
 
