@@ -51,7 +51,17 @@ Alternative approach to tiling.
 
 ## Synchronization
 
-- <http://sparkleshare.org/>
+- eval google drive +tools/sync
+- eval drobbox +tools/sync
+- eval sparkleshare +tools/sync
+- eval skydrive +tools/sync
+- eval aerofs.com +ools/sync
+- eval crashplan +tools/sync
+- eval pogoplug +tools/sync
+- eval unison +tools/sync
+- eval oxygencloud +tools/sync
+- eval spideroak +tools/sync
+- eval owncloud +tools/sync
 
 ## Todo and Project
 
@@ -64,9 +74,7 @@ Alternative approach to tiling.
 - gtimelog, looks like a good, simple tool
     - has an interface into tasks.txt, maybe I can change it so it use todo.txt
       formatted todo lists
-    - Can append time entries using this script:
-
-         echo "`date "+%F %R"`: $1" >> ~/.gtimelog/timelog.txt
+    - http://reinout.vanrees.org/weblog/2013/04/17/gtimelog-for-timelogging.html
 
 ## Libraries
 
@@ -82,6 +90,7 @@ Alternative approach to tiling.
 
 ## Virtualization
 
+- [witbits](http://witsbits.com/)
 - Vagrant
 - Qemu: Light weight replacement for vmware? See qemu-kvm example
   [here](http://en.opensuse.org/SDB:KIWI_Cookbook_Own_Cloud)
@@ -104,4 +113,17 @@ Alternative approach to tiling.
 ### showoff, markdown based slide show
 
 - Example: <https://github.com/kalv/vancouver-ruby-async>
+
+## xmind, mind mapping
+
+## irc
+
+- irssi: text irc client
+- auto add channel:
+    /channel add -auto #crunchbang Freenode
+    /save
+    /reload
+- only last channel add seems to get saved, weird
+- join: /join #libuv
+- [some info on logging](http://jorge.fbarr.net/2010/08/10/introduction-to-irssi/)
 

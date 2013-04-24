@@ -11,6 +11,7 @@
 
 ## Incoming
 
+- [fluent interfaces](https://github.com/postwait/node-amqp)
 - <http://vimeo.com/groups/waza2012/videos/49718712>
 - <http://nick-black.com/dankwiki/index.php/Libtorque>
 
