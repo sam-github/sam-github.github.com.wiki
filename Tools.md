@@ -17,6 +17,15 @@
 - [syntastic](https://github.com/scrooloose/syntastic)
 - [jshint](https://github.com/walm/jshint.vim)
 
+- jshint integration
+  - probably syntastic is the way to go:
+    http://www.vim.org/scripts/script.php?script_id=2736
+  - http://stackoverflow.com/questions/473478/vim-jslint
+  - http://vim.wikia.com/wiki/VimTip476
+  - http://jonathan.jsphere.com/post/9163688573/jshint-errors-in-your-vim-quickfix-window
+  - https://gist.github.com/acdha/2855465
+  - https://github.com/sleistner/vim-jshint
+
 ### ctags
 
 - ctags has new options, try them
@@ -78,6 +87,11 @@ Alternative approach to tiling.
 
 ## Libraries
 
+### Node
+
+- [extended asserts](http://chaijs.com/api/assert/)
+- [tap](https://github.com/isaacs/node-tap)
+
 ### Crypto
 
 - axTLS <http://sourceforge.net/p/axtls/code/229/tree/>
@@ -119,11 +133,14 @@ Alternative approach to tiling.
 ## irc
 
 - irssi: text irc client
-- auto add channel:
+  - auto add channel: (only does last, edit config to do this)
     /channel add -auto #crunchbang Freenode
     /save
     /reload
-- only last channel add seems to get saved, weird
-- join: /join #libuv
+- join: /join #irssi, /part or /wc
+- meta-p, -n to go up down in history, but need to use screen on wf to scroll
 - [some info on logging](http://jorge.fbarr.net/2010/08/10/introduction-to-irssi/)
+- <http://blog.garion.org/2011/12/02/irssi-tricks-navigating-around/>
+- <http://quadpoint.org/articles/irssi/>
+
 
