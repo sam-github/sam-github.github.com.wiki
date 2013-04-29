@@ -85,6 +85,12 @@ Alternative approach to tiling.
       formatted todo lists
     - http://reinout.vanrees.org/weblog/2013/04/17/gtimelog-for-timelogging.html
 
+## General
+
+### recoll
+
+- [home](http://www.lesbonscomptes.com/recoll/)
+
 ## Libraries
 
 ### Node
