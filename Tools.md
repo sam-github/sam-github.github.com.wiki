@@ -85,6 +85,11 @@ Alternative approach to tiling.
       formatted todo lists
     - http://reinout.vanrees.org/weblog/2013/04/17/gtimelog-for-timelogging.html
 
+## Markup
+
+- [github flavored](https://help.github.com/articles/github-flavored-markdown)
+- [node.js](marked)
+
 ## General
 
 ### recoll

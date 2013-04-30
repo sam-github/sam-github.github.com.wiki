@@ -4,7 +4,7 @@ Lua Documentation Tools
 I use my own luadoc which has super simple markup, that
 works with both lua, AND with C bindings.
 
-I'd like to find better:
+I would like to find better:
 
 - simple inline markup
 - can generate nice home/doc pages for lua projects
