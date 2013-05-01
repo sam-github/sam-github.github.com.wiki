@@ -4,6 +4,7 @@
 - js exec model details: <http://dmitrysoshnikov.com/ecmascript/javascript-the-core/>
 - <http://www.eriwen.com/javascript/cps-tail-call-elimination/>
 - <http://howtonode.org/>
+- <http://nikhilm.github.io/uvbook/>
 
 - interesting reading: <http://www.futurealoof.com/posts/the-tolerance-of-maturity.html>
 
