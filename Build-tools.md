@@ -12,6 +12,12 @@ Need something better, something that does tiny lua projects, and bigger stuff.
 - <https://github.com/dmoulding/boilermake>
 
 
+## gyp
+
+Used by google chrome, and node.
+
+- [tutorial and example](http://n8.io/converting-a-c-library-to-gyp/)
+
 ## autosetup
 
 A TCL interpreter base thingy that does platform tests, and generates
