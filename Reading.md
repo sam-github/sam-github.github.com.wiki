@@ -9,8 +9,32 @@
 - <http://blog.grayproductions.net/articles/ruby_19s_string>
 
 
+## Watch queue
+
+- 45min, http://www.youtube.com/watch?v=73XNtI0w7jA&feature=player_embedded
+- 30min, http://www.youtube.com/watch?v=2RXprpqRsfc
+
+## Read queue
+
+## Node
+
+- http://www.futurealoof.com/posts/broken-promises.html
+- interesting reading: <http://www.futurealoof.com/posts/the-tolerance-of-maturity.html>
+- <http://inimino.org/~inimino/blog/javascript_semicolons>
+- <http://blog.izs.me/post/2353458699/an-open-letter-to-javascript-leaders-regarding>
+- <http://javascriptweblog.wordpress.com/2011/02/07/truth-equality-and-javascript/>
+- <https://github.com/isaacs/slide-flow-control>
+- js exec model details: <http://dmitrysoshnikov.com/ecmascript/javascript-the-core/>
+- <http://www.eriwen.com/javascript/cps-tail-call-elimination/>
+- <http://howtonode.org/>
+- <http://nikhilm.github.io/uvbook/>
+- http://www.rabbitmq.com/blog/2011/07/08/puka-rethinking-amqp-clients/
+
+
 ## Incoming
 
+- <http://vimdoc.sourceforge.net/cgi-bin/vimfaq2html3.pl>
+- https://github.com/blog/967-github-secrets
 - [fluent interfaces](https://github.com/postwait/node-amqp)
 - <http://vimeo.com/groups/waza2012/videos/49718712>
 - <http://nick-black.com/dankwiki/index.php/Libtorque>
@@ -99,7 +123,7 @@ http://labs.google.com/papers/mapreduce.html
 
 http://lwn.net/Articles/453685/#Comments
 
-rest
+## rest
 
 http://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm
 

@@ -26,6 +26,8 @@
   - https://gist.github.com/acdha/2855465
   - https://github.com/sleistner/vim-jshint
 
+- http://learnvimscriptthehardway.stevelosh.com/chapters/42.html
+
 ### ctags
 
 - ctags has new options, try them
