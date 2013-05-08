@@ -33,3 +33,16 @@ libuv:
 - apache kafka
 - dnode
 
+## 0.12 roadmap
+
+node:
+
+- cluster round robin,
+- http refactor,
+- tls refactor
+
+libuv:
+
+- edge-triggered i/o
+- async file i/o on linux
+- threadpool rework
