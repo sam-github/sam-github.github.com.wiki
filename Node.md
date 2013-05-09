@@ -46,3 +46,10 @@ libuv:
 - edge-triggered i/o
 - async file i/o on linux
 - threadpool rework
+
+## Cluster protocols
+
+- apache kafka
+- beanstalkd
+- dnode
+
