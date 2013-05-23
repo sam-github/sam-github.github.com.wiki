@@ -157,3 +157,8 @@ Alternative approach to tiling.
 - <http://quadpoint.org/articles/irssi/>
 
 
+## CI Tools
+
+- http://codebetter.com/codebetter-ci/
+- <http://about.travis-ci.org/docs/user/getting-started/>
+
