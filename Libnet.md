@@ -1,5 +1,6 @@
 # libnet TODO
 
+- gcc compile farm, can apply
 - pull old libnet archives into history:
   <http://www.filewatcher.com/b/ftp/ftp.gwdg.de/pub/linux/openpkg/openpkg-ftp/sources/DST/libnet-0.html>
 - Coverity Scan set up to do either nightly or post-commit runs on libnet: <http://scan.coverity.com>
