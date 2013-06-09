@@ -35,6 +35,8 @@
 
 - <http://vimdoc.sourceforge.net/cgi-bin/vimfaq2html3.pl>
 - https://github.com/blog/967-github-secrets
+- https://code.google.com/p/kernel/wiki/AIOUserGuide
+- http://www.fsl.cs.sunysb.edu/~vass/linux-aio.txt
 - [fluent interfaces](https://github.com/postwait/node-amqp)
 - <http://vimeo.com/groups/waza2012/videos/49718712>
 - <http://nick-black.com/dankwiki/index.php/Libtorque>
