@@ -11,7 +11,7 @@
 
 ## Watch queue
 
-- 45min, http://www.youtube.com/watch?v=73XNtI0w7jA&feature=player_embedded
+- 57min, http://www.youtube.com/watch?v=XMJZz7O_EO8
 - 30min, http://www.youtube.com/watch?v=2RXprpqRsfc
 
 ## Read queue
@@ -20,8 +20,6 @@
 
 - http://www.futurealoof.com/posts/broken-promises.html
 - interesting reading: <http://www.futurealoof.com/posts/the-tolerance-of-maturity.html>
-- <http://inimino.org/~inimino/blog/javascript_semicolons>
-- <http://blog.izs.me/post/2353458699/an-open-letter-to-javascript-leaders-regarding>
 - <http://javascriptweblog.wordpress.com/2011/02/07/truth-equality-and-javascript/>
 - <https://github.com/isaacs/slide-flow-control>
 - js exec model details: <http://dmitrysoshnikov.com/ecmascript/javascript-the-core/>
@@ -42,20 +40,7 @@
 - <http://nick-black.com/dankwiki/index.php/Libtorque>
 
 - <http://gcc.gnu.org/codingconventions.html>
-
-- [low latency 
-sockets](http://www.linuxplumbersconf.org/2012/wp-content/uploads/2012/09/2012-lpc-Low-Latency-Sockets-slides-brandeburg.pdf)
-
-
-The race to the lowest latency has sparked user space stacks. Most bypass the
-kernel stack:
-
-Examples include OpenOnload® application acceleration,
-Mellanox Messaging Accelerator (VMA), RoCEE/IBoE,
-RDMA/iWarp, and others [1]
-[1] see notes for links to above products
-
-http://queue.acm.org/detail.cfm?id=1814327
+- http://queue.acm.org/detail.cfm?id=1814327
 
 
 Rewrite pack patches for overflow like below:
