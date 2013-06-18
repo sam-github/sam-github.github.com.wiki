@@ -92,6 +92,10 @@ Alternative approach to tiling.
 - [github flavored](https://help.github.com/articles/github-flavored-markdown)
 - [node.js](marked)
 
+## json
+
+- "sed for json": http://stedolan.github.io/jq/
+
 ## General
 
 ### recoll
@@ -162,3 +166,8 @@ Alternative approach to tiling.
 - http://codebetter.com/codebetter-ci/
 - <http://about.travis-ci.org/docs/user/getting-started/>
 
+# Experience binding C into lua
+
+Suggested dub: <http://realmensch.org/story/2012jan24/new-and-improved-lua-bindings>
+
+Looks like its c++ only.
