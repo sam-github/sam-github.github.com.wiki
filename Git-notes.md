@@ -1,12 +1,8 @@
 # Git Notes
 
-When making a new repo, try
+http://mislav.uniqpath.com/2010/07/git-tips/
 
-    git add .
-
-instead of
-
-    git add *
+http://defunkt.io/hub/
 
 read man page for git rev-parse
 
@@ -45,6 +41,37 @@ read all these:
 git fetch -p
 
 http://sitaramc.github.com/1-basic-usage/gitk.html
+
+
+## Repository synchronization
+
+    git clone --bare SRC
+    git push --mirror DST
+
+No!
+
+    git clone --mirror SRC
+    git push --all DST
+
+If I can mirror/bare-fetch from SRC and DST, then I can push --mirror
+ back to DST
+
+## Cherry-picking into a sub-tree
+
+    cd ../libuv
+    git format-patch -1 b38c9c1004993ca4f642629f5af1b7b09bbc6887
+    cd ../node
+    git am --directory=deps/uv < ../libuv/PATCH
+
+
+## Upstream setup
+
+Set upstream (repos that I cannot push to) so that their push URL is
+my repo, 'origin':
+
+    git remote set-url origin git@github.com:dhh/app.git
+    git remote set-url --push origin git@github.com:asymmetric/app.git
+    ... git set master remote = upstream
 
 
 ## Essential git
