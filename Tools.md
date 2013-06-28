@@ -5,9 +5,13 @@
 
 - <http://henry.precheur.org/2008/4/18/Indenting Python with VIM.html>
 
-- x [pathogen](https://github.com/tpope/vim-pathogen)
-- x [vim-git](https://github.com/tpope/vim-git.git)
-- x [git gutter](https://github.com/airblade/vim-gitgutter)
+I use:
+
+- [pathogen](https://github.com/tpope/vim-pathogen)
+- [vim-git](https://github.com/tpope/vim-git.git)
+- [git gutter](https://github.com/airblade/vim-gitgutter)
+
+Todo:
 
 - [sensible](https://github.com/tpope/vim-sensible)
 - [markdown](https://github.com/tpope/vim-markdown)
@@ -34,7 +38,44 @@
 
 	!/usr/bin/ctags --totals -R --fields=+iaS --lua-kinds=+f --extra=+fd
 
+### js
+
+- docs:
+  - json from jsdoc: https://github.com/visionmedia/dox
+  - markdown from dox: https://github.com/codeactual/apidox
+  - html from dox: https://github.com/punkave/dox-foundation
+  - review of a alternatives to dox:
+    - http://dailyjs.com/2011/01/13/framework-part-46/
+    - http://dailyjs.com/2011/01/20/framework-part-47/
+
+
+### Jira/Atlassian/Confluence
+
+- https://github.com/jedi4ever/markdown2confluence, or:
+
+        %s/^#/h1/
+        %s/^# /h1 /
+        %s/^## /h2 /
+        %s/^### /h3 /
+        %s/^#### /h4 /
+        %s/^- /* /
+        %s/^  - /** /
+        %s/\v\[(.*)\]\((.*)\)/[\1|\2]/c
+
+### git
+
+See [[Git]] for usage notes.
+
+- [git-extras](github.com/sam-github/git-extras)
+- [gist tool](http://defunkt.io/gist/)
+
+On trial:
+
+- [multi-repo git](https://github.com/joeyh/mr.git)
+
 ### Clojure
+
+To try:
 
 - <https://github.com/tpope/vim-fireplace>
 - <https://github.com/guns/vim-clojure-static>
@@ -55,9 +96,10 @@ Try it out, it looks awesome.
 
 Maybe good, too.
 
-### tmux & screen
+### tmux
 
-Alternative approach to tiling.
+- http://robots.thoughtbot.com/post/2641409235/a-tmux-crash-course
+- http://robots.thoughtbot.com/post/1479709356/set-your-mouse-free
 
 
 ## Synchronization
