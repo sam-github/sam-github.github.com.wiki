@@ -18,6 +18,7 @@
 
 ## Node
 
+- http://dmitrysoshnikov.com/ecmascript/javascript-the-core/
 - http://www.futurealoof.com/posts/broken-promises.html
 - interesting reading: <http://www.futurealoof.com/posts/the-tolerance-of-maturity.html>
 - <http://javascriptweblog.wordpress.com/2011/02/07/truth-equality-and-javascript/>
@@ -266,3 +267,10 @@ work behind ipv4 nat)
 - radvd
 - <http://www.linux.com/learn/tutorials/428331-ipv6-crash-course-for-linux>
 - <http://www.linux.com/learn/tutorials/308738-weekend-project-transition-to-ipv6>
+
+# Bookmarked
+
+- [startup myths and
+  burnout](http://www.fourhourworkweek.com/blog/2011/06/07/whats-your-start-up-bus-count-7-myths-of-entrepreneurship-and-programming)
+
+
