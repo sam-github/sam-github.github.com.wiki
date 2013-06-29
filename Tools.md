@@ -1,5 +1,31 @@
 # Notes on Tools
 
+## Basic Setup
+
+Private repos are at: <octet@octet.webfactional.com:/home/octet/webapps/git/repos/REPO.git>
+
+- Chrome:
+  - connect to work
+  - mail extension
+  - hangout extension
+- git clone subhelp
+  - link zsh dotfile
+  - link tmux dotfile
+  - link git dotfile
+- change shell to zsh
+- mkdir {w,p,s}
+- install vim-gtk
+  - git clone .vim from dot-vim.git, link .vimrc
+- install gtimelog
+  - git clone .gtimelog from dot-gtimelog.git
+- install txttodo.sh
+  - git clone .todo from dot-todo.git
+
+- XXX get a shared drive setup:
+  - google drive not supported on Linux :-(
+  - sparkleshare is probably what I should use
+  - dropbox is easy
+  - btsync is possible
 
 ## Vim
 
@@ -97,6 +123,10 @@ Try it out, it looks awesome.
 Maybe good, too.
 
 ### tmux
+
+- allowing C-TAB, etc, from xterm...
+  http://stackoverflow.com/questions/15470001/bind-ctrltab-and-ctrlshifttab-in-tmux
+  http://blog.hawkhost.com/2010/06/28/tmux-the-terminal-multiplexer/
 
 - http://robots.thoughtbot.com/post/2641409235/a-tmux-crash-course
 - http://robots.thoughtbot.com/post/1479709356/set-your-mouse-free
