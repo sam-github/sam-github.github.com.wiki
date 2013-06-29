@@ -1,47 +1,21 @@
 # Reading, one day, when I have time...
 
-
-## Character encoding
-
-- <http://nuclearsquid.com/writings/ruby-1-9-encodings/>
-- <http://yehudakatz.com/2010/05/05/ruby-1-9-encodings-a-primer-and-the-solution-for-rails/>
-- <http://blog.grayproductions.net/articles/ruby_19s_three_default_encodings>
-- <http://blog.grayproductions.net/articles/ruby_19s_string>
-
-
 ## Watch queue
 
 - 57min, http://www.youtube.com/watch?v=XMJZz7O_EO8
 - 30min, http://www.youtube.com/watch?v=2RXprpqRsfc
+- <http://vimeo.com/groups/waza2012/videos/49718712>
 
 ## Read queue
 
-## Node
-
-- http://dmitrysoshnikov.com/ecmascript/javascript-the-core/
-- http://www.futurealoof.com/posts/broken-promises.html
-- interesting reading: <http://www.futurealoof.com/posts/the-tolerance-of-maturity.html>
 - <http://javascriptweblog.wordpress.com/2011/02/07/truth-equality-and-javascript/>
-- <https://github.com/isaacs/slide-flow-control>
 - js exec model details: <http://dmitrysoshnikov.com/ecmascript/javascript-the-core/>
-- <http://www.eriwen.com/javascript/cps-tail-call-elimination/>
-- <http://howtonode.org/>
 - <http://nikhilm.github.io/uvbook/>
-- http://www.rabbitmq.com/blog/2011/07/08/puka-rethinking-amqp-clients/
-
-
-## Incoming
-
 - <http://vimdoc.sourceforge.net/cgi-bin/vimfaq2html3.pl>
-- https://github.com/blog/967-github-secrets
 - https://code.google.com/p/kernel/wiki/AIOUserGuide
 - http://www.fsl.cs.sunysb.edu/~vass/linux-aio.txt
 - [fluent interfaces](https://github.com/postwait/node-amqp)
-- <http://vimeo.com/groups/waza2012/videos/49718712>
 - <http://nick-black.com/dankwiki/index.php/Libtorque>
-
-- <http://gcc.gnu.org/codingconventions.html>
-- http://queue.acm.org/detail.cfm?id=1814327
 
 
 Rewrite pack patches for overflow like below:
