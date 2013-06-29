@@ -272,5 +272,3 @@ work behind ipv4 nat)
 
 - [startup myths and
   burnout](http://www.fourhourworkweek.com/blog/2011/06/07/whats-your-start-up-bus-count-7-myths-of-entrepreneurship-and-programming)
-
-
