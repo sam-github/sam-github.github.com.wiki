@@ -1,0 +1,243 @@
+
+raw(7) - socket(PF_INET, SOCK_RAW, <ip protocol number|IPPROTO_RAW>)
+
+For direct access to IP protocol layer, i.e. new IP-based protocols, or ICMP.
+
+header can be included, or not, and any header field can be set with socket options instead of including it.
+
+IPPROTO_RAW can be used if the protocol number is going to be included in the header, but can't be used to receive, it is send-only.
+
+When a packet is received, it is passed to any raw sockets which have been
+bound to its protocol before it is passed to other protocol handlers (e.g.
+kernel protocol modules).
+
+
+
+
+??? - socket(PF_INET, SOCK_PACKET, ...)
+
+PF_PACKET/SOCK_RAW is similar to but not compatible with the obsolete PF_INET/SOCK_PACKET of Linux 2.0.
+
+
+
+packet(7) - socket(PF_PACKET, SOCK_RAW|SOCK_DGRAM, eth protocol number|htons(ETH_P_ALL))
+
+linux 2.2 >=
+
+Raw packet send/receive. Incoming matching packets (including eth_p_all) are passed first to receiver, then to kernel.
+
+RAW includes LL header, DGRAM strips/adds.
+
+Looks like direction of packet can be determined for received packets using sockaddr_ll.sll_pkttype.
+
+Q: Direction is a problem for achilles?
+
+Q: select/poll behaviour?
+
+
+netlink(7) - socket(PF_NETLINK, SOCK_RAW|SOCK_DGRAM, netlink_family)
+
+RAW and DGRAM are identical.
+
+"It is often better to use netlink via libnetlink or libnl than via the low level kernel interface."
+
+
+ftp://ftp.inr.ac.ru/ip-routing/iproute2* for information about libnetlink.
+
+- unreachable!
+
+http://people.suug.ch/~tgr/libnl/ for information about libnl.
+
+- library abstraction around netlink, packages up messages, deals with endpoint ids, headers, etc.
+- also other low-level networking libraries and utilities, including a bandwidth monitor
+
+RFC 3549 "Linux Netlink as an IP Services Protocol"
+
+
+NETLINK_ROUTE Receives routing and link updates and may be used to modify the routing
+tables (both IPv4 and IPv6), IP addresses, link parameters, neighbour setups,
+queueing disciplines, traffic classes and packet classifiers (see rtnetlink(7,3)).
+
+NETLINK_W1 Messages from 1-wire subsystem.
+NETLINK_USERSOCK Reserved for user-mode socket protocols.
+NETLINK_FIREWALL Transport IPv4 packets from netfilter to userspace. Used by ip_queue kernel module.
+- can get either entire packet, or just metadata
+- provide verdict to kernel: accept | drop
+NETLINK_INET_DIAG INET socket monitoring.
+NETLINK_NFLOG Netfilter/iptables ULOG.
+NETLINK_XFRM IPsec.
+NETLINK_SELINUX SELinux event notifications.
+NETLINK_ISCSI  Open-iSCSI.
+NETLINK_AUDIT  Auditing.
+- audit_open(3) describes ifx, but not purpose!
+NETLINK_FIB_LOOKUP  Access to FIB lookup from userspace.
+NETLINK_CONNECTOR Kernel connector.  See Documentation/connector/* in the kernel source for further information.
+NETLINK_NETFILTER  Netfilter subsystem.
+NETLINK_IP6_FW Transport IPv6 packets from netfilter to userspace. Used by ip6_queue kernel module.
+NETLINK_DNRTMSG DECnet routing messages.
+NETLINK_KOBJECT_UEVENT Kernel messages to userspace.
+NETLINK_GENERIC Generic netlink family for simplified netlink usage.
+
+NETLINK_ARPD
+- described in RFC3549, but not in netlink(7), obsolete?
+
+
+netdevice(7) - struct ifreq and ioctl() to configure/query protocol independent interface info
+
+
+pcap(3)
+
+> CONFIG_FILTER
+>	Socket filtering
+>	CONFIG_FILTER
+>	  The Linux Socket Filter is derived from the Berkeley Packet Filter.
+>	  If you say Y here, user-space programs can attach a filter to any
+>	  socket and thereby tell the kernel that it should allow or disallow
+>	  certain types of data to get through the socket. Linux Socket
+>	  Filtering works on all socket types except TCP for now. See the text
+>	  file linux/Documentation/networking/filter.txt for more information.
+
+Q: how are our kernels configured?
+
+pcap_t *pcap_open_live(const char *device, int snaplen, int promisc, int to_ms, char *errbuf)
+- device can be NULL, meaning "cooked" mode on linux
+- to_ms, after packet arrives, wait this much longer after pkt received for more packets
+  to arrive before returning packets to userspace
+
+md.timeout = to_ms
+md.device = strdup(device)
+
+		/*
+		 * Open a socket with protocol family packet. If a device is
+		 * given we try to open it in raw mode otherwise we use
+		 * the cooked interface.
+		 */
+		sock_fd = device ?
+			socket(PF_PACKET, SOCK_RAW, htons(ETH_P_ALL))
+		      : socket(PF_PACKET, SOCK_DGRAM, htons(ETH_P_ALL));
+
+- man page claims raw and dgram are identical, so wtf?
+
+- bind to specific ifx
+	memset(&sll, 0, sizeof(sll));
+	sll.sll_family		= AF_PACKET;
+	sll.sll_ifindex		= ifindex;
+	sll.sll_protocol	= htons(ETH_P_ALL);
+
+	if (bind(fd, (struct sockaddr *) &sll, sizeof(sll)) == -1) {
+
+- set promisc:
+		if (device && promisc) {
+			memset(&mr, 0, sizeof(mr));
+			mr.mr_ifindex = handle->md.ifindex;
+			mr.mr_type    = PACKET_MR_PROMISC;
+			if (setsockopt(sock_fd, SOL_PACKET,
+				PACKET_ADD_MEMBERSHIP, &mr, sizeof(mr)) == -1)
+			{
+- 
+
+		handle->fd 	 = sock_fd;
+
+-
+
+	/*
+	 * "handle->fd" is a socket, so "select()" and "poll()"
+	 * should work on it.
+	 */
+	handle->selectable_fd = handle->fd;
+
+	handle->read_op = pcap_read_linux;
+	handle->inject_op = pcap_inject_linux;
+	handle->setfilter_op = pcap_setfilter_linux;
+	handle->setdirection_op = pcap_setdirection_linux;
+	handle->set_datalink_op = NULL;	/* can't change data link type */
+	handle->getnonblock_op = pcap_getnonblock_fd;
+	handle->setnonblock_op = pcap_setnonblock_fd;
+	handle->stats_op = pcap_stats_linux;
+	handle->close_op = pcap_close_linux;
+
+	return handle;
+}
+
+pcap_setnonblock(pcap_t *p, int nonblock, char *errbuf)
+- see pcap_dispatch()
+
+	fdflags = fcntl(p->fd, F_GETFL, 0);
+	if (nonblock)
+		fdflags |= O_NONBLOCK;
+	else
+		fdflags &= ~O_NONBLOCK;
+	if (fcntl(p->fd, F_SETFL, fdflags) == -1) {
+
+pcap_fileno()
+> returns the file descriptor number from which captured packets are read, if a
+> network device was opened with pcap_open_live(), or -1, if a ''savefile'' was
+> opened with pcap_open_offline().
+
+- same as get_selectable() on linux
+
+pcap_get_selectable_fd()
+> returns, on UNIX, a file descriptor number for a file descriptor on which one
+> can do a select() or poll() to wait for it to be possible to read packets
+> without blocking, if such a descriptor exists, or -1, if no such descriptor
+> exists.
+
+> Note that on most versions of most BSDs (including Mac OS X) select() and
+> poll() do not work correctly on BPF devices; pcap_get_selectable_fd() will
+> return a file descriptor on most of those versions (the exceptions being
+> FreeBSD 4.3 and 4.4), a simple select() or poll() will not return even after
+> a timeout specified in pcap_open_live() expires. To work around this, an
+> application that uses select() or poll() to wait for packets to arrive must
+> put the pcap_t in non-blocking mode, and must arrange that the select() or
+> poll() have a timeout less than or equal to the timeout specified in
+> pcap_open_live(), and must try to read packets after that timeout expires,
+> regardless of whether select() or poll() indicated that the file descriptor
+> for the pcap_t is ready to be read or not. (That workaround will not work in
+> FreeBSD 4.3 and later; however, in FreeBSD 4.6 and later, select() and poll()
+> work correctly on BPF devices, so the workaround isn't necessary, although it
+> does no harm.)
+
+pcap_dispatch(pcap_t *p, int cnt, pcap_handler callback, u_char *user)
+- cnt is max number of packets to return from kernel
+  but for linux only one packet is delivered per-read, so this makes a single call
+  to pcap_read_packet():
+
+	struct sockaddr_ll	from;
+	struct sll_header	*hdrp;
+...
+		fromlen = sizeof(from);
+		packet_len = recvfrom(
+			handle->fd, bp + offset,
+			handle->bufsize - offset, MSG_TRUNC,
+			(struct sockaddr *) &from, &fromlen);
+	} while (packet_len == -1 && errno == EINTR);
+recalls if interrupted by a signal, unless break_loop() was called/set.
+
+if error, then return 0 for EAGAIN, otherwise its a real error
+
+0 can be returned also if packet is filtered in code:
+
+  race conditions between socket() and bind() for PF_PACKET can cause packets for unbound
+  ifx to be received
+
+  also packets can be discarded if they would be received twice (because of loopback)
+  or setdirection() was called, and they are in the wrong direction
+
+... i guess Linux Packet Filter doesn't allow filtering based on direction?
+
+	/* Fill in our own header data */
+
+	if (ioctl(handle->fd, SIOCGSTAMP, &pcap_header.ts) == -1) {
+
+	/* Call the user supplied callback function */
+	callback(userdata, &pcap_header, bp);
+
+	return 1;
+
+pcap_setfilter(pcap_t *p, struct bpf_program *fp)
+- looks like we can filter in-kernel, socket options SOL_SOCKET/SO_(ATTACH|DETACH)_FILTER are listed as undoced
+  in bugs of socket(7)...
+
+	if (setsockopt(handle->fd, SOL_SOCKET, SO_ATTACH_FILTER,
+
+
