@@ -5,6 +5,7 @@
 - 57min, http://www.youtube.com/watch?v=XMJZz7O_EO8
 - 30min, http://www.youtube.com/watch?v=2RXprpqRsfc
 - <http://vimeo.com/groups/waza2012/videos/49718712>
+- <https://othiym23.github.io/nodeconf2013-domains/#/>
 
 ## Read queue
 
