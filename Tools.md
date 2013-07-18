@@ -8,24 +8,45 @@ Private repos are at: <octet@octet.webfactional.com:/home/octet/webapps/git/repo
   - connect to work
   - mail extension
   - hangout extension
+- mkdir ~/.etc, clone my config into it, symlink into it
 - git clone subhelp
   - link zsh dotfile
   - link tmux dotfile
   - link git dotfile
+  - install git-extras
 - change shell to zsh
 - mkdir {w,p,s}
 - install vim-gtk
   - git clone .vim from dot-vim.git, link .vimrc
+    - remember git submodule init/update!
 - install gtimelog
   - git clone .gtimelog from dot-gtimelog.git
 - install txttodo.sh
   - git clone .todo from dot-todo.git
+- install tmux from ppa or src (no zoom on ubuntu)
+- ssh
+  - keygen
+  - install keys on github and webfaction
 
 - XXX get a shared drive setup:
   - google drive not supported on Linux :-(
   - sparkleshare is probably what I should use
   - dropbox is easy
   - btsync is possible
+
+## Keymappings
+
+- caps-lock:
+  - `setxkbmap -option ctrl:nocaps` for
+    [Lubuntu](/etc/xdg/lxsession/Lubuntu/autostart) or
+    [Xubuntu](http://askubuntu.com/questions/149971/how-do-you-swap-or-remap-control-and-caps-lock-keys-in-xubuntu)
+
+- Do a `man synaptics`, it seems many disagreeable mouse pad behaviours are confirurable.
+
+- See xubuntu [mouse docs](http://docs.xfce.org/xfce/xfce4-settings/mouse) for more on touch pad configuration.
+
+## XPS-13 wireless
+
 
 ## Vim
 
