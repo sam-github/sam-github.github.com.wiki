@@ -85,17 +85,6 @@ Todo:
 
 	!/usr/bin/ctags --totals -R --fields=+iaS --lua-kinds=+f --extra=+fd
 
-### js
-
-- docs:
-  - json from jsdoc: https://github.com/visionmedia/dox
-  - markdown from dox: https://github.com/codeactual/apidox
-  - html from dox: https://github.com/punkave/dox-foundation
-  - review of a alternatives to dox:
-    - http://dailyjs.com/2011/01/13/framework-part-46/
-    - http://dailyjs.com/2011/01/20/framework-part-47/
-
-
 ### Jira/Atlassian/Confluence
 
 - https://github.com/jedi4ever/markdown2confluence, or:
