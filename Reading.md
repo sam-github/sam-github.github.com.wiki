@@ -6,9 +6,13 @@
 - 30min, http://www.youtube.com/watch?v=2RXprpqRsfc
 - <http://vimeo.com/groups/waza2012/videos/49718712>
 - <https://othiym23.github.io/nodeconf2013-domains/#/>
+- http://blog.strongloop.com/new-videos-working-with-node-js-and-the-buffer-api/
 
 ## Read queue
 
+- read http://www.amazon.com/Growing-Object-Oriented-Software-Guided-Tests/dp/0321503627
+- http://12devs.co.uk/articles/promises-an-alternative-way-to-approach-asynchronous-javascript/
+- http://blog.strongloop.com/promises-in-node-js-with-q-an-alternative-to-callbacks/
 - <http://javascriptweblog.wordpress.com/2011/02/07/truth-equality-and-javascript/>
 - js exec model details: <http://dmitrysoshnikov.com/ecmascript/javascript-the-core/>
 - <http://nikhilm.github.io/uvbook/>
