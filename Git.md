@@ -69,9 +69,9 @@ If I can mirror/bare-fetch from SRC and DST, then I can push --mirror
 Set upstream (repos that I cannot push to) so that their push URL is
 my repo, 'origin':
 
-    git remote set-url origin git@github.com:dhh/app.git
-    git remote set-url --push origin git@github.com:asymmetric/app.git
-    ... git set master remote = upstream
+    git remote add upstream git@github.com:joyent/node.git
+    git remote set-url --push upstream git@github.com:sam-github/node.git
+    ... by hand, set remote = upstream for branch
 
 
 ## Essential git
