@@ -10,6 +10,7 @@
 
 ## Read queue
 
+- https://gist.github.com/piscisaureus/a0cf88b24b0a40a7bff0
 - read http://www.amazon.com/Growing-Object-Oriented-Software-Guided-Tests/dp/0321503627
 - http://12devs.co.uk/articles/promises-an-alternative-way-to-approach-asynchronous-javascript/
 - http://blog.strongloop.com/promises-in-node-js-with-q-an-alternative-to-callbacks/
