@@ -7,6 +7,7 @@
 - <http://vimeo.com/groups/waza2012/videos/49718712>
 - <https://othiym23.github.io/nodeconf2013-domains/#/>
 - http://blog.strongloop.com/new-videos-working-with-node-js-and-the-buffer-api/
+- http://youtu.be/IuMHaONGAmc, node streams
 
 ## Read queue
 
