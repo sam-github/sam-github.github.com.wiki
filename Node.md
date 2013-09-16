@@ -50,17 +50,38 @@ libuv:
 - threadpool rework
 
 
-[2013-06-26 10:45:41 AM] Ben Noordhuis: process._getActiveHandles() and
-process._getActiveRequests()
-[2013-06-26 10:45:56 AM] Ben Noordhuis: that's for node handle/req wrap objects
-[2013-06-26 10:46:32 AM] Ben Noordhuis: in gdb, you can `call
-uv_print_all_handles(0)` and `call uv_print_active_handles(0)`
-[2013-06-26 10:47:36 AM] Ben Noordhuis: listing handles that 'become ready' is
-not really possible right now, there's not a single list of handles that are
-somehow primed
-[2013-06-26 10:48:02 AM] Ben Noordhuis: i've considered adding that but the
-current approach gives better performance because you can dispatch earlier
-[2013-06-26 10:49:20 AM] Ben Noordhuis: btw, the legenda for
-uv_print_{all,active}_handles is A=active, R=ref'd, I=internal
+## Tips and Tricks
 
+    [2013-06-26 10:45:41 AM] Ben Noordhuis: process._getActiveHandles() and
+    process._getActiveRequests()
+    [2013-06-26 10:45:56 AM] Ben Noordhuis: that's for node handle/req wrap objects
+    [2013-06-26 10:46:32 AM] Ben Noordhuis: in gdb, you can `call
+    uv_print_all_handles(0)` and `call uv_print_active_handles(0)`
+    [2013-06-26 10:47:36 AM] Ben Noordhuis: listing handles that 'become ready' is
+    not really possible right now, there's not a single list of handles that are
+    somehow primed
+    [2013-06-26 10:48:02 AM] Ben Noordhuis: i've considered adding that but the
+    current approach gives better performance because you can dispatch earlier
+    [2013-06-26 10:49:20 AM] Ben Noordhuis: btw, the legenda for
+    uv_print_{all,active}_handles is A=active, R=ref'd, I=internal
+
+
+>> (node) warning: Recursive process.nextTick detected. This will break in
+>> the next version of node. Please use setImmediate for recursive deferral.
+>> RangeError: Maximum call stack size exceeded
+>
+>
+>
+> The weird thing is, courtesy of grep I'm confident that we do not utilize
+> process.nextTick anywhere; neither in our code nor in any modules we use.
+>
+> Any advice on figuring this one out?
+>
+> We're on node v0.10.12
+>
+> Cheers,
+> Jules
+
+You can start node with --trace-deprecation or --throw-deprecation to
+see where the warnings come from.
 
