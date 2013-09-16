@@ -4,15 +4,6 @@ http://mislav.uniqpath.com/2010/07/git-tips/
 
 http://defunkt.io/hub/
 
-read man page for git rev-parse
-
-try gitk --all
-
-alias:
-
-dump cat-file -p
-type cat-file -t
-
 git remote prune
 
 git remote show origin
@@ -27,8 +18,7 @@ pull.rebase
 instead of merging the default branch from the default
            remote when "git pull" is run. See "branch.<name>.rebase"
 
-push.default, looks usefule
-
+push.default, looks useful
 
 read all these:
 
@@ -38,61 +28,6 @@ read all these:
 
     submodule.*
 
-git fetch -p
-
-http://sitaramc.github.com/1-basic-usage/gitk.html
-
-
-## Repository synchronization
-
-    git clone --bare SRC
-    git push --mirror DST
-
-No!
-
-    git clone --mirror SRC
-    git push --all DST
-
-If I can mirror/bare-fetch from SRC and DST, then I can push --mirror
- back to DST
-
-## Cherry-picking into a sub-tree
-
-    cd ../libuv
-    git format-patch -1 b38c9c1004993ca4f642629f5af1b7b09bbc6887
-    cd ../node
-    git am --directory=deps/uv < ../libuv/PATCH
-
-
-## Upstream setup
-
-Set upstream (repos that I cannot push to) so that their push URL is
-my repo, 'origin':
-
-    git remote add upstream git@github.com:joyent/node.git
-    git remote set-url --push upstream git@github.com:sam-github/node.git
-    ... by hand, set remote = upstream for branch
-
-
-## Essential git
-
-Commands you should know how to use:
-
-    git clone URL
-    git fetch
-    git merge
-    git pull
-    git pull --rebase (and why you should usually do it)
-    git checkout PATH (same as svn revert)
-    git checkout -b NEW (new branch from current)
-    git checkout -b NEW EXISTING
-    git push
-    git push -f (unsafe!)
-    git push -f LOCALBRNAME:REMBRANCHNAME
-    git rebase -i
-    git br -d
-    git br -D (unsafe!)
-
 ## Git books
 
 - [Peepcode GIT](peepcode-git.pdf): excellent description of git, short, dense, and technical
@@ -101,6 +36,12 @@ Commands you should know how to use:
   Probably better as a reference or second resource after reading the Peepcode book.
   [pdf](pro-git.en.pdf), [epub](pro-git.epub), [mobi](pro-git.en.mobi).
 
+
+## Git Practices
+
+- [commit messages](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html), mandatory!
+- [pull requests](http://codeinthehole.com/writing/pull-requests-and-other-good-practices-for-teams-using-github/)
+- [when to rebase](http://justinhileman.info/article/changing-history/)
 
 ## Git branching models
 
@@ -113,6 +54,16 @@ work flows.
   workflow supported by github, which is simpler, but results in lots of merge commit 
   messages.
 
+## Github Specifics
+
+### pull requests are all in branches
+
+Fetch stanza in .git/config is:
+    
+    [remote "origin"]
+        # Multiple fetch are OK
+        fetch = +refs/pull/*/head:refs/remotes/origin/pr/*
+
 ## Git GUIs
 
 - gitg
@@ -120,11 +71,52 @@ work flows.
 - qgit
 - tig
 
-## Git Submodules
+## Tips and Tricks
+
+### Gitk
+
+Much of UI is undocumented and obscure, good info [here](http://sitaramc.github.com/1-basic-usage/gitk.html)
+
+### Repository synchronization
+
+    git clone --bare SRC
+    git push --mirror DST
+
+No!
+
+    git clone --mirror SRC
+    git push --all DST
+
+If I can mirror/bare-fetch from SRC and DST, then I can push --mirror
+ back to DST
+
+### Upstream setup
+
+Set upstream (repos that I cannot push to) so that their push URL is
+my repo, 'origin':
+
+    git remote add upstream git@github.com:joyent/node.git
+    git remote set-url --push upstream git@github.com:sam-github/node.git
+    # ?? git branch --set-upstream-to upstream
+
+
+### Log
+
+Use --decorate and --stats.
+
+### Cherry-picking into a sub-tree
+
+    cd ../libuv
+    git format-patch -1 b38c9c1004993ca4f642629f5af1b7b09bbc6887
+    cd ../node
+    git am --directory=deps/uv < ../libuv/PATCH
+
+### Submodules
 
 git notes about alternative to submodules:
 
   http://google-opensource.blogspot.ca/2008/11/gerrit-and-repo-android-source.html
+
 
 ## Importing thirdparty sources into git
 
@@ -171,10 +163,6 @@ to graft them together, using git graft, or cherry-picking.
 ## Stick development histories together
 
 See <http://newartisans.com/2008/04/diving-into-git/#unique-entry-id-65>
-
-## git log
-
-Use --decorate and --stats.
 
 ## git replace
 
@@ -234,7 +222,7 @@ http://mercurial.selenic.com/wiki/GitConcepts
 
 ### Or, using hg-fast-export
 
-clone this: <http://repo.or.cz/w/fast-export.git>
+Clone this: <http://repo.or.cz/w/fast-export.git>
 
     git clone git://repo.or.cz/fast-export.git hg-fast-export
 
