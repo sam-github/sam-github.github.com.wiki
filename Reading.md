@@ -5,9 +5,8 @@
 - 57min, http://www.youtube.com/watch?v=XMJZz7O_EO8
 - 30min, http://www.youtube.com/watch?v=2RXprpqRsfc
 - <http://vimeo.com/groups/waza2012/videos/49718712>
-- <https://othiym23.github.io/nodeconf2013-domains/#/>
 - http://blog.strongloop.com/new-videos-working-with-node-js-and-the-buffer-api/
-- http://youtu.be/IuMHaONGAmc, node streams
+- http://thechangelog.com/rich-hickeys-greatest-hits/
 
 ## Read queue
 
