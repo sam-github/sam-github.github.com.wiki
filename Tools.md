@@ -140,7 +140,7 @@ Maybe good, too.
 
 - http://robots.thoughtbot.com/post/2641409235/a-tmux-crash-course
 - http://robots.thoughtbot.com/post/1479709356/set-your-mouse-free
-
+- session save, http://superuser.com/questions/440015/restore-tmux-session-after-reboot
 
 ## Synchronization
 
