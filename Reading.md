@@ -2,19 +2,29 @@
 
 ## Watch queue
 
+- nvc in tech, http://www.youtube.com/watch?v=PSv7GIX-XQ0
 - http://thechangelog.com/rich-hickeys-greatest-hits/
-- 30min, [rob pike - concurrency is not parallelism](http://vimeo.com/groups/waza2012/videos/49718712)
+- http://www.youtube.com/watch?v=IXIkTrq3Rgg
 
 ## Read queue
 
-- read Ben and Bert's github
+- http://gradvs1.mgateway.com/download/EWDjsMechanics.pdf
+- http://www.joyent.com/blog/walmart-node-js-memory-leak
+- https://speakerdeck.com/anguscroll/es6-uncensored
+- http://lwn.net/Articles/573424/
+- http://tech.pro/tutorial/1367/part-1-backbonejs-deconstructed
+- http://www.joyent.com/developers/node
+- http://bolinfest.com/javascript/misunderstood.html
+- https://github.com/airbnb/javascript
+- asyncwrap docs: https://github.com/trevnorris/node/commit/4866658f7da2644eaea9300f5546d476873a75e5
+- Hoare, CSP paper
+- http://strongloop.com/strongblog/how-to-heap-snapshots/
+- http://www.yosefk.com/blog/parallelism-and-concurrency-need-different-tools.html?utm_source=feedly
 - http://blog.llvm.org/2011/05/what-every-c-programmer-should-know.html
 - http://nodeschool.io/
-- man page for git rev-parse
 - read http://www.amazon.com/Growing-Object-Oriented-Software-Guided-Tests/dp/0321503627
 - http://12devs.co.uk/articles/promises-an-alternative-way-to-approach-asynchronous-javascript/
 - http://blog.strongloop.com/promises-in-node-js-with-q-an-alternative-to-callbacks/
-- <http://javascriptweblog.wordpress.com/2011/02/07/truth-equality-and-javascript/>
 - js exec model details: <http://dmitrysoshnikov.com/ecmascript/javascript-the-core/>
 - <http://vimdoc.sourceforge.net/cgi-bin/vimfaq2html3.pl>
 - https://code.google.com/p/kernel/wiki/AIOUserGuide
@@ -29,7 +39,6 @@ Rewrite pack patches for overflow like below:
 - can vmslice(2) be used to move from PF PACKET ring buffer, to packet socket?
 - <http://www.aosabook.org/en/nginx.html>
 - netperf
-- [Recently-revised IETF I-Ds about IPv6 security](http://seclists.org/fulldisclosure/2013/Jan/135)
 
 - ntar binding, new version of pcap format, http://www.winpcap.org/ntar/
 
