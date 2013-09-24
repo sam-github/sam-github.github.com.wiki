@@ -71,6 +71,8 @@ libuv:
 > Cheers,
 > Jules
 
+`--trace-gc`: https://github.com/joyent/node/issues/6258
+
 You can start node with --trace-deprecation or --throw-deprecation to
 see where the warnings come from.
 
