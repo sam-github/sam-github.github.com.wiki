@@ -1,24 +1,6 @@
 # Git Notes
 
-http://mislav.uniqpath.com/2010/07/git-tips/
-
-http://defunkt.io/hub/
-
-git remote prune
-
-git remote show origin
-
-git config
-
-    color.interactive
-    help.autocorrect =3D -1
-
-pull.rebase
-           When true, rebase branches on top of the fetched branch,
-instead of merging the default branch from the default
-           remote when "git pull" is run. See "branch.<name>.rebase"
-
-push.default, looks useful
+## Incoming
 
 read all these:
 
@@ -64,6 +46,15 @@ Fetch stanza in .git/config is:
         # Multiple fetch are OK
         fetch = +refs/pull/*/head:refs/remotes/origin/pr/*
 
+### hub
+
+- http://defunkt.io/hub/
+
+### API
+
+- http://developer.github.com/v3/repos/
+- http://stackoverflow.com/questions/18210429/get-all-open-pull-requests-from-an-organisation-using-the-github-api-ruby-gem
+
 ## Git GUIs
 
 - gitg
@@ -72,6 +63,19 @@ Fetch stanza in .git/config is:
 - tig
 
 ## Tips and Tricks
+
+- [name-rev](http://mislav.uniqpath.com/2010/07/git-tips/) and `branch
+  --contains`
+
+### Merging repositories
+
+Links:
+
+- addon command: [git subtree](http://apenwarr.ca/log/?m=200904#30)
+- subtree merges:
+  - http://nuclearsquid.com/writings/subtree-merging-and-you/
+  - http://stackoverflow.com/questions/13040958/merge-two-git-repositories-without-breaking-file-history/14470212#14470212
+  - http://stackoverflow.com/questions/1425892/how-do-you-merge-two-git-repositories
 
 ### Gitk
 
