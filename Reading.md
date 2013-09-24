@@ -2,14 +2,14 @@
 
 ## Watch queue
 
-- 57min, http://www.youtube.com/watch?v=XMJZz7O_EO8
-- 30min, http://www.youtube.com/watch?v=2RXprpqRsfc
-- <http://vimeo.com/groups/waza2012/videos/49718712>
-- http://blog.strongloop.com/new-videos-working-with-node-js-and-the-buffer-api/
 - http://thechangelog.com/rich-hickeys-greatest-hits/
+- 30min, [rob pike - concurrency is not parallelism](http://vimeo.com/groups/waza2012/videos/49718712)
 
 ## Read queue
 
+- read Ben and Bert's github
+- http://blog.llvm.org/2011/05/what-every-c-programmer-should-know.html
+- http://nodeschool.io/
 - man page for git rev-parse
 - read http://www.amazon.com/Growing-Object-Oriented-Software-Guided-Tests/dp/0321503627
 - http://12devs.co.uk/articles/promises-an-alternative-way-to-approach-asynchronous-javascript/
