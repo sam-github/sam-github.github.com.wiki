@@ -13,27 +13,16 @@
 - [nodemanual](http://nodemanual.org/latest/)
 - [example addon](https://github.com/rvagg/node-addon-examples)
 
-
-## 0.12 roadmap
-
-node:
-
-- cluster round robin,
-- http refactor,
-- tls refactor
-
-libuv:
-
-- edge-triggered i/o
-- async file i/o on linux
-- threadpool rework
-
-
 ## Modules
 
 - sinon
 - async to step
 
+## Release Engineering
+
+Dav Glass (@davglass) has a talk at NodeConf.EU about the build & CI & deployment process they have at Yahoo:
+
+  http://www.slideshare.net/davglass/node-confeu
 
 ## 0.12 roadmap
 
