@@ -1,5 +1,7 @@
 # Git Notes
 
+http://chimera.labs.oreilly.com/books/1230000000561/ch06.html#refrep
+
 ## Incoming
 
 read all these:
@@ -30,13 +32,25 @@ read all these:
 There are no end to the ways in which git can be used, here's two git-based
 work flows.
 
+- [overview](https://www.atlassian.com/git/workflows#!workflow-forking) of svn-like,
+  feature-branch, and git-flow
 - [git-flow](http://nvie.com/posts/a-successful-git-branching-model/), a common 
-  model for professional development.
+  model for professional development, more description [here](http://datasift.github.io/gitflow/),
+  with particular focus on good practices, and using github and some cli helpers to
+  implement it.
 - [github-flow](http://scottchacon.com/2011/08/31/github-flow.html), the 
   workflow supported by github, which is simpler, but results in lots of merge commit 
-  messages.
+  messages, and always merges to master.
+  - [cli](https://github.com/github-flow/github-flow) for gh flow... note it supports
+    rebasing feature branches off of master, `git hub-feature update`.
+
 
 ## Github Specifics
+
+- Manipulating the repo purely in the [browser](https://github.com/blog/1557-github-flow-in-the-browser),
+  useful for things like doc changes.
+
+- [search syntax](https://help.github.com/articles/searching-issues#commenter)
 
 ### pull requests are all in branches
 
@@ -66,6 +80,11 @@ Fetch stanza in .git/config is:
 
 - [name-rev](http://mislav.uniqpath.com/2010/07/git-tips/) and `branch
   --contains`
+
+### Prompt
+
+- currently using the one from git.git/extras/
+- zsh, could try this one https://github.com/olivierverdier/zsh-git-prompt
 
 ### Merging repositories
 
@@ -229,5 +248,4 @@ http://mercurial.selenic.com/wiki/GitConcepts
 Clone this: <http://repo.or.cz/w/fast-export.git>
 
     git clone git://repo.or.cz/fast-export.git hg-fast-export
-
 
