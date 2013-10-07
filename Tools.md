@@ -145,7 +145,25 @@ Maybe good, too.
 ## Synchronization
 
 - eval google drive +tools/sync
-- eval drobbox +tools/sync
+  - slow to sync
+  - only google docs
+  - can't have multiple accounts (use with work, use for home, use with friend)
+  - no linux support
+
+- eval dropbox +tools/sync
+  - fast syncing
+  - can sync with multiple sources
+  - one auth token... once you are logged in, you see all your dropboxes, so
+    no priv seperation by computer
+
+- eval bittorrent sync
+  - good for very large data, because p2p
+  - good security
+  - good priv seperation
+  - no storage in cloud... so only backup if you sync to some other location
+  - can be slow
+
+- eval https://spideroak.com/
 - eval sparkleshare +tools/sync
 - eval skydrive +tools/sync
 - eval aerofs.com +ools/sync
@@ -220,6 +238,7 @@ Maybe good, too.
 ## C Data Structures
 
 - sglib: <http://www.xref-tech.com/sglib>
+- libnih
 
 ## Documentation
 
@@ -231,16 +250,26 @@ Maybe good, too.
 
 ## irc
 
-- irssi: text irc client
+- weechat, text irc client merely bad, not horrible
+  - to join, use "/join CHANNEL", to auto-rejoin, modify `irc.conf: freenode.autojoin = "..."`, and call /sfilter
+    - XXX no way to make the above better?
+  - stop join/quit:
+    - <http://www.weechat.org/files/doc/stable/weechat_user.en.html#irc_smart_filter_join_part_quit>
+    - <http://www.weechat.org/files/doc/stable/weechat_user.en.html#notify_levels>
+    - alias.conf: sfilter, my alias for above
+  - `/window splitv`: horizontal split
+  - `/window b3`: go to window with buffer 3
+
+- irssi: text irc client, horrible ancient thing, avoid
   - auto add channel: (only does last, edit config to do this)
     /channel add -auto #crunchbang Freenode
     /save
     /reload
-- join: /join #irssi, /part or /wc
-- meta-p, -n to go up down in history, but need to use screen on wf to scroll
-- [some info on logging](http://jorge.fbarr.net/2010/08/10/introduction-to-irssi/)
-- <http://blog.garion.org/2011/12/02/irssi-tricks-navigating-around/>
-- <http://quadpoint.org/articles/irssi/>
+  - join: /join #irssi, /part or /wc
+  - meta-p, -n to go up down in history, but need to use screen on wf to scroll
+  - [some info on logging](http://jorge.fbarr.net/2010/08/10/introduction-to-irssi/)
+  - <http://blog.garion.org/2011/12/02/irssi-tricks-navigating-around/>
+  - <http://quadpoint.org/articles/irssi/>
 
 
 ## CI Tools
