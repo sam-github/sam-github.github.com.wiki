@@ -76,3 +76,8 @@ libuv:
 You can start node with --trace-deprecation or --throw-deprecation to
 see where the warnings come from.
 
+- How to do above from inside mocha? Can be set in env?
+
+Forgot to mention, you can get a reasonable approximation of non-idle
+time by passing -j or --js to the tick processor.  That filters out
+samples that aren't accountable to JS land.
