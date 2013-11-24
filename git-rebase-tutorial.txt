@@ -1,0 +1,52 @@
+1. show node history, then libnet history, then slc and strong-agent
+- rebased commits
+- merge commit of 1
+- merge commit of branch
+
+pros/cons of merge commits, pretty vs. attributed (Ben, node)
+
+2. what is rebase
+- "changing base of branch"
+- analogy to svn up
+- analogy to mailing patches, which must apply cleanly to tip of dev
+
+3. simplest use, a "pre-merge"
+- example: slc, merge all the sr-sln-xxx into master-v1
+- example: slc, merge after rebasing all the sr-sln-xxx into master-v2
+- example: slc, fast-forward after rebasing all the sr-sln-xxx into master-v3
+
+github clean merges, and how rebase can make them clean
+
+4. features from features
+- example: sr-sln-XXX and sr-sln-217
+- rebase sr-sln-XXX onto master
+- show dup history
+- merge to master
+- merge sr-sln-217 to master => ouch!
+- reset, try again after rebasing sr-sln-217 onto master
+
+That was too easy...
+
+5. rebase a feature onto some other place, leaving unwanted history behind
+- example: sr-sln-217 onto sr-sln-481
+
+6. rebase with conflicts
+
+Didn't have time to simulate an example, but its pretty much the same as for a
+merge.  Follow the on-screen prompts. Simulate at end if interest.
+
+NOTE: git rebase --abort
+
+7. refactoring history with rebase -i
+- example: sr-sln-XXX
+- reorder: package.json, jshint, symlink
+- squash and reword: ...
+- edit and split Simplify
+
+Note: this can make your code better, or worse!
+Note: reviewing a PR that has partial changes in each commit is hard...
+
+8. PRs and "fix!"
+- example: do some stuff to sr-sln-XXX
+
+Discussion...
