@@ -1,0 +1,82 @@
+MacBook Pro:
+
+2.3GHz i7
+256G SSD
+1440x900, 15"
+8G DDR3 RAM
+battery life... I get 6+ hours 
+
+# http://www.dell.com/Learn/us/en/555/campaigns/xps-linux-laptop?c=us&l=en&s=biz
+
+$1549, looks good, I'm a bit concerned about the 13" vs. 15", but its got higher res than
+the MBP, so maybe its ok. Also, I can use monitors at work.
+
+1920x1080, 13"
+8G RAM
+47WHR battery, ?
+256G SSD
+
+
+# https://www.system76.com/laptops/
+
+$1748, for below, plus:
+- 240GB SSD
+- ubuntu 13.04
+- 8G DDR3 (12G is +$49)
+
+17.3" 1080p Full High Definition LED Backlit Display (1920 x 1080)
+3rd Generation Intel Core i7 CPU's
+nVidia Geforce GTX 670MX or Geforce GTX 680M
+204 pin Dual Channel DDR3 @ 1600 MHz
+2 x 2.5" 9mm Removable SATA II/III
+Multitouch with two finger scrolling
+Gigabit LAN (10/100/1000), WiFi
+Intel Centrino 802.11 bgn
+SD Card Reader, HDMI 1.4a, Display Port 1.2, Ethernet, eSata USB 2.0 Combo Port, 4 x USB 3.0 (1 powered), 1 x USB 2.0, 
+Headphone Jack, Microphone Jack, Line In Jack, S/PDIF Output
+Built-In 2.0 MP High Resolution Camera
+Kensington® Lock, Fingerprint Reader for Biometric Login
+8 Cell Lithium-Ion Battery Pack  
+Full Range AC-in 100~240V, 50~60Hz, 90W AC Adapter, DC output 19V, 4.74A
+16.5" x 11.54" x 1.55~1.96" (WxDxH)
+8.60 lbs. (3.90 kg.)
+
+
+# http://zareason.com/shop/Verix-530.html
+
+$1576
+
+A 15.6" with an available Intel Core i7 CPU and Nvidia GTX 650M 2GB dedicated graphics
+
+Battery life: provides up to 3:30 hours!!!
+
+Selected options:
+
+Linux Version:	Ubuntu 13.04
+Ivy Bridge Processor:	i7-3630QM 2.4-3.4 GHz, 4 cores, 8 threads
+Laptop Memory:	8 GB DDR3-1600
+Video Card:	Nvidia GT 650M 2GB(included)
+Laptop HD:	240 GB Intel SSD
+Optical Drive:	CD-RW / DVD-RW (included)
+WiFi #ZWF:	Intel® Centrino® Wireless-N
+1st Battery:	6-cell (included)
+2nd Battery:	---
+AC Adapters:	1 (included)
+Card Reader:	MMC/SD/MS (included)
+Bluetooth:	(included)
+Webcam:	1.3 megapixels (included)
+Super Key:	Ubuntu logo
+
+
+# http://zareason.com/shop/Strata-7330.html
+
+Like above, but twice the battery life, and cheaper:
+
+http://zareason.com/shop/Strata-7330.html
+
+
+# http://www.lenovo.com/products/us/laptop/thinkpad/w-series/w530/
+
+Hm. Looks OK, I'm tiring out.
+
+
