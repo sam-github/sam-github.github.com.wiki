@@ -12,6 +12,9 @@
 
 - [nodemanual](http://nodemanual.org/latest/)
 - [example addon](https://github.com/rvagg/node-addon-examples)
+- JS:
+    - <http://tech.pro/tutorial/1669/21-javascript-parts-i-struggle-to-remember->
+- http://www.slideshare.net/MattSergeant/rails2-node
 
 ## Modules
 
@@ -23,6 +26,8 @@
 Dav Glass (@davglass) has a talk at NodeConf.EU about the build & CI & deployment process they have at Yahoo:
 
   http://www.slideshare.net/davglass/node-confeu
+
+common deploy strategy is node behind nginx... does this help?  https://github.com/phusion/passenger/wiki/Node.js
 
 ## 0.12 roadmap
 
