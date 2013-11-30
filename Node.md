@@ -46,6 +46,8 @@ libuv:
 
 ## Tips and Tricks
 
+http://www.joyent.com/blog/walmart-node-js-memory-leak
+
     [2013-06-26 10:45:41 AM] Ben Noordhuis: process._getActiveHandles() and
     process._getActiveRequests()
     [2013-06-26 10:45:56 AM] Ben Noordhuis: that's for node handle/req wrap objects
