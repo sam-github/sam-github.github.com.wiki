@@ -2,7 +2,6 @@
 
 ## Watch queue
 
-- nvc in tech, http://www.youtube.com/watch?v=PSv7GIX-XQ0
 - http://thechangelog.com/rich-hickeys-greatest-hits/
 - http://www.youtube.com/watch?v=IXIkTrq3Rgg
 
