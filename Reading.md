@@ -8,7 +8,6 @@
 ## Read queue
 
 - http://gradvs1.mgateway.com/download/EWDjsMechanics.pdf
-- http://www.joyent.com/blog/walmart-node-js-memory-leak
 - https://speakerdeck.com/anguscroll/es6-uncensored
 - http://lwn.net/Articles/573424/
 - http://tech.pro/tutorial/1367/part-1-backbonejs-deconstructed
