@@ -7,6 +7,7 @@
 
 ## Read queue
 
+- http://www.funnyant.com/choosing-javascript-mvc-framework/
 - http://gradvs1.mgateway.com/download/EWDjsMechanics.pdf
 - http://lwn.net/Articles/573424/
 - http://tech.pro/tutorial/1367/part-1-backbonejs-deconstructed
