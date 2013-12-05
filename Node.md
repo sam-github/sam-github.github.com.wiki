@@ -43,6 +43,35 @@ libuv:
 - async file i/o on linux
 - threadpool rework
 
+## App servers
+
+Kraken-js
+The framework that started it all. This is the glue that holds everything
+together. Kraken-js is built on top of the tried and true Express webapp
+framework, and further streamlines it. It gives you a clean webapp structure
+that will induce developers to write neat, well organized code. When used in
+combination with the other modules, it makes it easy to set up robust
+applications.
+To make things even easier for adopters, we are also providing a Yeoman
+generator for Kraken apps. By simply typing `yo kraken` you will have a
+ready-to-run basic application.
+- http://www.nearform.com/nodecrunch/?p=109#.Un0VSReJB-M
+
+Yeoman, Bower, Grunt
+
+Kappa
+
+One of the main challenges faced by the enterprise, is the need to deploy
+private modules in an efficient manner. Existing solutions often entail
+replicating the public npm registry in its entirety, in order to deploy a few
+packages privately. Kappa is a smart npm proxy that allows public and private
+npm packages to be fetched from the right place. This means that companies can
+have a private npm server that only holds their modules. When a project
+requires either private or public modules, Kappa will transparently deliver
+them. In addition it will soon support licensing checks, blacklisting,
+statistics, and more!
+
+
 
 ## Tips and Tricks
 
