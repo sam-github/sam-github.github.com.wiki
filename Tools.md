@@ -240,6 +240,10 @@ Maybe good, too.
 - sglib: <http://www.xref-tech.com/sglib>
 - libnih
 
+## Networking
+
+- http://libtins.github.io/
+
 ## Documentation
 
 ### showoff, markdown based slide show
