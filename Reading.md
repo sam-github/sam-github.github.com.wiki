@@ -8,6 +8,36 @@
 ## Read queue
 
 - http://www.funnyant.com/choosing-javascript-mvc-framework/
+- https://github.com/heroku/heroku-buildpack-nodejs/tree/diet#about-this-refactor
+- http://flippinawesome.org/2013/11/25/fun-with-javascript-native-array-functions/
+- http://pragprog.com/book/jwnode/node-js-the-right-way
+- https://www.openshift.com/blogs/day-27-restify-build-correct-rest-web-services-in-nodejs,
+  compare to loopback
+- http://howtonode.org/
+- https://github.com/rwaldron/idiomatic.js
+
+Look up:
+  - AnyPresence
+  - Kony
+  - Feedhenry
+  - MDAP
+  - feedhenry
+  - appcelerator
+  - highspeedscalability.com
+  - DNA
+  - expensify
+  - MEAP: "discuss", antenna?
+  - BACN: backbone, angular, cordova, these are ?
+  - appc, jquery-mobile, "appcenta", 
+  - parse, convey, "stackma"?
+  - mike-fellows: what was jquery proprietary alternative he thinks was great?
+  - appcelerator, coco-fish, 
+  - any-presence
+  - ATG
+  - cony
+  - worklight
+  - BLE, bluetooth .... ?
+  - futurestack, is what?
 - http://gradvs1.mgateway.com/download/EWDjsMechanics.pdf
 - http://lwn.net/Articles/573424/
 - http://tech.pro/tutorial/1367/part-1-backbonejs-deconstructed
