@@ -85,6 +85,10 @@ Todo:
 
 	!/usr/bin/ctags --totals -R --fields=+iaS --lua-kinds=+f --extra=+fd
 
+### Password Vaults
+
+- http://sourceforge.net/projects/passwordsafe/
+
 ### Jira/Atlassian/Confluence
 
 - https://github.com/jedi4ever/markdown2confluence, or:
