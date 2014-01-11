@@ -7,6 +7,12 @@
 
 ## Read queue
 
+- http://jlongster.com/Stop-Writing-JavaScript-Compilers--Make-Macros-Instead
+- http://blog.fusioncharts.com/2013/12/jsdoc-vs-yuidoc-vs-doxx-vs-docco-choosing-a-javascript-documentation-generator/
+- http://blog.rivaliq.com/develop-double-time-node-plus-streamline/
+- http://lwn.net/Articles/576489/
+- http://blog.carbonfive.com/2013/12/01/hanging-up-on-callbacks-generators-in-ecmascript-6
+- https://gist.github.com/trevnorris/7712539
 - http://www.funnyant.com/choosing-javascript-mvc-framework/
 - https://github.com/heroku/heroku-buildpack-nodejs/tree/diet#about-this-refactor
 - http://flippinawesome.org/2013/11/25/fun-with-javascript-native-array-functions/
