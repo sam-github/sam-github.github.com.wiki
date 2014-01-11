@@ -14,7 +14,6 @@
 - https://www.openshift.com/blogs/day-27-restify-build-correct-rest-web-services-in-nodejs,
   compare to loopback
 - http://howtonode.org/
-- https://github.com/rwaldron/idiomatic.js
 
 Look up:
   - AnyPresence
