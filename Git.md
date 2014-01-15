@@ -52,6 +52,8 @@ work flows.
 
 - [search syntax](https://help.github.com/articles/searching-issues#commenter)
 
+- http://oli.jp/2011/github-pages-workflow/
+
 ### pull requests are all in branches
 
 Fetch stanza in .git/config is:
