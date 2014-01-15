@@ -95,17 +95,10 @@ http://www.joyent.com/blog/walmart-node-js-memory-leak
 >> the next version of node. Please use setImmediate for recursive deferral.
 >> RangeError: Maximum call stack size exceeded
 >
->
->
 > The weird thing is, courtesy of grep I'm confident that we do not utilize
 > process.nextTick anywhere; neither in our code nor in any modules we use.
 >
 > Any advice on figuring this one out?
->
-> We're on node v0.10.12
->
-> Cheers,
-> Jules
 
 `--trace-gc`: https://github.com/joyent/node/issues/6258
 
@@ -117,3 +110,24 @@ see where the warnings come from.
 Forgot to mention, you can get a reasonable approximation of non-idle
 time by passing -j or --js to the tick processor.  That filters out
 samples that aren't accountable to JS land.
+
+https://gist.github.com/trevnorris/7712539
+
+```
+If you've installed node from nodejs.org installer, how do you get the d8 tick processor? do you have to download src, and build? if you build, won't the
+addresses be different, so an existing v8.log won't be processable?
+indeed, I'm not seeing it failing now too
+octetcloud: npm install -g tick-processor
+octetcloud: what indutny said
+octetcloud: btw, try #nodejs channel for this ;)
+octetcloud: you can build from deps/v8
+tick-processor module will fail if running stuff on master
+tjfontaine: master is not on nodejs.org
+octetcloud: here are some steps: https://gist.github.com/trevnorris/7712539
+octetcloud: alternatively you could use dtrace ;)
+indutny: thanks, I'll try the npm install, just to see what it looks like for people who don't run from src
+octetcloud: once spawnSync makes it into node we can easily shim the environment and make the tick processor run in node with proper symbol resolution, hmm?
+what does spawnSync have to do with that?
+tjfontaine: the tick processor script calls some d8-specific functions to spawn nm
+oh that sort of stuff
+```
