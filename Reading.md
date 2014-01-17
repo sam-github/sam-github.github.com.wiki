@@ -7,6 +7,7 @@
 
 ## Read queue
 
+- http://bites.goodeggs.com/posts/export-this/
 - http://jlongster.com/Stop-Writing-JavaScript-Compilers--Make-Macros-Instead
 - http://blog.fusioncharts.com/2013/12/jsdoc-vs-yuidoc-vs-doxx-vs-docco-choosing-a-javascript-documentation-generator/
 - http://blog.rivaliq.com/develop-double-time-node-plus-streamline/
