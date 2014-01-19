@@ -2,9 +2,6 @@
 
 ## Watch queue
 
-- http://thechangelog.com/rich-hickeys-greatest-hits/
-- http://www.youtube.com/watch?v=IXIkTrq3Rgg
-
 ## Read queue
 
 - http://bites.goodeggs.com/posts/export-this/
