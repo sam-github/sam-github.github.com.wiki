@@ -4,6 +4,13 @@
 
 ## Read queue
 
+- http://flippinawesome.org/2013/12/02/eliminating-code-smell-with-grunt
+- http://ruben.verborgh.org/blog/2013/12/31/promiscuous-promises
+- http://nodeschool.io/
+- http://www.html5rocks.com/en/tutorials/es6/promises/
+- http://devgigs.blogspot.ca/2014/01/mastering-nodejs-logging.html
+- https://github.com/OptimalBits/bull
+- https://nodei.co/
 - http://bites.goodeggs.com/posts/export-this/
 - http://jlongster.com/Stop-Writing-JavaScript-Compilers--Make-Macros-Instead
 - http://blog.fusioncharts.com/2013/12/jsdoc-vs-yuidoc-vs-doxx-vs-docco-choosing-a-javascript-documentation-generator/
