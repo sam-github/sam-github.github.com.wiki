@@ -45,7 +45,7 @@ Private repos are at: <octet@octet.webfactional.com:/home/octet/webapps/git/repo
 
 - See xubuntu [mouse docs](http://docs.xfce.org/xfce/xfce4-settings/mouse) for more on touch pad configuration.
 
-## XPS-13 wireless
+- pavucontrol, a sound configuration utility for when control bar is broken
 
 
 ## Vim
