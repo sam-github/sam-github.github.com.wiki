@@ -7,6 +7,27 @@
 - [node](http://nodeguide.com/style.html)
 - advice on coding [patterns](http://caolanmcmahon.com/posts/nodejs_style_and_structure/)
 
+## Multi-threading helpers
+
+- backgrounder.js
+- `threads_a_go_go`
+- web worker
+- hood.ie
+- superflous.io?
+
+## Doc tools
+
+- http://daux.io/
+- sl jekyll...
+- docco
+- jsdoc, w/extras
+
+- json from jsdoc: https://github.com/visionmedia/dox
+- markdown from dox: https://github.com/codeactual/apidox
+- html from dox: https://github.com/punkave/dox-foundation
+- review of a alternatives to dox:
+  - http://dailyjs.com/2011/01/13/framework-part-46/
+  - http://dailyjs.com/2011/01/20/framework-part-47/
 
 ## Docs
 
@@ -30,6 +51,8 @@ Dav Glass (@davglass) has a talk at NodeConf.EU about the build & CI & deploymen
 common deploy strategy is node behind nginx... does this help?  https://github.com/phusion/passenger/wiki/Node.js
 
 ## 0.12 roadmap
+
+- joyent/node/#6252, Trev's list of things he'd like to do
 
 node:
 
