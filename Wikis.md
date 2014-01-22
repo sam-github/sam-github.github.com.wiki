@@ -29,6 +29,13 @@ Karm, lua scriptable task manager
 
 - mediagoblin
 
+- http://blog.ghost.org/ghost-0-4
+> Would this be more easy if connecting these two modules?
+>
+> https://npmjs.org/package/imap
+> https://npmjs.org/package/mail-notifier
+
+
 ## Wikis
 
 Gollum is looking pretty good right now....
