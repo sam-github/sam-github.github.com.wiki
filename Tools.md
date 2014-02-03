@@ -89,6 +89,10 @@ Todo:
 
 - http://sourceforge.net/projects/passwordsafe/
 
+### Crypto
+
+- https://www.howsmyssl.com/
+
 ### Jira/Atlassian/Confluence
 
 - https://github.com/jedi4ever/markdown2confluence, or:
@@ -195,10 +199,20 @@ Maybe good, too.
 
 - [github flavored](https://help.github.com/articles/github-flavored-markdown)
 - [node.js](marked)
+- [tools rundown](https://github.com/cko/markdown-node-guide)
 
 ## json
 
 - "sed for json": http://stedolan.github.io/jq/
+
+## Linux
+
+- htop
+- systool/sar
+
+## OS X
+
+- sudo dtruss -t write master/out/Release/node issue7155.js
 
 ## General
 
