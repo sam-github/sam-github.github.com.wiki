@@ -2,8 +2,58 @@
 
 ## Watch queue
 
+- https://www.youtube.com/watch?v=g5ewQEuXjsQ  streams in node history
+
 ## Read queue
 
+- https://github.com/interagent/http-api-design
+- streams gists:
+  - https://gist.github.com/piscisaureus/9077207
+  - https://gist.github.com/piscisaureus/7938154
+- http://npmawesome.com/posts/2013-12-31-recluster/
+- https://github.com/3rd-Eden/mana
+- https://github.com/3rd-Eden/npmjs
+- http://kangax.github.io/es5-compat-table/es6/
+- https://speakerdeck.com/rauschma/ecmascript-6-whats-next-for-javascript
+- http://speakingjs.com/
+- http://12factor.net/
+- http://www.linuxjournal.com/content/sysadmins-toolbox-sar
+- http://domenic.me/2013/09/06/es6-iterators-generators-and-iterables/
+- https://gist.github.com/branneman/8048520
+- https://github.com/javascript/augment
+- <http://readwrite.com/2014/02/17/mobile-cloud-services-consolidate-death-stackmob#awesm=~owr3TJHZdZau3w>
+- <http://caolanmcmahon.com/posts/how_i_want_to_write_node_stream_all_the_things_new/>
+- http://coding.smashingmagazine.com/2014/02/12/build-cli-tool-nodejs-phantomjs/
+- http://vimeo.com/44312354
+- http://www.w3.org/2001/tag/doc/leastPower.html
+- https://github.com/rockbot/node-for-beginners
+- http://nodetuts.com/08-domains.html
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Sameness
+- http://flippinawesome.org/2014/02/10/replacing-callbacks-with-es6-generators
+- http://mattgreer.org/articles/promises-in-wicked-detail
+- https://github.com/getify/You-Dont-Know-JS
+
+- https://github.com/mikeal/nodeconf2013/tree/master/pkg/domains
+
+
+Bluebird is widely reputed to be the fastest (or at least most highly-optimized) of the promises libraries that work with Node:
+
+  https://github.com/petkaantonov/bluebird
+
+RSVP is a tiny Promises/A+ implementation that does very little beyond the basics in the spec, and is thus a good way to get your head wrapped around the ideas:
+
+  https://github.com/tildeio/rsvp.js
+
+If you want something that behaves as close to the draft ES6 promise spec as possible, there's ES6-Promises, which is a modified version of RSVP with the draft ES6 API:
+
+  https://github.com/jakearchibald/es6-promise
+
+Q is venerable and I've used it in a few projects, but it's also pretty complex and thus maybe not the best place to start. I'm using ES6-Promise to build a strawman implementation of another W3C API built on ES6 features, and so far I'm pleased with how simple and straightforward it is, which for my purposes is more important than raw performance.
+
+- http://words.steveklabnik.com/how-to-be-an-open-source-gardener
+
+- https://leanpub.com/javascript-allonge
+- https://github.com/domenic/promises-unwrapping/blob/master/docs/states-and-fates.md
 - http://flippinawesome.org/2013/12/02/eliminating-code-smell-with-grunt
 - http://ruben.verborgh.org/blog/2013/12/31/promiscuous-promises
 - http://nodeschool.io/
