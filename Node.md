@@ -98,10 +98,18 @@ statistics, and more!
 
 ## Tips and Tricks
 
+https://github.com/trevnorris/tracemeur
+
 http://www.joyent.com/blog/walmart-node-js-memory-leak
 
     [2013-06-26 10:45:41 AM] Ben Noordhuis: process._getActiveHandles() and
     process._getActiveRequests()
+
+    process._getActiveHandles().forEach(function(handle) {
+        if (handle.unref) handle.unref()
+    })
+
+
     [2013-06-26 10:45:56 AM] Ben Noordhuis: that's for node handle/req wrap objects
     [2013-06-26 10:46:32 AM] Ben Noordhuis: in gdb, you can `call
     uv_print_all_handles(0)` and `call uv_print_active_handles(0)`
