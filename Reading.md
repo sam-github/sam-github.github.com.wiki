@@ -6,6 +6,11 @@
 
 ## Read queue
 
+- https://gist.github.com/staltz/868e7e9bc2a7b8c1f754
+- https://github.com/jahewson/node-byline/blob/master/lib/byline.js
+- http://neversaw.us/2013/09/04/on-the-performance-of-closures-in-v8/
+- http://matt.aimonetti.net/posts/2013/06/26/practical-guide-to-graphite-monitoring/
+- https://gist.github.com/trevnorris/9616784
 - https://github.com/interagent/http-api-design
 - streams gists:
   - https://gist.github.com/piscisaureus/9077207
