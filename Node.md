@@ -162,3 +162,43 @@ what does spawnSync have to do with that?
 tjfontaine: the tick processor script calls some d8-specific functions to spawn nm
 oh that sort of stuff
 ```
+
+
+## C++ API
+
+- <http://izs.me/v8-docs/classv8_1_1Object.html>
+- https://code.google.com/p/v8/
+- v0.11 has v8: '3.25.30', v8/v8.git is at: ?
+- Building: <https://code.google.com/p/v8/wiki/BuildingWithGYP>
+- how to compile js to see what it looks like?
+
+
+
+- <https://developers.google.com/v8/get_started>
+
+- An isolate is a VM instance with its own heap.
+- A local handle is a pointer to an object. All V8 objects are accessed using
+handles, they are necessary because of the way the V8 garbage collector works.
+- A handle scope can be thought of as a container for any number of handles. When
+you've finished with your handles, instead of deleting each one individually you
+can simply delete their scope.
+- `Local<...>`, ... go into a HandleScope, for auto-dispose?
+- A context is an execution environment that allows separate, unrelated,
+JavaScript code to run in a single instance of V8. You must explicitly specify
+the context in which you want any JavaScript code to be run.
+
+- <https://developers.google.com/v8/embed>
+
+```
+HandleScope handle_scope(isolate);
+Local<Context> context = Context::New(isolate); "local handle"
+Handle<Context> context = Context::New(isolate); "local handle" too?
+```
+
+Diff between Handle and Local is... what? Handle goes in HandleScope, and Local
+deallocates on C++ destruction/scope exit?
+
+When to use Local vs. Handle?
+
+`return Local<Array>();` ... seems to do exactly what you are not supposed
+to do... what's up?
