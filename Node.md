@@ -180,7 +180,7 @@ oh that sort of stuff
 - A local handle is a pointer to an object. All V8 objects are accessed using
 handles, they are necessary because of the way the V8 garbage collector works.
 - A handle scope can be thought of as a container for any number of handles. When
-you've finished with your handles, instead of deleting each one individually you
+youve finished with your handles, instead of deleting each one individually you
 can simply delete their scope.
 - `Local<...>`, ... go into a HandleScope, for auto-dispose?
 - A context is an execution environment that allows separate, unrelated,
@@ -201,4 +201,6 @@ deallocates on C++ destruction/scope exit?
 When to use Local vs. Handle?
 
 `return Local<Array>();` ... seems to do exactly what you are not supposed
-to do... what's up?
+to do... whats up?
+
+
