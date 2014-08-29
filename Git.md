@@ -44,15 +44,15 @@ work flows.
   - [cli](https://github.com/github-flow/github-flow) for gh flow... note it supports
     rebasing feature branches off of master, `git hub-feature update`.
 
-
 ## Github Specifics
 
-- Manipulating the repo purely in the [browser](https://github.com/blog/1557-github-flow-in-the-browser),
-  useful for things like doc changes.
+- Manipulating the repo purely in the
+  [browser](https://github.com/blog/1557-github-flow-in-the-browser), useful for
+  things like doc changes.
 
 - [search syntax](https://help.github.com/articles/searching-issues#commenter)
 
-- http://oli.jp/2011/github-pages-workflow/
+- [github pages workflow](http://oli.jp/2011/github-pages-workflow/)
 
 ### pull requests are all in branches
 
