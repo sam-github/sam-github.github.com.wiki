@@ -3,9 +3,22 @@
 ## Watch queue
 
 - https://www.youtube.com/watch?v=g5ewQEuXjsQ  streams in node history
+- https://www.youtube.com/watch?v=NthmeLEhDDM lodash perf
+- <https://www.youtube.com/watch?v=_ahvzDzKdB0> guy steele, language
 
 ## Read queue
 
+- http://jayconrod.com/posts/55/a-tour-of-v8-garbage-collection
+- http://www.brendangregg.com/linuxperf.html
+- http://lwn.net/Articles/609904/
+- http://www.brendangregg.com/perf.html#FlameGraphs
+- http://browsenpm.org/package/naught
+- http://sandinmyjoints.github.io/towards-100-pct-uptime/#/26
+- http://strongloop.com/strongblog/node-js-v0-12-c-apis-breaking/
+- http://www.joyent.com/blog/exploring-node-js-streams-with-node-vstream
+- http://lwn.net/Articles/608497/
+- https://github.com/bnoordhuis/node-event-emitter
+- pthread(7)
 - https://gist.github.com/staltz/868e7e9bc2a7b8c1f754
 - https://github.com/jahewson/node-byline/blob/master/lib/byline.js
 - http://neversaw.us/2013/09/04/on-the-performance-of-closures-in-v8/
