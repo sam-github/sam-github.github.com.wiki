@@ -4,6 +4,8 @@ http://chimera.labs.oreilly.com/books/1230000000561/ch06.html#refrep
 
 ## Incoming
 
+https://www.blossom.io/
+
 read all these:
 
     remote.<name>.*
@@ -14,7 +16,7 @@ read all these:
 
 ## Git books
 
-- [Peepcode GIT](peepcode-git.pdf): excellent description of git, short, dense, and technical
+- [Peepcode GIT](https://github.com/pluralsight/git-internals-pdf): excellent description of git, short, dense, and technical
 - [Pro GIT](http://git-scm.com/book): I skimmed it, it reads more like a more user-friendly
   form of the man pages, intermixed with a lot of practical advice about specific situations.
   Probably better as a reference or second resource after reading the Peepcode book.
