@@ -98,6 +98,10 @@ statistics, and more!
 
 ## Tips and Tricks
 
+abort on uncaught exception, a flag to do that exists
+
+core files... gdb macros to dump js stack frames and objects?
+
 https://github.com/trevnorris/tracemeur
 
 http://www.joyent.com/blog/walmart-node-js-memory-leak
@@ -171,7 +175,7 @@ oh that sort of stuff
 - v0.11 has v8: '3.25.30', v8/v8.git is at: ?
 - Building: <https://code.google.com/p/v8/wiki/BuildingWithGYP>
 - how to compile js to see what it looks like?
-
+- [Breaking V8 Changes](https://docs.google.com/a/strongloop.com/document/d/1g8JFi8T_oAE_7uAri7Njtig7fKaPDfotU6huOa1alds/edit)
 
 
 - <https://developers.google.com/v8/get_started>
@@ -189,16 +193,8 @@ the context in which you want any JavaScript code to be run.
 
 - <https://developers.google.com/v8/embed>
 
-```
-HandleScope handle_scope(isolate);
-Local<Context> context = Context::New(isolate); "local handle"
-Handle<Context> context = Context::New(isolate); "local handle" too?
-```
-
-Diff between Handle and Local is... what? Handle goes in HandleScope, and Local
-deallocates on C++ destruction/scope exit?
-
-When to use Local vs. Handle?
+Handle is base, from that are Local (go in HandleScope), and Persistent
+(manually managed scope). Constructors (String::New) seem to return Locals.
 
 `return Local<Array>();` ... seems to do exactly what you are not supposed
 to do... whats up?
