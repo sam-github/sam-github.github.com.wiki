@@ -15,6 +15,8 @@
 - hood.ie
 - superflous.io?
 
+- safer update -g: https://gist.github.com/othiym23/4ac31155da23962afd0e
+
 ## Doc tools
 
 - http://daux.io/
@@ -54,48 +56,6 @@ common deploy strategy is node behind nginx... does this help?  https://github.c
 
 - joyent/node/#6252, Trev's list of things he'd like to do
 
-node:
-
-- cluster round robin,
-- http refactor,
-- tls refactor
-
-libuv:
-
-- edge-triggered i/o
-- async file i/o on linux
-- threadpool rework
-
-## App servers
-
-Kraken-js
-The framework that started it all. This is the glue that holds everything
-together. Kraken-js is built on top of the tried and true Express webapp
-framework, and further streamlines it. It gives you a clean webapp structure
-that will induce developers to write neat, well organized code. When used in
-combination with the other modules, it makes it easy to set up robust
-applications.
-To make things even easier for adopters, we are also providing a Yeoman
-generator for Kraken apps. By simply typing `yo kraken` you will have a
-ready-to-run basic application.
-- http://www.nearform.com/nodecrunch/?p=109#.Un0VSReJB-M
-
-Yeoman, Bower, Grunt
-
-Kappa
-
-One of the main challenges faced by the enterprise, is the need to deploy
-private modules in an efficient manner. Existing solutions often entail
-replicating the public npm registry in its entirety, in order to deploy a few
-packages privately. Kappa is a smart npm proxy that allows public and private
-npm packages to be fetched from the right place. This means that companies can
-have a private npm server that only holds their modules. When a project
-requires either private or public modules, Kappa will transparently deliver
-them. In addition it will soon support licensing checks, blacklisting,
-statistics, and more!
-
-
-
 ## Tips and Tricks
 
 abort on uncaught exception, a flag to do that exists
@@ -106,14 +66,19 @@ https://github.com/trevnorris/tracemeur
 
 http://www.joyent.com/blog/walmart-node-js-memory-leak
 
-    [2013-06-26 10:45:41 AM] Ben Noordhuis: process._getActiveHandles() and
-    process._getActiveRequests()
+Clean close:
 
-    process._getActiveHandles().forEach(function(handle) {
-        if (handle.unref) handle.unref()
-    })
+```
+process._getActiveHandles()
+process._getActiveRequests()
+
+process._getActiveHandles().forEach(function(handle) {
+  if (handle.unref) handle.unref()
+})
+```
 
 
+```
     [2013-06-26 10:45:56 AM] Ben Noordhuis: that's for node handle/req wrap objects
     [2013-06-26 10:46:32 AM] Ben Noordhuis: in gdb, you can `call
     uv_print_all_handles(0)` and `call uv_print_active_handles(0)`
@@ -124,7 +89,7 @@ http://www.joyent.com/blog/walmart-node-js-memory-leak
     current approach gives better performance because you can dispatch earlier
     [2013-06-26 10:49:20 AM] Ben Noordhuis: btw, the legenda for
     uv_print_{all,active}_handles is A=active, R=ref'd, I=internal
-
+```
 
 >> (node) warning: Recursive process.nextTick detected. This will break in
 >> the next version of node. Please use setImmediate for recursive deferral.
