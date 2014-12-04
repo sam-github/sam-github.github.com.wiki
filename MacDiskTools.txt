@@ -1,0 +1,82 @@
+diskutil -
+
+  For working with actual disks, mount, umount, eject, info, list, erase,
+  partition, zero, randomize, enable journaling, raid
+
+disktool -  Disk Arbitration Command Tool
+
+  unmount, mount, eject, ...
+
+  Modifies the "Disk Arbitration" tables, and the "volinfo database' - I think
+  these are what finder uses to know what the state of the system is.
+
+hdiutil -
+
+  hdiutil attach [options] <image>
+
+  hdiutil detach [options] <devname>
+          eject is a synonym for detach...
+
+  hdiutil detach [options] <devname>
+
+  hdiutil verify [options] <image>
+
+  hdiutil create <sizespec> [options] <imagepath>
+
+  hdiutil compact [options] <image>
+
+  hdiutil convert -format <format> -o <outfile> [options] <image>
+
+                      UDRW - UDIF read/write image
+                      UDRO - UDIF read-only image
+                      UDCO - UDIF ADC-compressed image
+                      UDZO - UDIF zlib-compressed image
+                      UFBI - UDIF entire image with MD5 checksum
+                      UDRo - UDIF read-only (obsolete format)
+                      UDCo - UDIF compressed (obsolete format)
+                      UDTO - DVD/CD-R master for export
+                      UDxx - UDIF stub image
+                      UDSP - SPARSE (growable with content)
+                      RdWr - NDIF read/write image (deprecated)
+                      Rdxx - NDIF read-only image (Disk Copy 6.3.3 format)
+                      ROCo - NDIF compressed image (deprecated)
+                      Rken - NDIF compressed (obsolete format)
+                      DC42 - Disk Copy 4.2 image
+
+
+  hdiutil burn [options] <image>
+
+  hdiutil [options] info
+
+  hdiutil load [options]
+
+  hdiutil checksum -type <checksumType> [options] <image>
+
+  hdiutil chpass [options] <image>
+
+  hdiutil unflatten [options] <image>
+
+  hdiutil flatten [options] <image>
+
+  hdiutil imageinfo [options] <image>
+
+  hdiutil internet-enable [options] <image>
+
+  hdiutil makehybrid -o <outfile> [options] <source>
+
+  hdiutil attach [options] <image>
+
+  hdiutil mountvol [options] <devname>
+
+  hdiutil unmount [options] <mountpoint
+
+  hdiutil plugins [options]
+
+  hdiutil resize <sizespec> [options] <image>
+
+hdiutil resize -growonly -sectors max
+
+  hdiutil segment -o <outfile> -segmentCount <num> [options] <image>
+          hdiutil segment -o <outfile> -segmentSize <size> [options] <image>
+
+  hdiutil pmap [options] <image|device>

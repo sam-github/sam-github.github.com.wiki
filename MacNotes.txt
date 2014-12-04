@@ -1,0 +1,139 @@
+
+10.?
+
+defaults write com.apple.DiskCopy expert-mode 1
+
+10.4
+
+defaults write com.apple.DiskUtility advanced-image-options 
+
+http://www.macosxtips.co.uk/index_files/terminal-commands-for-hidden-settings-in-leopard.html
+
+
+* Background
+
+/Library/Desktop Pictures/
+  Aqua Blue.jpg
+
+10.5, DefaultDesktop.jpg, in /System/Library/CoreServices
+
+Replace this file with something nice.
+
+
+Preventing Safari from displaying PDFs
+  % defaults write com.apple.Safari WebKitOmitPDFSupport -bool YES
+  if you have the misfortune of having the Acrobat Reader plug-in, you can nuke
+  /Library/Internet Plug-Ins/AdobePDFViewer.plugin
+
+
+* fsaclctl
+
+control filesystem acl
+
+for f in /Volumes/*; fsaclctl  -p $f
+
+Supported everywhere.
+
+
+* vsdbutil
+
+
+* launchctl
+
+You can type the following command in Terminal to disable mDNSResponder.
+ 
+sudo launchctl unload -w /System/Library/LaunchDaemons/com.apple.mDNSResponder.plist
+
+* spotlight
+
+sudo launchctl unload -w /System/Library/LaunchDaemons/com.apple.metadata.mds.plist
+
+This _may_ cause Backup to no longer work...
+
+** .mailcap
+
+
+# ~/.mailcap
+
+# For IETF Draft Notifications via FTP:
+#   --OtherAccess 
+#   Content-Type: Message/External-body; name="rfc3971.txt"; site="ftp.isi.edu";
+#     access-type="anon-ftp"; directory="in-notes"
+#    
+#   Content-Type: text/plain
+#   Content-ID: <050315082935.RFC@RFC-EDITOR.ORG>
+
+# message/external-body; wget -O- ftp://%{site}/%{directory}/%{name}; test=test %{access-type} = anon-ftp; copiousoutput
+
+application/vnd.oma.drm.roap-trigger+xml:/usr/local/bin/acroread '%s'
+
+message/external-body: echo "external"; copiousoutput
+
+application/pdf;xpdf '%s'
+
+application/ps;ggv '%s'
+application/postscript;ggv '%s'
+
+image/*; gqview -t '%s'
+
+application/zip;unzip -l '%s'; copiousoutput
+application/x-zip-compressed;unzip -l '%s'; copiousoutput
+
+# because run-mailcap doesn't send to stdout...
+#text/plain;cat '%s'; copiousoutput
+
+# see tex files inline
+application/x-latex;cat '%s'; copiousoutput
+application/x-tex;cat '%s'; copiousoutput
+
+text/html; lynx -localhost -dump '%s' ; copiousoutput ; nametemplate=%s.html
+
+application/msword; antiword -s '%s'; copiousoutput
+application/x-msword; antiword -s '%s'; copiousoutput
+
+text/calendar; cmd-itip --myaddr "sroberts@" %s; copiousoutput
+
+
+** esmtp
+
+
+----- /etc/esmtprc -----
+# Config file for ESMTP sendmail
+
+# The SMTP host and service (port)
+hostname=smtpmail.certicom.com:25
+
+# The user name
+#username=
+
+# The password
+#password=
+
+# Whether to use Starttls
+#starttls=disabled
+
+# The certificate passphrase
+#certificate_passphrase=
+
+# The Mail Delivery Agent
+mda="/usr/bin/procmail -d %T"
+
+
+** fetchmail
+
+# Configuration created Fri May 24 10:45:54 2002 by fetchmailconf
+set postmaster "sroberts"
+set bouncemail
+set no spambounce
+set properties ""
+set daemon 20
+poll domino1.certicom.com with proto IMAP
+       user 'sroberts' there with password 'Fftrwdis' is 'sroberts' here
+
+mda "/usr/bin/procmail -d %T"
+
+
+** qsf
+
+....
+

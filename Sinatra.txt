@@ -1,0 +1,104 @@
+Undocumented Sinatra
+====================
+
+Which call?
+-----------
+
+Sinatra has two implementations of #call, the interface that rack uses to
+pass HTTP requests, and they behave very differently!
+
+- Sinatra::Base#call (Sinatra::Application inherits from Base)
+
+#dup's itself, sets @env to rack's env, builds a rack Request and Response
+(@request, @response), and calls dispatch!, which calls route!.
+
+In route!, @params is set, self.class.filters are evaluated (... what are filters?).
+
+Then, routes are iterated, and the first where the pattern and conditons match has
+it's block instance_eval'ed.
+
+- Sinatra::Base.call
+
+If Sinatra is running itself, its behaviour can be quite different.
+
+It starts by calling Base.run!, this will detect the rack handler to use (base
+on existence, it doesn't do anything clever like rackup does), and run it with
+the Application *class* as the app. That means the Base.call class-method will
+be used, not the Application instance's one...
+
+This "call" is the one that (optionally) will reload the app_file, it is also
+the one that optionally uses various rack middleware (Session::Cookie,
+CommonLogger, MethodOverride), as well as any that were set (set :middleware,
+...). Only after this, does it call #call.
+
+If you don't arrange for this "call" to be the one Rack uses, you won't see any
+of those behaviours. I.e., reloading will never happen.
+
+In summary, these lines do VERY different things when using Sinatra with Rack:
+
+  run Sinatra::Application
+
+and
+
+  run Sinatra::Application.new
+
+
+Development Mode
+----------------
+
+The "environment" can be set :deployment, :development, or :test. It
+defaults to :development when RACK_ENV isn't set.
+
+  => What is supposed to set RACK_ENV? It looks like something Rack might set,
+  but it is not.
+
+app_file is determined how?
+
+  when sinatra/main is required, it looks through the call stack to find
+  the name of file doing the require "sinatra", and uses it (if it thinks
+  its not a library function), or uses $0
+
+run? => true if $0 == app_file
+
+The app_file is the one that is auto-loaded...
+
+Sinatra::Application gets run! at exit, if run?
+
+If run?, ARGV is auto parsed: args are -e, -s, -p, and -x.
+
+If run?, then handler is detect_rack_handler, which just uses the first one
+that is found... Thin, Mongrel, Webrick.
+
+ ==> Would it be better to do as rackup does, and choose based on environment,
+ if possible? Then I could take my single-file app:
+
+-----
+#!/usr/bin/env ruby
+
+get "/" { "hi" }
+-----
+
+
+Auto-Loading
+------------
+
+Sinatra and Rack implement auto-reloading during development mode in very
+different ways. To make them work, you need to do almost the exact opposite.
+
+With Sinatra, the global state gets reset, and the app_file gets loaded
+(Kernel#load). This is why if you have any code used by your app_file that
+isn't actually inside it, you need to load it, NOT require it. You also need to
+arrange to require "sinatra" in the file that you want to be the app_file.
+Rackup users note this well!
+
+With Rack and ``use Rack::Reloader, 0'' , it works by going through all files
+that have been required, and seeing if the on-disk file has been updated by
+checking the file time. So, you MUST require anything you depend on that has
+changed.
+
+You might want to consider using both mechanisms. Sinatra will rebuild its
+routing table with every request, and if you use the Rack reloader all your
+class definitions in required files will get reloaded.
+
+
+

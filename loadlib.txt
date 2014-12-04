@@ -1,0 +1,109 @@
+
+REGISTRY = {
+  -- ...
+
+  _LOADLIB = {
+    __gc = gctm()
+  }
+
+  ["LOADLIB: " + <path>] = <full userdata of dlopen()'s return>
+
+  _LOADED = {
+    <name passed to require()> = <top of stack after loaded chunk is called> or true
+  }
+  -- who put this here?
+}
+
+_G {
+  -- ...
+
+  package = {
+    loadlib = ll_loadlib
+
+    seeall  = ll_seeall
+
+    loaders = {
+      loader_preload(name),
+      -- returns package.preload[name] or "a not found message"
+      -- This allows loadable modules to exist that aren't actually loaded
+      -- from disk:[[
+	package.preload.ex = function () function ex(s) print("ex: "..s) end end
+	require"ex"
+	ex"hi"
+      ]]
+
+
+      loader_Lua(name),
+      -- replace "." in name with "/'
+      -- for templates in package.path, insert name at "?", and see if exists
+      -- return an error string, or the result of luaL_loadfile(fname) if fname is found
+
+      loader_C(),
+      -- same file finding rules as above, but with package.cpath
+      -- if fname is found, create the C symbol name to lookup, taking LUA_IGMARK into account
+      -- call ll_loadfunc(L,path,sym)
+      -- call ll_register(L,path)
+      --   look in registry for key="LOADLIB: " + path
+      --   if found, return lua_touserdata() of value
+      --   else create such a full userdata, with metatable set to REGISTRY._LOADLIB, and return
+      -- now have a void**plib, where *plib is NULL (newly created) or a dlopen() value
+      -- if *plib == NUL, *plib = dlopen(path)
+      -- call lua_push_cfunction(dlsym(*plib, sym))
+      -- now we have a C function on the stack that can be called to do the module setup
+
+      loader_Croot(),
+      -- this is like loadr_C, except that if name is like base.sub, it finds base.so in
+      -- the cpath, then tries to call luaopen_base_sub(). This allows multiple sub-modules to
+      -- be present in a single .so.
+    }
+    -- the loaders environment is set to _G.package
+    --
+    -- I think a loader is supposed to return either a chunk, or an error string.
+
+
+    path  =
+	"./?.lua;" +
+	"/usr/local/share/lua/5.1/?.lua;" +
+	"/usr/local/share/lua/5.1/?/init.lua;" +
+	"/usr/local/lib/lua/5.1/?.lua;" +
+	"/usr/local/lib/lua/5.1/?/init.lua"
+    -- or if $LUA_PATH, $LUA_PATH with any ";;" replaced by above
+
+    cpath =
+	"./?.so;" +
+	"/usr/local/lib/lua/5.1/?.so;" +
+	"/usr/local/lib/lua/5.1/loadall.so"
+    -- or if $LUA_CPATH, $LUA_CPATH with any ";;" replaced by above
+
+    config =  LUA_DIRSEP "\n" LUA_PATHSEP "\n" LUA_PATH_MARK "\n" LUA_EXECDIR "\n" LUA_IGMARK
+    --these are  /               ;                ?                  !                -
+    -- LUA_PATHSEP is the character that separates templates in a path.
+    -- LUA_PATH_MARK is the string that marks the substitution points in a template. 
+    -- LUA_EXECDIR in a Windows path is replaced by the executable's directory.
+    -- LUA_IGMARK is a mark to ignore all before it when bulding the luaopen_ function name.
+    -- under what conditions is this useful? [[
+cp objc.so comment-objc.so
+lua -l comment-objc -e 'print(_G["comment-objc"])'
+table: 0x510940
+]]
+
+
+    loaded = REGISTRY._LOADED
+    -- it already has a value! from where?
+
+    preload = {
+    }
+  }
+
+  module = ll_module()
+
+  require = ll_require()
+
+#if  defined(LUA_COMPAT_LOADLIB)
+  loadlib = package.loadlib
+#endif
+
+}
+
+
+ vim:sw=2:

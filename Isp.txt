@@ -1,0 +1,40 @@
+speedtest.net says:
+
+wired:download 5.28, upload 0.86
+wireless:download 5.37, upload 0.86
+
+
+--
+
+
+
+
+telus high speed  (6 down, 1 up?)
+  $37-5=32 for bundle
+  normal is $39-5=34
+
+telus phone
+  $26-5=21 for bundle
+
+=> $53
+
+--
+
+telus tv requires optik high speed internet
+
+internet $39
+
+tv $26-$33-…
+
+settop box $10 (free with 2 year contract)
+
+=> $75
+
+--
+
+telus bundles:
+
+=> $96 --- this is same as our telus tv + our phone (75+21)
+
+This is $43 more than what we pay now.
+
