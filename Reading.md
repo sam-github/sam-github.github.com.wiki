@@ -5,38 +5,79 @@
 - https://www.youtube.com/watch?v=g5ewQEuXjsQ  streams in node history
 - https://www.youtube.com/watch?v=NthmeLEhDDM lodash perf
 - <https://www.youtube.com/watch?v=_ahvzDzKdB0> guy steele, language
+- https://www.coursera.org/course/reactive
 
 ## Read queue
 
+### streams
+
+- http://www.bennadel.com/blog/2692-you-have-to-explicitly-end-streams-after-pipes-break-in-node-js.htm
+- http://stackoverflow.com/questions/11944932/how-to-download-a-file-with-node-js
+- http://stackoverflow.com/questions/12906694/fs-createwritestream-does-not-immediately-create-file/12906805
+- https://github.com/iojs/io.js/issues/89#issuecomment-66245862
+- https://gist.github.com/piscisaureus/9077207
+- https://gist.github.com/piscisaureus/7938154
+- http://www.joyent.com/blog/exploring-node-js-streams-with-node-vstream
+- https://github.com/jahewson/node-byline/blob/master/lib/byline.js
+- https://github.com/chrisdickinson/flows
+
+### promises
+
+### async/generators/etc
+
+- https://github.com/cscott/node-pn
+- http://flippinawesome.org/2014/02/10/replacing-callbacks-with-es6-generators
+- https://speakerdeck.com/rauschma/ecmascript-6-whats-next-for-javascript
+- http://domenic.me/2013/09/06/es6-iterators-generators-and-iterables/
+- https://github.com/domenic/promises-unwrapping/blob/master/docs/states-and-fates.md
+- http://www.2ality.com/2014/12/es6-proxies.html
+- https://github.com/kriskowal/gtor
+
+### reactive programming
+
+- [no b.s. intro](https://gist.github.com/staltz/868e7e9bc2a7b8c1f754)
+- http://stackoverflow.com/questions/1028250/what-is-functional-reactive-programming/1030631#1030631
+- http://www.reactivemanifesto.org/
+- https://github.com/Reactive-Extensions/RxJS#installing-with-npm
+- https://github.com/baconjs/bacon.js#why-bacon
+
+### v8
+
 - http://jayconrod.com/posts/55/a-tour-of-v8-garbage-collection
 - http://www.brendangregg.com/linuxperf.html
-- http://lwn.net/Articles/609904/
 - http://www.brendangregg.com/perf.html#FlameGraphs
-- http://browsenpm.org/package/naught
-- http://sandinmyjoints.github.io/towards-100-pct-uptime/#/26
-- http://strongloop.com/strongblog/node-js-v0-12-c-apis-breaking/
-- http://www.joyent.com/blog/exploring-node-js-streams-with-node-vstream
-- http://lwn.net/Articles/608497/
+- http://techblog.netflix.com/2014/11/nodejs-in-flames.html
+- http://lwn.net/Articles/609904/
+- https://github.com/bnoordhuis/node-event-emitter
+- http://neversaw.us/2013/09/04/on-the-performance-of-closures-in-v8/
 - https://github.com/bnoordhuis/node-event-emitter
 - pthread(7)
+- https://groups.google.com/forum/#!topic/google-chrome-developer-tools/pfhssg-h6es
+
+### supervisors
+
+- http://browsenpm.org/package/naught
+- http://sandinmyjoints.github.io/towards-100-pct-uptime/#/26
+- http://lwn.net/Articles/608497/
 - https://gist.github.com/staltz/868e7e9bc2a7b8c1f754
-- https://github.com/jahewson/node-byline/blob/master/lib/byline.js
-- http://neversaw.us/2013/09/04/on-the-performance-of-closures-in-v8/
+- http://npmawesome.com/posts/2013-12-31-recluster/
+
+### statsd
+
 - http://matt.aimonetti.net/posts/2013/06/26/practical-guide-to-graphite-monitoring/
+
+### Other
+
+- <http://en.wikipedia.org/wiki/Substitution_failure_is_not_an_error>
+- https://github.com/jscs-dev/node-jscs
 - https://gist.github.com/trevnorris/9616784
 - https://github.com/interagent/http-api-design
-- streams gists:
-  - https://gist.github.com/piscisaureus/9077207
-  - https://gist.github.com/piscisaureus/7938154
-- http://npmawesome.com/posts/2013-12-31-recluster/
 - https://github.com/3rd-Eden/mana
 - https://github.com/3rd-Eden/npmjs
 - http://kangax.github.io/es5-compat-table/es6/
-- https://speakerdeck.com/rauschma/ecmascript-6-whats-next-for-javascript
 - http://speakingjs.com/
 - http://12factor.net/
 - http://www.linuxjournal.com/content/sysadmins-toolbox-sar
-- http://domenic.me/2013/09/06/es6-iterators-generators-and-iterables/
 - https://gist.github.com/branneman/8048520
 - https://github.com/javascript/augment
 - <http://readwrite.com/2014/02/17/mobile-cloud-services-consolidate-death-stackmob#awesm=~owr3TJHZdZau3w>
@@ -47,44 +88,23 @@
 - https://github.com/rockbot/node-for-beginners
 - http://nodetuts.com/08-domains.html
 - https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Sameness
-- http://flippinawesome.org/2014/02/10/replacing-callbacks-with-es6-generators
-- http://mattgreer.org/articles/promises-in-wicked-detail
 - https://github.com/getify/You-Dont-Know-JS
 
 - https://github.com/mikeal/nodeconf2013/tree/master/pkg/domains
 
 
-Bluebird is widely reputed to be the fastest (or at least most highly-optimized) of the promises libraries that work with Node:
-
-  https://github.com/petkaantonov/bluebird
-
-RSVP is a tiny Promises/A+ implementation that does very little beyond the basics in the spec, and is thus a good way to get your head wrapped around the ideas:
-
-  https://github.com/tildeio/rsvp.js
-
-If you want something that behaves as close to the draft ES6 promise spec as possible, there's ES6-Promises, which is a modified version of RSVP with the draft ES6 API:
-
-  https://github.com/jakearchibald/es6-promise
-
-Q is venerable and I've used it in a few projects, but it's also pretty complex and thus maybe not the best place to start. I'm using ES6-Promise to build a strawman implementation of another W3C API built on ES6 features, and so far I'm pleased with how simple and straightforward it is, which for my purposes is more important than raw performance.
-
 - http://words.steveklabnik.com/how-to-be-an-open-source-gardener
 
 - https://leanpub.com/javascript-allonge
-- https://github.com/domenic/promises-unwrapping/blob/master/docs/states-and-fates.md
 - http://flippinawesome.org/2013/12/02/eliminating-code-smell-with-grunt
-- http://ruben.verborgh.org/blog/2013/12/31/promiscuous-promises
 - http://nodeschool.io/
-- http://www.html5rocks.com/en/tutorials/es6/promises/
 - http://devgigs.blogspot.ca/2014/01/mastering-nodejs-logging.html
 - https://github.com/OptimalBits/bull
 - https://nodei.co/
 - http://bites.goodeggs.com/posts/export-this/
 - http://jlongster.com/Stop-Writing-JavaScript-Compilers--Make-Macros-Instead
 - http://blog.fusioncharts.com/2013/12/jsdoc-vs-yuidoc-vs-doxx-vs-docco-choosing-a-javascript-documentation-generator/
-- http://blog.rivaliq.com/develop-double-time-node-plus-streamline/
 - http://lwn.net/Articles/576489/
-- http://blog.carbonfive.com/2013/12/01/hanging-up-on-callbacks-generators-in-ecmascript-6
 - https://gist.github.com/trevnorris/7712539
 - http://www.funnyant.com/choosing-javascript-mvc-framework/
 - https://github.com/heroku/heroku-buildpack-nodejs/tree/diet#about-this-refactor
