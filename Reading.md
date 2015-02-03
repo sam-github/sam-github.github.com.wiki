@@ -6,11 +6,17 @@
 - https://www.youtube.com/watch?v=NthmeLEhDDM lodash perf
 - <https://www.youtube.com/watch?v=_ahvzDzKdB0> guy steele, language
 - https://www.coursera.org/course/reactive
+- uber node deploy: https://www.youtube.com/watch?v=1RMWS60gGUY
 
 ## Read queue
 
+- exec 2: http://lwn.net/Articles/630727/
+- http://www.2ality.com/2015/01/es6-strings.html
+
 ### streams
 
+- http://blog.risingstack.com/functional-reactive-programming-with-the-power-of-nodejs-streams
+- https://github.com/substack/stream-handbook
 - http://www.bennadel.com/blog/2692-you-have-to-explicitly-end-streams-after-pipes-break-in-node-js.htm
 - http://stackoverflow.com/questions/11944932/how-to-download-a-file-with-node-js
 - http://stackoverflow.com/questions/12906694/fs-createwritestream-does-not-immediately-create-file/12906805
@@ -25,6 +31,8 @@
 
 ### async/generators/etc
 
+- https://6to5.org <---
+
 - https://github.com/cscott/node-pn
 - http://flippinawesome.org/2014/02/10/replacing-callbacks-with-es6-generators
 - https://speakerdeck.com/rauschma/ecmascript-6-whats-next-for-javascript
@@ -32,6 +40,7 @@
 - https://github.com/domenic/promises-unwrapping/blob/master/docs/states-and-fates.md
 - http://www.2ality.com/2014/12/es6-proxies.html
 - https://github.com/kriskowal/gtor
+- https://frontendmasters.com/courses/jsnext-es6/
 
 ### reactive programming
 
@@ -68,6 +77,8 @@
 
 ### Other
 
+- http://www.2ality.com/2014/12/es6-oop.html
+- http://www.2ality.com/2014/12/es6-symbols.html
 - <http://en.wikipedia.org/wiki/Substitution_failure_is_not_an_error>
 - https://github.com/jscs-dev/node-jscs
 - https://gist.github.com/trevnorris/9616784
