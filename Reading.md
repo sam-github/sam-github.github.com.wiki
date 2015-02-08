@@ -13,6 +13,8 @@
 - exec 2: http://lwn.net/Articles/630727/
 - http://www.2ality.com/2015/01/es6-strings.html
 
+https://github.com/iojs/io.js/issues/671#issuecomment-73191538
+
 ### streams
 
 - http://blog.risingstack.com/functional-reactive-programming-with-the-power-of-nodejs-streams
