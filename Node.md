@@ -7,15 +7,9 @@
 - [node](http://nodeguide.com/style.html)
 - advice on coding [patterns](http://caolanmcmahon.com/posts/nodejs_style_and_structure/)
 
-## Multi-threading helpers
+## Version switchers
 
-- backgrounder.js
-- `threads_a_go_go`
-- web worker
-- hood.ie
-- superflous.io?
-
-- safer update -g: https://gist.github.com/othiym23/4ac31155da23962afd0e
+- [shell](creationix/nvm)
 
 ## Doc tools
 
