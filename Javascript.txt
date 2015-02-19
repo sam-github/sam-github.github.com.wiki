@@ -21,6 +21,7 @@ Standard API:
 - Promise.race
 - Promise.reject
 - Promise.resolve
+- Promise.defer
 - promise.catch
 - promise.then
 
