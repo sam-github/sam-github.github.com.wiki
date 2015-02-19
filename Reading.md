@@ -6,12 +6,14 @@
 - https://www.youtube.com/watch?v=NthmeLEhDDM lodash perf
 - <https://www.youtube.com/watch?v=_ahvzDzKdB0> guy steele, language
 - https://www.coursera.org/course/reactive
-- uber node deploy: https://www.youtube.com/watch?v=1RMWS60gGUY
 
 ## Read queue
 
+
+## Linux
+
+- scalable apis: http://lwn.net/Articles/633538/
 - exec 2: http://lwn.net/Articles/630727/
-- http://www.2ality.com/2015/01/es6-strings.html
 
 ## tracing
 
@@ -29,6 +31,7 @@
 
 ### streams
 
+- https://github.com/dominictarr/event-stream
 - http://blog.risingstack.com/functional-reactive-programming-with-the-power-of-nodejs-streams
 - https://github.com/substack/stream-handbook
 - http://www.bennadel.com/blog/2692-you-have-to-explicitly-end-streams-after-pipes-break-in-node-js.htm
@@ -44,6 +47,8 @@
 ### es6/7
 
 - https://6to5.org
+- http://www.w3.org/2001/tag/doc/promises-guide#always-return-promises
+- http://www.2ality.com/2015/01/es6-strings.html
 - https://github.com/cscott/node-pn
 - http://flippinawesome.org/2014/02/10/replacing-callbacks-with-es6-generators
 - https://speakerdeck.com/rauschma/ecmascript-6-whats-next-for-javascript
