@@ -237,14 +237,6 @@ Maybe good, too.
 - [docopt](http://docopt.org)
 
 
-## Virtualization
-
-- [witbits](http://witsbits.com/)
-- Vagrant
-- Qemu: Light weight replacement for vmware? See qemu-kvm example
-  [here](http://en.opensuse.org/SDB:KIWI_Cookbook_Own_Cloud)
-
-
 ## Databases
 
 ## Protocols
