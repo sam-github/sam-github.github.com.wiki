@@ -11,6 +11,28 @@
 
 - [shell](creationix/nvm)
 
+## io.js
+
+git clone git://github.com/iojs/io.js.git <--- guarantee that push is not possible
+
+git clone iojs MERGE-iojs
+
+!!! PR adding as a collaborator and review other PRs doing similar
+
+git config --global --add core.whitespace fix
+
+https://jenkins-iojs.nodesource.com/job/iojs+any-pr+multi/
+https://github.com/iojs/roadmap
+https://github.com/iojs/website
+https://github.com/iojs/build
+https://github.com/iojs/io.js
+
+git shortlog -n -s
+
+https://gist.githubusercontent.com/chrisdickinson/ba532fa0e4e243fb7b44/raw/1d9bcc7118fc580a1de6a624e8a9357962ced582/major-or-minor.sh
+
+make lint
+
 ## Doc tools
 
 - http://daux.io/
@@ -38,19 +60,18 @@
 - sinon
 - async to step
 
-## Release Engineering
+## Performance
 
-Dav Glass (@davglass) has a talk at NodeConf.EU about the build & CI & deployment process they have at Yahoo:
+- Move try-catch to separate function to keep entire function from being
+  deoptimized.
+- Use string concatenation instead of joining an array of strings.
 
-  http://www.slideshare.net/davglass/node-confeu
-
-common deploy strategy is node behind nginx... does this help?  https://github.com/phusion/passenger/wiki/Node.js
-
-## 0.12 roadmap
-
-- joyent/node/#6252, Trev's list of things he'd like to do
 
 ## Tips and Tricks
+
+- [v8 version info](https://gist.github.com/domenic/aca7774a5d94156bfcc1)
+
+- `--trace_opt --trace_deopt` will tell you about optimizations
 
 abort on uncaught exception, a flag to do that exists
 
@@ -157,5 +178,3 @@ Handle is base, from that are Local (go in HandleScope), and Persistent
 
 `return Local<Array>();` ... seems to do exactly what you are not supposed
 to do... whats up?
-
-
