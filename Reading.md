@@ -3,8 +3,6 @@
 ## Watch queue
 
 - https://www.youtube.com/watch?v=g5ewQEuXjsQ  streams in node history
-- https://www.youtube.com/watch?v=NthmeLEhDDM lodash perf
-- <https://www.youtube.com/watch?v=_ahvzDzKdB0> guy steele, language
 - https://www.coursera.org/course/reactive
 
 ## Read queue
