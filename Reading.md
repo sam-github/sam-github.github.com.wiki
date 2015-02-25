@@ -2,8 +2,6 @@
 
 ## Watch queue
 
-- https://www.youtube.com/watch?v=g5ewQEuXjsQ  streams in node history
-- https://www.coursera.org/course/reactive
 
 ## Read queue
 
