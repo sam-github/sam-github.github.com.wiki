@@ -8,6 +8,11 @@
 - http://www.2ality.com/2015/02/es6-iteration.html
 - http://fr.umio.us/the-philosophy-of-ramda/
 - http://googledevelopers.blogspot.ca/2015/02/introducing-grpc-new-open-source-http2.html
+- https://coreos.com/docs/launching-containers/launching/launching-containers-fleet/
+- https://github.com/petkaantonov/bluebird/wiki/Optimization-killers
+- https://github.com/iojs/io.js/pull/173#issuecomment-75962500
+- https://www.youtube.com/watch?v=jeBPYLJ2_Yc
+
 
 ## Linux
 
