@@ -5,6 +5,9 @@
 
 ## Read queue
 
+- http://www.2ality.com/2015/02/es6-iteration.html
+- http://fr.umio.us/the-philosophy-of-ramda/
+- http://googledevelopers.blogspot.ca/2015/02/introducing-grpc-new-open-source-http2.html
 
 ## Linux
 
