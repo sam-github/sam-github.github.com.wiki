@@ -168,6 +168,7 @@ function x() {
 
 ## transpilers
 
+- http://www.2ality.com/2015/04/deploying-es6.html
 - https://github.com/facebook/regenerator
 - https://github.com/jhusain/asyncgenerator
   - talk on above: https://www.youtube.com/watch?v=DqMFX91ToLw
