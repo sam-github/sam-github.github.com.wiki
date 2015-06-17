@@ -204,6 +204,7 @@ Maybe good, too.
 ## json
 
 - "sed for json": http://stedolan.github.io/jq/
+  - https://jqplay.org/
 
 ## Linux
 
