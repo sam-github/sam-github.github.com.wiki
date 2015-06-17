@@ -7,6 +7,11 @@
 - <http://predic8.com/protobuf-etch-thrift-comparison.htm>: has a list of protocols
   and brief comments about them
 
+## Cap'N Protocol
+
+- [Home](https://capnproto.org/)
+
+Update to Protocol Buffers, by one of its original authors.
 
 ## Protocol Buffers
 
@@ -191,11 +196,11 @@ unacceptably large dependency (even if it has been ported to VxWorks).
 - [Home](http://wiki.eclipse.org/DSDP/TM/TCF_FAQ)
 
 > TCF is a vendor-neutral, lightweight, extensible network protocol mainly for
-> communicating with embedded systems (targets). 
+> communicating with embedded systems (targets).
 
 Initially, looked really promising, but after looking
-[closer](https://github.com/wind-river-cdt/tcf/blob/master/docs/TCF%20Specification.html), 
-it appears like this is for development tool support (thus, the involvement of the 
+[closer](https://github.com/wind-river-cdt/tcf/blob/master/docs/TCF%20Specification.html),
+it appears like this is for development tool support (thus, the involvement of the
 Eclipse foundation), it allows things like downloading images, getting stack
 traces, etc. Its not a run-time management protocol.
 
@@ -221,8 +226,8 @@ binary representation of dict-like recursive data structues.
 - message-focused, not model focused
 - couldn't find docs on MessagePack-RPC
 - relatively simple
- 
+
 ### ActiveMQ
 
-- C support may be fairly rough 
+- C support may be fairly rough
 - no JSON support
