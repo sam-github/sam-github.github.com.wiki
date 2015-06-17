@@ -5,12 +5,31 @@
 
 ## Read queue
 
+- https://github.com/DJCordhose/ecmascript-2015-iojs/tree/master/workshop
+- https://strongloop.com/strongblog/getting-started-with-javascript-es6-destructuring/
+- https://hacks.mozilla.org/category/es6-in-depth/
+- https://iojs.org/en/es6.html
+- http://developer.telerik.com/featured/six-steps-for-approaching-the-next-javascript/
+- http://www.2ality.com/2014/05/es6-array-methods.html
+- https://kernel.org/pub/linux/kernel/people/paulmck/perfbook/perfbook-e1.html
+
+- Symbols:
+  - Symbol.iterator, .unscopables, .hasInstance, .match
+
+- https://github.com/thlorenz/doctoc
+- https://github.com/thlorenz/docme
+- https://github.com/indutny/sticky-session
+
+- faster promises without closures:
+  - https://github.com/iojs/io.js/issues/11#issuecomment-77744014
+- http://nginx.com/blog/microservices-at-netflix-architectural-best-practices/
+- https://developers.google.com/v8/experiments
 - http://www.2ality.com/2015/02/es6-iteration.html
 - http://fr.umio.us/the-philosophy-of-ramda/
 - http://googledevelopers.blogspot.ca/2015/02/introducing-grpc-new-open-source-http2.html
 - https://github.com/iojs/io.js/pull/173#issuecomment-75962500
 - https://www.youtube.com/watch?v=jeBPYLJ2_Yc
-- https://kernel.org/pub/linux/kernel/people/paulmck/perfbook/perfbook-e1.html
+- https://semaphoreci.com/community/tutorials/how-to-deploy-node-js-applications-with-capistrano
 
 
 ## Linux
