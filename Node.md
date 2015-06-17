@@ -65,6 +65,30 @@ make lint
 - Move try-catch to separate function to keep entire function from being
   deoptimized.
 - Use string concatenation instead of joining an array of strings.
+- `--gdbjit`:
+    Ben Noordhuis: sam: a debug build probably won't reveal much more.  the stack
+    frames below Runtime_OwnKeys are javascript frames that gdb can't decode
+
+    Ben Noordhuis: sam: you could try building with `./configure --gdbjit` but you
+    also need to pass `--gdbjit` to the worker process
+
+    Ben Noordhuis: or --gdbjit_dump, that writes a core file to /tmp/elfdump${num}.o
+
+Mem leaks:
+- usually in v8 heap, OR buffers
+- buffers: node-buffer inspector, somewhere
+- handles: there is an inspector to print useful info about handles
+
+
+- https://github.com/petkaantonov/bluebird/wiki/Optimization-killers
+  - example of testing deopt:
+    - https://gist.github.com/phpnode/6691e9d3171e464e2e21
+
+    try the opt-check techique: on Function.call(x, arguments) vs apply
+    on the weird code in my fs promises
+    make a list of these idioms...
+
+    add link to node.js "optimization" section
 
 
 ## Tips and Tricks
@@ -91,6 +115,8 @@ process._getActiveHandles().forEach(function(handle) {
   if (handle.unref) handle.unref()
 })
 ```
+
+- also, try: https://github.com/thlorenz/active-handles
 
 
 ```
@@ -121,6 +147,9 @@ You can start node with --trace-deprecation or --throw-deprecation to
 see where the warnings come from.
 
 - How to do above from inside mocha? Can be set in env?
+
+
+https://github.com/iojs/io.js/pull/1077#discussion_r26780492
 
 Forgot to mention, you can get a reasonable approximation of non-idle
 time by passing -j or --js to the tick processor.  That filters out
@@ -178,3 +207,51 @@ Handle is base, from that are Local (go in HandleScope), and Persistent
 
 `return Local<Array>();` ... seems to do exactly what you are not supposed
 to do... whats up?
+
+
+## tracing
+
+Conversation was pretty high level, mostly gave a sense of what kinds of things
+people are interested in.
+
+Reconstruction of async state:
+
+- async-listener is considered a good user-facing API
+
+    We should have a stance on that. Is it good enough for us? Is it not?
+    Is async-tracker better/worse, why? Can we build zones & strong-agent
+    on top of async-listener? If not, why?
+
+- async_wrap is considered not good enough for async-listener
+
+    Why? What are its issues? If it has them, we should comment on them.
+
+Other:
+
+- node-inspector will be obsoleted by chrome dev tools...
+
+    Hm... why? Only if the blink debug protocol gets ripped out into io.js.
+
+- interest in exposing whatever v8 has into iojs javascript apis
+
+    https://github.com/iojs/io.js/blob/9a8f186/deps/v8/src/counters.h#L294-554
+
+    https://gist.github.com/trevnorris/2d4036f54b1b2714ca1e
+
+- interest in getting better static and/or dynamic trace support
+
+  Interesting suggestion about having natives in node_javascript.cc include
+  BOTH the dtraceified src, and non-dtrace js, so that iojs can switch between
+  them from the command line. @ben, seems reasonable to me
+
+  And comments in
+  https://docs.google.com/a/strongloop.com/document/d/1v2RoPANCZE3oHvY6nPxksAw1RBRNfsdXcGRpWfuUc4Q/edit
+  indicate that the DTRACE probes don't work... really?
+
+
+https://github.com/thlorenz/cpuprofilify
+https://github.com/thlorenz/flamegraph
+https://www.npmjs.com/package/transaction-tracer
+https://www.npmjs.com/package/async-listener
+https://github.com/Raynos/leaked-handles
+https://github.com/thlorenz/traceviewify#screenshots
