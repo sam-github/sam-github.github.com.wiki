@@ -11,13 +11,17 @@
 
 - [shell](creationix/nvm)
 
-## io.js
+## Maintenance
+
+- node.js
+  - collab: https://gist.github.com/misterdjules/2d13ff4db3f9157dd7aa
+  - workflow: https://nodejs.org/contribute/code_contributions/workflow.html
+  - release process: https://github.com/joyent/node/pull/25638
 
 git clone git://github.com/iojs/io.js.git <--- guarantee that push is not possible
 
 git clone iojs MERGE-iojs
 
-!!! PR adding as a collaborator and review other PRs doing similar
 
 git config --global --add core.whitespace fix
 
@@ -29,9 +33,6 @@ https://github.com/iojs/io.js
 
 git shortlog -n -s
 
-https://gist.githubusercontent.com/chrisdickinson/ba532fa0e4e243fb7b44/raw/1d9bcc7118fc580a1de6a624e8a9357962ced582/major-or-minor.sh
-
-make lint
 
 ## Doc tools
 
