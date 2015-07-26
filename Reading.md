@@ -5,6 +5,14 @@
 
 ## Read queue
 
+- https://medium.com/@nodesource/essential-steps-long-term-support-for-node-js-8ecf7514dbd
+  - https://github.com/nodejs/io.js/issues/2230#issuecomment-124290300
+  - https://www.youtube.com/watch?v=JwwTZIRUoHA
+- https://hacks.mozilla.org/2015/07/es6-in-depth-classes
+- https://www.usenix.org/publications/login/david-lang-series
+- https://www.usenix.org/conference/lisa12/technical-sessions/presentation/lang_david
+- https://github.com/p8952/bocker
+- https://github.com/DrBoolean/mostly-adequate-guide
 - https://github.com/DJCordhose/ecmascript-2015-iojs/tree/master/workshop
 - https://strongloop.com/strongblog/getting-started-with-javascript-es6-destructuring/
 - https://hacks.mozilla.org/category/es6-in-depth/
