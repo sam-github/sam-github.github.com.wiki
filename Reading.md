@@ -5,10 +5,10 @@
 
 ## Read queue
 
+- https://github.com/nodejs/docs/issues/25#issuecomment-125698852
 - https://medium.com/@nodesource/essential-steps-long-term-support-for-node-js-8ecf7514dbd
   - https://github.com/nodejs/io.js/issues/2230#issuecomment-124290300
   - https://www.youtube.com/watch?v=JwwTZIRUoHA
-- https://hacks.mozilla.org/2015/07/es6-in-depth-classes
 - https://www.usenix.org/publications/login/david-lang-series
 - https://www.usenix.org/conference/lisa12/technical-sessions/presentation/lang_david
 - https://github.com/p8952/bocker
