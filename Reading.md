@@ -6,6 +6,10 @@
 
 ## Read queue
 
+- https://nodesource.com/blog/nsolid-enterprise-node-finally
+- https://nodesource.com/blog/cpp-addons-for-nodejs-v4
+- http://www.toptal.com/nodejs/debugging-memory-leaks-node-js-applications
+- https://github.com/nodejs/node/wiki/API-changes-between-v0.10-and-v4
 - [confident coding, 30,min](https://www.youtube.com/watch?v=T8J0j2xJFgQ)
 - https://www.ssllabs.com/downloads/SSL_TLS_Deployment_Best_Practices.pdf
 - chris, blog, classifying asynchrony
