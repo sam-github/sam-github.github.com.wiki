@@ -33,6 +33,30 @@ https://github.com/iojs/io.js
 
 git shortlog -n -s
 
+## OS Primitives
+
+- http://www-01.ibm.com/support/knowledgecenter/SSLTBW_2.1.0/com.ibm.zos.v2r1.bpxbd00/poll.htm
+- http://www-01.ibm.com/support/knowledgecenter/SSLTBW_2.1.0/com.ibm.zos.v2r1.bpxb500/canc.htm
+
+## Streams
+
+streams, useful modules (careful attention to error handling):
+
+- duplexify
+- end-of-stream:
+  - http request end/close: end won't happen if client errors (it will come
+    as client_error on the server). close will always happen after socket
+    closes... but there could still be buffered data, so data might keep coming
+    in...
+- pump: important replacement for .pipe(), that avoids fd leaks: there is a
+  case to be made that pipe shouldn't show up in production code
+- pumpify: pass an array of streams
+- readable_stream: always use this, not node core...
+- except don't use that...: just use streams that use readable_stream
+- streams adventure..., streams handbook... already updated to streams3...
+  but if you are running 0.10 you need to use readable_stream to get streams3
+- what happens when an object stream goes into a fs.writestream...
+
 
 ## Doc tools
 
@@ -60,6 +84,7 @@ git shortlog -n -s
 
 - sinon
 - async to step
+- loopback error handling: https://gist.github.com/pulkitsinghal/82e659ca4b56bc1b4b2c
 
 ## Performance
 
@@ -94,6 +119,7 @@ Mem leaks:
 
 ## Tips and Tricks
 
+- https://code.google.com/p/v8/wiki/JavaScriptStackTraceApi
 - [v8 version info](https://gist.github.com/domenic/aca7774a5d94156bfcc1)
 
 - `--trace_opt --trace_deopt` will tell you about optimizations
@@ -105,6 +131,12 @@ core files... gdb macros to dump js stack frames and objects?
 https://github.com/trevnorris/tracemeur
 
 http://www.joyent.com/blog/walmart-node-js-memory-leak
+
+- `process._rawDebug(msg)`: direct fprintf, doesn't interact with libuv or the
+  event loop, does not support a format string
+
+- `node --expose-internals`: allows require('internal/xxx') to access
+  lib/internal/xxx.js
 
 Clean close:
 
@@ -186,8 +218,6 @@ oh that sort of stuff
 - Building: <https://code.google.com/p/v8/wiki/BuildingWithGYP>
 - how to compile js to see what it looks like?
 - [Breaking V8 Changes](https://docs.google.com/a/strongloop.com/document/d/1g8JFi8T_oAE_7uAri7Njtig7fKaPDfotU6huOa1alds/edit)
-
-
 - <https://developers.google.com/v8/get_started>
 
 - An isolate is a VM instance with its own heap.
@@ -256,3 +286,52 @@ https://www.npmjs.com/package/transaction-tracer
 https://www.npmjs.com/package/async-listener
 https://github.com/Raynos/leaked-handles
 https://github.com/thlorenz/traceviewify#screenshots
+
+```
+  var dump = {
+    handles: function() {
+      var fmt = require('util').format;
+      var inspect = require('util').inspect;
+      var handles = process._getActiveHandles();
+
+      console.log('ActiveHandles:');
+      handles.forEach(function(h, i) {
+        console.log('%d: %s', i, pretty(h));
+      });
+
+      function pretty(h) {
+        if (h === process.stderr)
+          return fmt('process.stderr/type=%s/fd=%j', h._type, h.fd);
+        if (h === process.stdout)
+          return fmt('process.stdout/type=%s/fd=%j', h._type, h.fd);
+        if (h === process.stdin)
+          return fmt('process.stdin/type=%s/fd=%j', h._type, h.fd);
+        if ('_idleNext' in h)
+          return fmt('timer:msecs=%s:count=%d', h.msecs, timerCount(h));
+        if ('_connections' in h)
+          return fmt('server:%j', h.address());
+        return inspect(h, {depth: 1});
+      }
+
+      function timerCount(h) {
+        // XXX the circular list always has one extra entry for each setTimeout
+        // call, why?
+        var count = -1;
+        var first = h._idleNext;
+        var next = first;
+        while (next) {
+          next = next._idleNext;
+          count++;
+          if (next === first)
+            break;
+        }
+        return count;
+      }
+    },
+    requests: function() {
+      console.log('ActiveRequests:', process._getActiveRequests());
+    },
+  };
+  dump.handles();
+  dump.requests();
+```
