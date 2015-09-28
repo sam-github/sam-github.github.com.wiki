@@ -2,9 +2,21 @@
 
 ## Watch queue
 
+- node scaling: https://vimeo.com/136965797
 
 ## Read queue
 
+- [confident coding, 30,min](https://www.youtube.com/watch?v=T8J0j2xJFgQ)
+- https://www.ssllabs.com/downloads/SSL_TLS_Deployment_Best_Practices.pdf
+- chris, blog, classifying asynchrony
+- http://airbladesoftware.com/notes/vim-gitgutter-improvements/
+- http://blog.flowdock.com/2015/06/22/debugging-node-js-memory-leaks
+- https://github.com/joyent/node/issues/25537#issuecomment-115120950
+- https://github.com/joyent/node/issues/25662
+- https://github.com/substack/stream-handbook
+- https://github.com/svermeulen/vim-easyclip
+- http://www.devworkflows.com/posts/using-local-npm-modules-in-npm-v2-0/
+- http://www.terlici.com/2015/06/20/running-node-forever.html
 - https://github.com/nodejs/docs/issues/25#issuecomment-125698852
 - https://medium.com/@nodesource/essential-steps-long-term-support-for-node-js-8ecf7514dbd
   - https://github.com/nodejs/io.js/issues/2230#issuecomment-124290300
