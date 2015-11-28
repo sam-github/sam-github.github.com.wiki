@@ -7,9 +7,9 @@
 - [node](http://nodeguide.com/style.html)
 - advice on coding [patterns](http://caolanmcmahon.com/posts/nodejs_style_and_structure/)
 
-## Version switchers
+## Profiling
 
-- [shell](creationix/nvm)
+- https://developer.atlassian.com/blog/2015/10/profiling-node-apps
 
 ## Maintenance
 
