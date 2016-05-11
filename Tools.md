@@ -79,6 +79,8 @@ Todo:
 
 - http://learnvimscriptthehardway.stevelosh.com/chapters/42.html
 
+- vim-based slideshow: https://github.com/jclulow/vtmc
+
 ### ctags
 
 - ctags has new options, try them
