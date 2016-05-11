@@ -88,6 +88,10 @@ streams, useful modules (careful attention to error handling):
 
 ## Performance
 
+- http://yunong.io/2015/11/23/generating-node-js-flame-graphs/
+
+- https://strongloop.com/strongblog/tips-optimizing-slow-code-in-nodejs/
+
 - Move try-catch to separate function to keep entire function from being
   deoptimized.
 - Use string concatenation instead of joining an array of strings.
@@ -219,6 +223,7 @@ oh that sort of stuff
 - how to compile js to see what it looks like?
 - [Breaking V8 Changes](https://docs.google.com/a/strongloop.com/document/d/1g8JFi8T_oAE_7uAri7Njtig7fKaPDfotU6huOa1alds/edit)
 - <https://developers.google.com/v8/get_started>
+- <https://chromium.googlesource.com/v8/v8/+/master/docs/using_git.md>
 
 - An isolate is a VM instance with its own heap.
 - A local handle is a pointer to an object. All V8 objects are accessed using
@@ -335,3 +340,45 @@ https://github.com/thlorenz/traceviewify#screenshots
   dump.handles();
   dump.requests();
 ```
+
+
+@fadi could you point to the js api used in chrome to get events? and is it targeted to go in v8, or just the trace_event.h c++ API?
+
+https://codereview.chromium.org/827993003/patch/20001/30008
+
+@sam, in the doc there is another CL for chrome
+The original doc shared by nduca
+
+https://github.com/johnmccutchan/adb_trace
+
+https://docs.google.com/document/d/1CvAClvFfyA5R-PhYUmn5OOQtYMH4h6I0nSsKchNAySU/edit
+
+https://codereview.chromium.org/707273005/
+
+@fadi: in above I don't see any api, wherein in javascript, you can recover the trace events that have been added
+fair enough, so it could be first consumer to register wins
+
+https://github.com/chrisa/node-dtrace-provider/blob/master/dtrace_provider.cc#L116
+
+from nduca: https://code.google.com/p/chromium/codesearch#chromium/src/base/trace_event/trace_event_impl.cc&q=trace_event_impl&sq=package:chromium&l=1995
+
+trace_event.h
+
+event_tracing.cc
+
+what version of v8 is a stable version of the trace_event system targeted for?
+not sure at the moment
+
+https://github.com/iojs/io.js/issues/877
+
+https://docs.google.com/a/strongloop.com/document/d/1CvAClvFfyA5R-PhYUmn5OOQtYMH4h6I0nSsKchNAySU
+
+https://codereview.chromium.org/827993003
+
+https://code.google.com/p/chromium/codesearch#chromium/src/base/trace_event/&q=trace_event&sq=package:chromium&type=cs
+
+https://docs.google.com/a/strongloop.com/document/d/1l0N1B4L4D94andL1BY39Rs_yXU8ktJBrKbt9EvOb-Oc/edit#heading=h.3hymw1suafwo
+
+https://github.com/iojs/io.js/issues/671#issuecomment-74737098
+
+https://docs.google.com/a/strongloop.com/document/d/1_ApOMt03xHVkaGpTEPMDIrtkjXOzg3Hh4ZcyfhvMHx4
