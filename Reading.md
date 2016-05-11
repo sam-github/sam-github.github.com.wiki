@@ -6,6 +6,8 @@
 
 ## Read queue
 
+- https://drboolean.gitbooks.io/mostly-adequate-guide/content/
+- http://www.capitalone.io/blog/contrasting-enterprise-nodejs-frameworks/
 - https://nodesource.com/blog/nsolid-enterprise-node-finally
 - https://nodesource.com/blog/cpp-addons-for-nodejs-v4
 - http://www.toptal.com/nodejs/debugging-memory-leaks-node-js-applications
@@ -44,6 +46,7 @@
 - https://github.com/thlorenz/docme
 - https://github.com/indutny/sticky-session
 
+- http://promise-nuggets.github.io/
 - faster promises without closures:
   - https://github.com/iojs/io.js/issues/11#issuecomment-77744014
 - http://nginx.com/blog/microservices-at-netflix-architectural-best-practices/
@@ -77,6 +80,7 @@
 
 ### streams
 
+- http://maxogden.com/node-streams.html
 - https://github.com/dominictarr/event-stream
 - http://blog.risingstack.com/functional-reactive-programming-with-the-power-of-nodejs-streams
 - https://github.com/substack/stream-handbook
@@ -92,6 +96,8 @@
 
 ### es6/7
 
+- http://ponyfoo.com/articles/es6-promises-in-depth
+- http://www.2ality.com/2015/09/well-known-symbols-es6.html
 - https://6to5.org
 - http://www.w3.org/2001/tag/doc/promises-guide#always-return-promises
 - http://www.2ality.com/2015/01/es6-strings.html
