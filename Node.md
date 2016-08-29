@@ -123,6 +123,23 @@ Mem leaks:
 
 ## Tips and Tricks
 
+
+The "EPERM" error can result from two conditions:
+
+* The user genuinely has no access to the file that NPM is trying to manipulate. I think that is very unlikely in this case.
+
+* When npm tries to move or delete the file, it's open by another process. In most cases this happens because some background process temporarily opens the file for some reason - typically this would be a virus scanner, a synchronization service (e.g. dropbox) or an indexing service (e.g. the windows built-in one).
+
+The rest applies to the second hypothesis:
+
+* NPM's solution to  dealing with EPERM errors on windows is to retry a couple of times and then give up. It does that not in a very smart way (it retries essentially in a tight loop) which may cause starvation of the process that's holding the file open, especially on slower machines. A solution may be to set a timer and retry after some time has elapsed, as was proposed in https://github.com/npm/npm/issues/12059. Another solution might be to simply keep retrying for a bit longer.
+
+* The easiest way to test this is to install a separate copy of npm in the user's home dir, patch that up, and invoke this copy (node npm-cli.js) to install APIC.
+
+* In order to find out what process is interfering, I recomment using Process Monitor (https://technet.microsoft.com/en-us/sysinternals/processmonitor.aspx). Make it capture all file system activity (by all processes) while npm runs. After npm stops (fails), stop logging events, and then search list of events for the filename that caused the error (the one that appeared in the error message), and you should be able to see whether/which other processes were interfering.
+
+- Bert
+
 - https://code.google.com/p/v8/wiki/JavaScriptStackTraceApi
 - [v8 version info](https://gist.github.com/domenic/aca7774a5d94156bfcc1)
 
