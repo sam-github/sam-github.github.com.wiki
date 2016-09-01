@@ -86,6 +86,12 @@ streams, useful modules (careful attention to error handling):
 - async to step
 - loopback error handling: https://gist.github.com/pulkitsinghal/82e659ca4b56bc1b4b2c
 
+## Zones/CLS
+
+- https://docs.google.com/presentation/d/1H3E2ToJ8VHgZS8eS6bRv-vg5OksObj5wv6gyzJJwOK0/edit#slide=id.p
+- https://github.com/tc39/ecma262/pull/473
+
+
 ## Performance
 
 - http://yunong.io/2015/11/23/generating-node-js-flame-graphs/
