@@ -90,6 +90,7 @@ streams, useful modules (careful attention to error handling):
 
 - https://docs.google.com/presentation/d/1H3E2ToJ8VHgZS8eS6bRv-vg5OksObj5wv6gyzJJwOK0/edit#slide=id.p
 - https://github.com/tc39/ecma262/pull/473
+- http://blog.trevnorris.com/2015/02/asyncwrap-tutorial-introduction.html
 
 
 ## Performance
