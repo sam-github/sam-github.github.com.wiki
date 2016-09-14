@@ -225,11 +225,6 @@ Maybe good, too.
 
 ## Libraries
 
-### Node
-
-- [extended asserts](http://chaijs.com/api/assert/)
-- [tap](https://github.com/isaacs/node-tap)
-
 ### Crypto
 
 - axTLS <http://sourceforge.net/p/axtls/code/229/tree/>
