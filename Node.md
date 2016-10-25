@@ -11,6 +11,38 @@
 
 - https://developer.atlassian.com/blog/2015/10/profiling-node-apps
 
+### StrongLoop DevOps tooling
+
+- https://strongloop.com/strongblog/how-to-heap-snapshots/
+- https://strongloop.com/node-js/node-js-performance-tips/
+
+### IBM tooling
+
+IBM NodeReport (FFDC for Node.js):
+- https://github.com/nodejs/nodereport/
+- [blog](https://developer.ibm.com/node/2016/08/18/nodereport-first-failure-data-capture-for-node-js/)
+
+IBM Health Center
+- [blog](https://www.ibm.com/developerworks/community/blogs/sxa/entry/node_monitoring_with_ibm_healthcenter?lang=en)
+
+
+#### Eclipse addons
+
+Not sure how to install these.
+
+- [IDDE core dump analysis](http://www.ibm.com/developerworks/library/wa-ibm-node-enterprise-dump-debug-sdk-nodejs-trs/index.html)
+- [Garbage Collection and Memory Visualizer (GCMV)for node --trace_gc output](https://marketplace.eclipse.org/content/ibm-monitoring-and-diagnostic-tools-garbage-collection-and-memory-visualizer-gcmv)
+
+### Google Chrome DevTools
+
+- https://developers.google.com/web/tools/chrome-devtools/rendering-tools/js-execution
+- https://developers.google.com/web/tools/chrome-devtools/memory-problems/heap-snapshots#view_snapshots
+
+### WebStorm V8 Profiler (GUI for v8-profiler)
+
+- https://www.jetbrains.com/help/webstorm/2016.2/v8-cpu-and-memory-profiling.html
+
+
 ## Maintenance
 
 - node.js
