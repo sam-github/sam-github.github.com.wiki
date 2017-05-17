@@ -6,6 +6,39 @@
 
 ## Read queue
 
+- streams: https://github.com/nodejs/docs/issues/25#issuecomment-125698852
+
+- http://www.nearform.com/nodecrunch/developer-initiates-io-operation-wont-believe-happens-next/
+
+- https://security.googleblog.com/2016/12/announcing-oss-fuzz-continuous-fuzzing.html
+- http://baturin.org/docs/iproute2/
+- https://lwn.net/Articles/710310/
+- https://lwn.net/Articles/710534/
+- http://tinyclouds.org/iocp-links.html
+- https://github.com/strongloop/strong-supervisor/pull/212
+- https://blog.risingstack.com/node-js-at-scale-understanding-node-js-event-loop
+- https://blog.risingstack.com/node-js-at-scale-node-js-garbage-collection/
+- https://developer.ibm.com/node/2016/08/15/exploring-node-js-core-dumps-using-the-llnode-plugin-for-lldb
+- http://www.nearform.com/nodecrunch/sematext-guest-post-pino-fastest-node-js-logger-production
+- https://github.com/strongloop-forks/ln
+- http://www.aosabook.org/en/posa/parsing-xml-at-the-speed-of-light.html
+
+- https://gist.github.com/bnoordhuis/767cc6acbb9c648fd86d 
+- http://blog.risingstack.com/node-js-best-practices-part-2
+- https://gist.github.com/piscisaureus/ae5cd11424671f458b40
+- https://github.com/lloyd/node-toobusy
+- https://github.com/janinko/ghprb
+- https://npmjs.org/package/up-time
+- https://github.com/sam-github/libnet/pull/58
+- https://www.npmjs.com/package/mdast
+- https://github.com/sam-github/libnet/issues/46
+- https://github.com/strongloop-internal/scrum-cs/issues/334#issuecomment-137592097
+- spike on slc cli: https://github.com/strongloop-internal/scrum-nodeops/issues/667
+- http://prometheus.io/
+
+
+- https://asafdav2.github.io/2017/node-js-timers
+- https://www.bignerdranch.com/blog/asyncing-feeling-about-javascript-generators/
 - https://drboolean.gitbooks.io/mostly-adequate-guide/content/
 - http://www.capitalone.io/blog/contrasting-enterprise-nodejs-frameworks/
 - https://nodesource.com/blog/nsolid-enterprise-node-finally
@@ -58,6 +91,8 @@
 - https://www.youtube.com/watch?v=jeBPYLJ2_Yc
 - https://semaphoreci.com/community/tutorials/how-to-deploy-node-js-applications-with-capistrano
 
+## docker
+- https://community.risingstack.com/using-docker-swarm-for-deploying-nodejs-microservices
 
 ## Linux
 
@@ -96,6 +131,7 @@
 
 ### es6/7
 
+- http://es2015generators.com/
 - http://ponyfoo.com/articles/es6-promises-in-depth
 - http://www.2ality.com/2015/09/well-known-symbols-es6.html
 - https://6to5.org

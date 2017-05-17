@@ -1,4 +1,5 @@
-# Node and Javascript
+
+https://v8project.blogspot.ca/
 
 ## Code style
 
@@ -6,10 +7,6 @@
 - [google](http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml)
 - [node](http://nodeguide.com/style.html)
 - advice on coding [patterns](http://caolanmcmahon.com/posts/nodejs_style_and_structure/)
-
-## Profiling
-
-- https://developer.atlassian.com/blog/2015/10/profiling-node-apps
 
 ### StrongLoop DevOps tooling
 
@@ -24,6 +21,14 @@ IBM NodeReport (FFDC for Node.js):
 
 IBM Health Center
 - [blog](https://www.ibm.com/developerworks/community/blogs/sxa/entry/node_monitoring_with_ibm_healthcenter?lang=en)
+
+https://www.ibm.com/blogs/bluemix/2015/07/how-to-analyze-performance-in-bluemix/
+
+https://developer.ibm.com/node/2016/09/27/advances-in-core-dump-debugging-for-node-js
+
+https://scottfrees.com/ebooks/nodecpp/
+
+https://community.risingstack.com/using-buffers-node-js-c-plus-plus
 
 
 #### Eclipse addons
@@ -72,8 +77,12 @@ git shortlog -n -s
 
 ## Streams
 
+- https://github.com/mscdex/httpolyglot
+
 streams, useful modules (careful attention to error handling):
 
+- pump... does it really handle errors?
+- https://github.com/maxogden/mississippi
 - duplexify
 - end-of-stream:
   - http request end/close: end won't happen if client errors (it will come
@@ -127,6 +136,70 @@ streams, useful modules (careful attention to error handling):
 
 ## Performance
 
+
+- https://github.com/mafintosh/why-is-node-running
+- http://blog.codeship.com/understanding-garbage-collection-in-node-js
+
+Absorb or record Netflix talk:
+- graph error rate - supervisor would need to publish
+- graph request latencies - agent has these?
+- npm install -g json daggr; also quantize
+- vasync: netflix likes the observability
+- restify:
+  - prints out the `req.timers`, with times for each middleware handler
+  - request capture stream, captures everything at trace level and above. IFF
+    there is an error, the entire log is dumped, otherwise its discarded
+- memory leaks are hard, they get 2-3 a year, and they take about a week to
+  find, they use mdb to backtrack to find who refs and object. also, they know
+  they have a mem leak right away... ?! from graphs
+- api.netflix.com, all the micro-services bound together
+- mem tracking: gcore PID on linux, scp to a solaris vm, run mdb... restify
+  author knows how, can ask
+
+
+- http://www.technology-ebay.de/the-teams/mobile-de/blog/nodejs-real-world
+
+- https://strongloop.com/strongblog/tips-optimizing-slow-code-in-nodejs
+
+- https://github.com/strongloop/loopback-boot/issues/167
+
+  I could try to fix, using Ben's perf trick.
+
+- http://www.brendangregg.com/blog/2016-07-13/llnode-nodejs-memory-leak-analysis.html
+
+- https://developer.ibm.com/node/2016/06/28/future-directions-for-diagnostics-in-node-js-production-environments/
+
+- https://sandstorm.io/news/2016-09-30-fiber-bomb-debugging-story
+
+- http://www.slideshare.net/GireeshPunathil/follow-your-code-node-tracing
+
+So "netstat -tnlp" could be replaced with "ss -tnlp".
+lsof -i tcp -s tcp:listen
+More or less what you're looking for as well?
+Or without nss port name resolution or hostname resolution:
+lsof -nPi tcp -s tcp:listen
+
+- https://developer.atlassian.com/blog/2015/10/profiling-node-apps
+
+- load and perf test TPS
+  - See: https://groups.google.com/forum/#!msg/strongloop/kipdjPsTiFs/gvcwlvErow8J
+- florence has v8 perf info
+- how to use perf: Andreas node perf test
+- how to use v8 profile
+- how to debug js performance
+- promise performance: bluebird faster?
+- tick processor reading: `--trace-opt --trace-deopt --trace-inlining --code-comments`
+- strace -c!
+- try to profile LB... can I make it faster?
+- idle: https://github.com/nodejs/io.js/pull/2324
+
+- http://techblog.netflix.com/2015/12/debugging-nodejs-in-production.html
+
+- debugging deep dive: http://nodeup.com/onehundredthirteen
+
+
+- https://github.com/vhf/v8-bailout-reasons
+
 - http://yunong.io/2015/11/23/generating-node-js-flame-graphs/
 
 - https://strongloop.com/strongblog/tips-optimizing-slow-code-in-nodejs/
@@ -159,6 +232,11 @@ Mem leaks:
 
     add link to node.js "optimization" section
 
+lsof -i tcp -s tcp:listen
+More or less what you're looking for as well?
+Or without nss port name resolution or hostname resolution:
+lsof -nPi tcp -s tcp:listen
+
 
 ## Tips and Tricks
 
@@ -171,11 +249,25 @@ The "EPERM" error can result from two conditions:
 
 The rest applies to the second hypothesis:
 
-* NPM's solution to  dealing with EPERM errors on windows is to retry a couple of times and then give up. It does that not in a very smart way (it retries essentially in a tight loop) which may cause starvation of the process that's holding the file open, especially on slower machines. A solution may be to set a timer and retry after some time has elapsed, as was proposed in https://github.com/npm/npm/issues/12059. Another solution might be to simply keep retrying for a bit longer.
+* NPM's solution to  dealing with EPERM errors on windows is to retry a couple
+  of times and then give up. It does that not in a very smart way (it retries
+  essentially in a tight loop) which may cause starvation of the process that's
+  holding the file open, especially on slower machines. A solution may be to set
+  a timer and retry after some time has elapsed, as was proposed in
+  https://github.com/npm/npm/issues/12059. Another solution might be to simply
+  keep retrying for a bit longer.
 
-* The easiest way to test this is to install a separate copy of npm in the user's home dir, patch that up, and invoke this copy (node npm-cli.js) to install APIC.
+* The easiest way to test this is to install a separate copy of npm in the
+  user's home dir, patch that up, and invoke this copy (node npm-cli.js) to
+  install APIC.
 
-* In order to find out what process is interfering, I recomment using Process Monitor (https://technet.microsoft.com/en-us/sysinternals/processmonitor.aspx). Make it capture all file system activity (by all processes) while npm runs. After npm stops (fails), stop logging events, and then search list of events for the filename that caused the error (the one that appeared in the error message), and you should be able to see whether/which other processes were interfering.
+* In order to find out what process is interfering, I recomment using Process
+  Monitor
+  (https://technet.microsoft.com/en-us/sysinternals/processmonitor.aspx). Make
+  it capture all file system activity (by all processes) while npm runs. After
+  npm stops (fails), stop logging events, and then search list of events for the
+  filename that caused the error (the one that appeared in the error message),
+  and you should be able to see whether/which other processes were interfering.
 
 - Bert
 
@@ -347,6 +439,8 @@ https://www.npmjs.com/package/transaction-tracer
 https://www.npmjs.com/package/async-listener
 https://github.com/Raynos/leaked-handles
 https://github.com/thlorenz/traceviewify#screenshots
+
+https://github.com/mafintosh/why-is-node-running
 
 ```
   var dump = {

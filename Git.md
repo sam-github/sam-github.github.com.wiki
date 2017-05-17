@@ -1,5 +1,13 @@
 # Git Notes
 
+git setup utils:
+  - pr pulling: https://gist.github.com/piscisaureus/3342247
+
+## Node
+
+git log --all --grep='...'
+git branch --contains SHA
+
 http://chimera.labs.oreilly.com/books/1230000000561/ch06.html#refrep
 
 ## Incoming
@@ -190,6 +198,8 @@ to graft them together, using git graft, or cherry-picking.
 ## Stick development histories together
 
 See <http://newartisans.com/2008/04/diving-into-git/#unique-entry-id-65>
+
+http://gitolite.com/archived/grafting.html
 
 ## git replace
 
