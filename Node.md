@@ -136,6 +136,7 @@ streams, useful modules (careful attention to error handling):
 
 ## Performance
 
+- easy flamechart generation: https://github.com/davidmarkclements/0x
 
 - https://github.com/mafintosh/why-is-node-running
 - http://blog.codeship.com/understanding-garbage-collection-in-node-js
