@@ -139,6 +139,7 @@ streams, useful modules (careful attention to error handling):
 
 - https://github.com/mafintosh/why-is-node-running
 - http://blog.codeship.com/understanding-garbage-collection-in-node-js
+- https://www.nearform.com/blog/node-js-is-getting-a-new-v8-with-turbofan/
 
 Absorb or record Netflix talk:
 - graph error rate - supervisor would need to publish
