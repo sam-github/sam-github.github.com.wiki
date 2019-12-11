@@ -1,0 +1,12 @@
+font: consolas
+x font: terminus
+? font: dina  bitmap, might be easier on my eyes
+? font: ohsnap  bitmap
+x font: roboto mono
+~ font: input
+x font: Anonymous Pro
+font: code new roman
+font: Inconsolata-g
+font: Fantasque Sans Mono
+
+
