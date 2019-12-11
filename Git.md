@@ -10,6 +10,10 @@ git branch --contains SHA
 
 http://chimera.labs.oreilly.com/books/1230000000561/ch06.html#refrep
 
+script to gmail mute unread?
+- http://lyzidiamond.com/posts/github-notifications-google-script
+
+
 ## Incoming
 
 https://www.blossom.io/

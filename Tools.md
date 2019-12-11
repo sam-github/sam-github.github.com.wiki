@@ -91,6 +91,9 @@ Todo:
 
 - http://sourceforge.net/projects/passwordsafe/
 
+pass:
+- https://www.passwordstore.org/ 
+
 ### Crypto
 
 - https://www.howsmyssl.com/

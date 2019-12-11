@@ -1,5 +1,10 @@
+https://nodesource.com/blog/node-js-performance-monitoring-part-3-debugging-the-event-loop
 
 https://v8project.blogspot.ca/
+https://github.com/v8/v8.dev/blob/45872b0dd2f59ce9ac2d0cf7bbbceb9fa452a87c/src/docs/embed.md
+
+
+https://github.com/tomato42/tlsfuzzer
 
 ## Code style
 
@@ -12,6 +17,10 @@ https://v8project.blogspot.ca/
 
 - https://strongloop.com/strongblog/how-to-heap-snapshots/
 - https://strongloop.com/node-js/node-js-performance-tips/
+
+### module search
+
+- https://github.com/Nohmapp/npm-introspect
 
 ### IBM tooling
 
@@ -46,6 +55,10 @@ Not sure how to install these.
 ### WebStorm V8 Profiler (GUI for v8-profiler)
 
 - https://www.jetbrains.com/help/webstorm/2016.2/v8-cpu-and-memory-profiling.html
+
+### http
+
+- https://www.npmjs.com/package/stoppable
 
 
 ## Maintenance
@@ -121,6 +134,8 @@ streams, useful modules (careful attention to error handling):
     - <http://tech.pro/tutorial/1669/21-javascript-parts-i-struggle-to-remember->
 - http://www.slideshare.net/MattSergeant/rails2-node
 
+- https://github.com/lirantal/awesome-nodejs-security
+
 ## Modules
 
 - sinon
@@ -133,10 +148,43 @@ streams, useful modules (careful attention to error handling):
 - https://github.com/tc39/ecma262/pull/473
 - http://blog.trevnorris.com/2015/02/asyncwrap-tutorial-introduction.html
 
+## uv/eventloop
+
+- lag and idle, become clear on the terms
+- low lag, high idle, either an efficient app, or one that has a bottlneck in the next hopt
+  - symptom may be people blaming node for not responding well, but its not its fault
+    - https://medium.com/the-node-js-collection/timing-is-everything-6d43fc9fd416
+    - https://nodesource.com/blog/node-js-performance-monitoring-part-one-the-metrics-to-monitor
+    - https://nodesource.com/blog/node-js-performance-monitoring-part-3-debugging-the-event-loop
+
 
 ## Performance
 
+XXX http://www.brendangregg.com/perf.html
+- watch the videos
+- http://www.brendangregg.com/blog/2014-09-17/node-flame-graphs-on-linux.html
+- https://github.com/brendangregg/perf-tools/blob/master/examples/cachestat_example.txt
+
+- https://www.npmjs.com/package/0x
+
+- https://github.com/mcollina/autocannon
+
+- study: load tests:
+  - ab
+  - gor: https://github.com/bobthecow/gor
+  - k6: https://k6.io/
+
+- olegas/node-event-loop-monitor: uses async hooks to monitor loop - this is possible?
+
+- bretcope/node-gc-profiler
+
 - easy flamechart generation: https://github.com/davidmarkclements/0x
+  - perf record node app.js
+  - node --prof app.js
+  - 0x -o app.js
+
+- llnode node -c core
+  - https://github.com/nodejs/llnode
 
 - https://github.com/mafintosh/why-is-node-running
 - http://blog.codeship.com/understanding-garbage-collection-in-node-js
@@ -185,10 +233,6 @@ lsof -nPi tcp -s tcp:listen
 
 - load and perf test TPS
   - See: https://groups.google.com/forum/#!msg/strongloop/kipdjPsTiFs/gvcwlvErow8J
-- florence has v8 perf info
-- how to use perf: Andreas node perf test
-- how to use v8 profile
-- how to debug js performance
 - promise performance: bluebird faster?
 - tick processor reading: `--trace-opt --trace-deopt --trace-inlining --code-comments`
 - strace -c!
@@ -362,37 +406,6 @@ what does spawnSync have to do with that?
 tjfontaine: the tick processor script calls some d8-specific functions to spawn nm
 oh that sort of stuff
 ```
-
-
-## C++ API
-
-- <http://izs.me/v8-docs/classv8_1_1Object.html>
-- https://code.google.com/p/v8/
-- v0.11 has v8: '3.25.30', v8/v8.git is at: ?
-- Building: <https://code.google.com/p/v8/wiki/BuildingWithGYP>
-- how to compile js to see what it looks like?
-- [Breaking V8 Changes](https://docs.google.com/a/strongloop.com/document/d/1g8JFi8T_oAE_7uAri7Njtig7fKaPDfotU6huOa1alds/edit)
-- <https://developers.google.com/v8/get_started>
-- <https://chromium.googlesource.com/v8/v8/+/master/docs/using_git.md>
-
-- An isolate is a VM instance with its own heap.
-- A local handle is a pointer to an object. All V8 objects are accessed using
-handles, they are necessary because of the way the V8 garbage collector works.
-- A handle scope can be thought of as a container for any number of handles. When
-youve finished with your handles, instead of deleting each one individually you
-can simply delete their scope.
-- `Local<...>`, ... go into a HandleScope, for auto-dispose?
-- A context is an execution environment that allows separate, unrelated,
-JavaScript code to run in a single instance of V8. You must explicitly specify
-the context in which you want any JavaScript code to be run.
-
-- <https://developers.google.com/v8/embed>
-
-Handle is base, from that are Local (go in HandleScope), and Persistent
-(manually managed scope). Constructors (String::New) seem to return Locals.
-
-`return Local<Array>();` ... seems to do exactly what you are not supposed
-to do... whats up?
 
 
 ## tracing
