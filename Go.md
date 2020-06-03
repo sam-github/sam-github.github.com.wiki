@@ -1,5 +1,35 @@
 # Go
 
+### go projects
+
+wtf:
+- wtf encryption, https://github.com/wtfutil/wtf/issues/517
+
+- multi-ctx, try it: https://github.com/wtfutil/wtf/issues/809
+  - KUBECONTROL doesn't work?
+
+
+promclient:
+XXX this means context is not passed everywhere... fix it?
+- https://godoc.org/github.com/prometheus/client_golang/prometheus/promhttp#HandlerOpts
+// applied if Timeout is 0 or negative. Note that with the current
+// implementation, reaching the timeout simply ends the HTTP requests as
+// described above (and even that only if sending of the body hasn't
+// started yet), while the bulk work of gathering all the metrics keeps
+// running in the background (with the eventual result to be thrown
+// away). Until the implementation is improved, it is recommended to
+// implement a separate timeout in potentially slow Collectors.
+
+
+
+
+graceful shutdown?
+- https://gist.githubusercontent.com/wayneashleyberry/ecf6c40d80e95ab299f0c0a772b4c554/raw/b08476d8768870f95f868622fbdfcb46234acbf4/main.go
+- https://medium.com/over-engineering/graceful-shutdown-with-go-http-servers-and-kubernetes-rolling-updates-6697e7db17cf
+  - should stop saying "ready" on /ready!
+    - The readiness probes on those running pods should start failing as they
+      are not accepting new traffic, but only closing any open connections
+
 https://thanos.io/contributing/coding-style-guide.md/
 
 https://tpaschalis.github.io/goroutines-size/

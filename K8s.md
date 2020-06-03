@@ -1,5 +1,60 @@
 # Kubernetes
 
+- Use "RED" metrics
+  - err rate: code!=2xx -- express as percent of total rate
+  - req rate: code==2xx -- display by endpoint, aggregate, and per pod
+  - req latency: code==2xx -- ... (requires histogram w/ bucketing)
+- Prometheus:
+  - err rate
+    `sum (rate(http_request_duration_seconds_count{job="shortd",code!~"^2.*"}[10s]))`
+    ` / sum (rate(http_request_duration_seconds_count{job="shortd"}[10s]))`
+    - not sure if by handler works with `/` because my handler always succeed
+      or fail
+    `sum by(handler)(rate(http_request_duration_seconds_count{job="shortd",code!~"^2.*"}[10s])dd)`
+    ` / sum by(handler) (rate(http_request_duration_seconds_count{job="shortd"}[10s]))`
+  - req rate
+    `sum by(handler)(rate(http_request_duration_seconds_count{job="shortd",code=~"^2.*"}[10s]))`
+    - use 1m more reasonable in production
+  - duration (...) -- uses histogram of durations
+  - build queries for the above, examples all described at:
+    - see: https://alex.dzyoba.com/blog/go-prometheus-service/
+- Grafana:
+  - how to run the prometheus docker image:
+    - https://medium.com/@gsisimogang/instrumenting-golang-server-in-5-min-c1c32489add3
+    - instrumentation example is a bit crap
+
+
+
+- good article:
+  - https://povilasv.me/prometheus-go-metrics/
+    - describes a bit what the metrics mean, and how collected
+  - https://alex.dzyoba.com/blog/go-prometheus-service/
+    - google SRE: linked to above, read it
+    - red method: ditto
+    - 4 golden signals:
+      1. Traffic or Request Rate
+      2. Errors
+      3. Latency or Duration of the requests
+      4. Saturation
+  - https://www.weave.works/blog/of-metrics-and-middleware/
+  - https://prometheus.io/docs/practices/histograms/#quantiles
+  - top-level route name... add as label:
+    https://github.com/weaveworks/common/blob/master/middleware/instrument.go#L43
+    don't want every one, just the top-level
+  - https://github.com/go-swagger/go-swagger/issues/1120#issuecomment-419577629
+>  One of the other drawbacks of Summaries is that they cannot be combined
+>  together, because quantiles cannot be averaged. Therefore, Summaries should
+>  only be used for metrics that make sense at an individual instance level
+>  (e.g. garbage collection times) or if the service in question is only going
+>  to have a single instance.
+- https://blog.pvincent.io/2017/12/prometheus-blog-series-part-2-metric-types/
+
+
+  Our recommended onboarding path for Kubernetes is still minikube, kubectl run,
+  and then maybe start playing with the Prometheus Operator to monitor the app
+  you deployed with kubectl run.
+
+
 ## Operators
 
 * Operator pattern:
