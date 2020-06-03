@@ -81,6 +81,12 @@ Todo:
 
 - vim-based slideshow: https://github.com/jclulow/vtmc
 
+
+### kscreen
+
+- kscreen-doctor
+- kscreen-console config
+
 ### ctags
 
 - ctags has new options, try them

@@ -3,6 +3,9 @@ openssl ciphers -s -v ; to print ciphers by ciphersuite spec
 try mkcert:
 - https://github.com/FiloSottile/mkcert#installation
 
+tls test utility:
+- https://github.com/drwetter/testssl.sh
+
 
 # TLS1.3
 

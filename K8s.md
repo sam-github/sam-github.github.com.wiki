@@ -1,25 +1,105 @@
 # Kubernetes
 
+## Operators
 
-- https://building.echo.co.uk/microservices-opinions-and-advice/
-  - good go advice, save it
-  - specific advice on log vs trace...
-  - Prometheus / Zipkin / Grafana - our holy trinity of monitoring
+* Operator pattern:
+  https://kubernetes.io/docs/concepts/extend-kubernetes/operator/
+* Operator SDK: https://github.com/operator-framework/operator-sdk Enables
+  developers to build Operators based on their expertise without requiring
+  knowledge of Kubernetes API complexities.
+* Operator Lifecycle Manager:
+  https://github.com/operator-framework/operator-lifecycle-manager Oversees
+  installation, updates, and management of the lifecycle of all of the Operators
+  (and their associated services) running across a Kubernetes cluster.
+* Registry for Operators: https://operatorhub.io/
+
+
+
+## X-Request-ID HowTo
+
+- Should be set at ingress, much infrastructure will do automatically.
+- Value is 20-128 alphanumerical characters and the symbols +, =, / and -
+- Sometimes its a UUID, but not always
+- Can be used by Tracing
+  - https://www.envoyproxy.io/docs/envoy/v1.6.0/intro/arch_overview/tracing
+
+docker-compose emulation:
+- https://codeburst.io/replicate-kubernetes-ingress-locally-with-docker-compose-2872e650af6b
+
+### Go HTTP middleware (fallback if not set at ingress)
+
+- https://github.com/zenazn/goji/blob/master/web/middleware/request_id.go
+
+### Vanilla Nginx
+
+- https://www.nginx.com/blog/application-tracing-nginx-plus/
+
+### ingress-nginx
+
+Using a ConfigMap, or an annotation, add header value:
+      X-Request-ID: $req_id
+
+- `$req_id` is an ingress-nginx specific value set to the incoming ID if it has
+  one, generated if it does not. Defined in nginx.tmpl:
+- https://github.com/kubernetes/ingress-nginx/blob/e5aaf1563931db5a2e9d1715ede801fe2eb8c588/rootfs/etc/nginx/template/nginx.tmpl#L305-L312
+
+#### set with ConfigMap
+
+Applying a custom header (generic):
+- https://github.com/kubernetes/ingress-nginx/tree/master/docs/examples/customization/custom-headers#custom-headers
+
+#### set with Annotation
+
+      nginx.ingress.kubernetes.io/configuration-snippet: |
+        more_set_headers "Request-Id: $req_id";
+- https://github.com/kubernetes/ingress-nginx/blob/c60ed24f4b3f57541adcc14671d606968b58e4ba/docs/user-guide/annotations.md#configuration-snippet
+
+      apiVersion: networking.k8s.io/v1beta1
+      kind: Ingress
+      metadata:
+	name: nginx-configuration-snippet
+	annotations:
+	  nginx.ingress.kubernetes.io/configuration-snippet: |
+	    more_set_headers "X-Request-Id: $req_id";
+- https://github.com/kubernetes/ingress-nginx/blob/master/docs/examples/customization/configuration-snippets/ingress.yaml
+
+
+## object formats
+
+- ingress: https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.16/#ingress-v1beta1-networking-k8s-io
+
+##
+
+XXX https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md
+XXX http://github.com/kubernetes-sigs/apiserver-builder-alpha/blob/master/docs/concepts/api_building_overview.md
+XXX https://kubernetes.io/docs/tasks/access-kubernetes-api/custom-resources/custom-resource-definitions/
+
+
+https://blog.tilt.dev/2019/08/21/why-does-developing-on-kubernetes-suck.html
+
+https://github.com/vmware-tanzu/octant
+https://github.com/pulumi/kubespy
+https://github.com/astefanutti/kubebox
+https://docs.tilt.dev/faq.html#q-how-do-i-set-up-tilt-to-use-microk8s
+https://www.bluematador.com/blog/kubernetes-events-explained
+
+https://docs.tilt.dev/choosing_clusters.html
+- microk8s:
+   XXX what does this do?
+sudo microk8s.kubectl config view --flatten > ~/.kube/microk8s-config && \
+KUBECONFIG=~/.kube/microk8s-config:~/.kube/config kubectl config view --flatten > ~/.kube/temp-config && \
+mv ~/.kube/temp-config ~/.kube/config && \
+kubectl config use-context microk8s
+- kind: XXX maybe faster than microk8s?
+  - https://kind.sigs.k8s.io/
+- k3d/k3s: very fast!
+
+
+- https://www.datadoghq.com/blog/go-logging/#implement-a-standard-logging-interface
 
 https://github.com/labstack/echo
 - don't like the non-core api signatures, but read its setup, see what there is
   to learn
-
-other boilerplate project structure?
-- https://github.com/karlkeefer/pngr/blob/master/golang/errors/errors.go
-- https://github.com/jordan-wright/http-boilerplate/blob/master/cmd/boilerplate/main.go
-- https://lets-go.alexedwards.net/sample/02.00-foundations.html
-- https://peter.bourgon.org/go-best-practices-2016/#repository-structure
-- https://github.com/jordan-wright/http-boilerplate
-- https://github.com/golang-standards/project-layout
-- https://github.com/takama/k8sapp
-
-
 
 kubectl run --image=cloudhero/fakelogs fakelogs
 
@@ -65,6 +145,11 @@ XXX Docker EXPOSE in Dockerfile not get used by kube?
 defined generator:
 - https://kubernetes.io/docs/reference/kubectl/conventions/#generators
 
+
+## docker-compose
+
+Can use instead of K8s, but might need to setup Ingress:
+- https://github.com/jwilder/nginx-proxy/blob/master/README.md#docker-compose
 
 ## Digital Ocean
 
@@ -240,7 +325,7 @@ microk8s.status --wait-ready
 snap alias microk8s.kubectl kubectl
  -or-
 microk8s.kubectl config view --raw > $HOME/.kube/config
-microk8s.enable dns registry
+microk8s.enable dns
 
 # sets back to default
 sudo microk8s.reset --destroy-storage
@@ -811,4 +896,7 @@ https://www.replex.io/blog/how-to-install-access-and-add-heapster-metrics-to-the
 
 Overview: microk8s.kubectl cluster-info
 
+## helm
 
+- https://github.com/alexellis/helm3-expressjs-tutorial
+- https://www.digitalocean.com/community/tutorials/how-to-install-software-on-kubernetes-clusters-with-the-helm-package-manager

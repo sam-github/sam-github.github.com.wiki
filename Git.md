@@ -1,19 +1,5 @@
 # Git Notes
 
-git setup utils:
-  - pr pulling: https://gist.github.com/piscisaureus/3342247
-
-## Node
-
-git log --all --grep='...'
-git branch --contains SHA
-
-http://chimera.labs.oreilly.com/books/1230000000561/ch06.html#refrep
-
-script to gmail mute unread?
-- http://lyzidiamond.com/posts/github-notifications-google-script
-
-
 ## Incoming
 
 https://www.blossom.io/
@@ -25,6 +11,17 @@ read all these:
     status.submodulesummary
 
     submodule.*
+
+## Node
+
+git log --all --grep='...'
+git branch --contains SHA
+
+http://chimera.labs.oreilly.com/books/1230000000561/ch06.html#refrep
+
+script to gmail mute unread?
+- http://lyzidiamond.com/posts/github-notifications-google-script
+
 
 ## Git books
 
@@ -58,6 +55,12 @@ work flows.
   - [cli](https://github.com/github-flow/github-flow) for gh flow... note it supports
     rebasing feature branches off of master, `git hub-feature update`.
 
+
+## CLI reminders
+
+- git grep -p/git diff -W: show surrounding function context
+- switch vs restore vs checkout: https://github.blog/2019-08-16-highlights-from-git-2-23/
+
 ## Github Specifics
 
 - Manipulating the repo purely in the
@@ -69,6 +72,9 @@ work flows.
 - [github pages workflow](http://oli.jp/2011/github-pages-workflow/)
 
 ### pull requests are all in branches
+
+git setup utils:
+  - pr pulling: https://gist.github.com/piscisaureus/3342247
 
 Fetch stanza in .git/config is:
     

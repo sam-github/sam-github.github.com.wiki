@@ -1,4 +1,18 @@
-setup/tools:
+# Go
+
+https://thanos.io/contributing/coding-style-guide.md/
+
+https://tpaschalis.github.io/goroutines-size/
+
+https://gbws.io/articles/instrumentation-in-go/
+
+https://nullprogram.com/blog/2018/06/10/
+
+https://eli.thegreenplace.net/2020/optional-json-fields-in-go/
+
+
+
+## setup/tools:
 - go.md: example: https://github.com/fatih/vim-go-tutorial/blob/master/vimrc#L125
 - https://github.com/w0rp/ale - good for js too?
 - https://github.com/fatih/gomodifytags
@@ -9,18 +23,58 @@ setup/tools:
 - go test -race
 - https://github.com/myitcv/gobin useful?
 
-https://medium.com/rungo/anatomy-of-modules-in-go-c8274d215c16
+## tools package pattern
+- https://github.com/go-modules-by-example/index/blob/master/010_tools/README.md
+- https://github.com/golang/go/wiki/Modules#how-can-i-track-tool-dependencies-for-a-module
 
-http client:
-- https://medium.com/@nate510/don-t-use-go-s-default-http-client-4804cb19f779
+## args and env
 
-https://github.com/valyala/fasthttp
-- optim tips: https://github.com/valyala/fasthttp#fasthttp-best-practices
-- https://github.com/valyala/fasthttp#tricks-with-byte-buffers
-- https://godoc.org/github.com/valyala/fasthttp/reuseport
+- https://github.com/spf13/pflag - posix syntax, no env mapping
+- https://github.com/kouhin/envflag - go syntax, env mapping
 
+## grpc
 
-errors:
+- protoc: system install, it depends on C libs
+  - aptitude install protobuf-compiler
+  - apk update && apk add protoc
+- protoc-gen-go: go install
+  - go get -u github.com/golang/protobuf/protoc-gen-go
+
+Conventions:
+- https://developers.google.com/protocol-buffers/docs/style
+- .proto in ./api/, or ./api/vX/
+- `//go:generate protoc -I .../api --go_out=plugins=grpc:.../api .../api/api.proto`
+- to make `go get` work, commit compiler output
+- go import: google.golang.org/grpc
+- https://jbrandhorst.com/post/grpc-errors/
+
+Metadata:
+- https://github.com/grpc/grpc-go/blob/master/Documentation/grpc-metadata.md
+
+Tools:
+- https://github.com/uber/prototool
+- https://github.com/pseudomuto/protoc-gen-doc
+- https://github.com/ckaznocha/protoc-gen-lint
+
+Testing:
+- https://google.golang.org/grpc/test/bufconn
+- example: https://stackoverflow.com/questions/42102496/testing-a-grpc-service
+  - ... or shorty
+
+Middleware aka "interceptors":
+- https://github.com/grpc-ecosystem/go-grpc-middleware/tree/master/logging/zap
+
+## Parser-generators
+
+- yacc: https://godoc.org/golang.org/x/tools/cmd/goyacc
+- PEG: https://github.com/mna/pigeon
+
+## Logging
+
+- uber/zap
+- github.com/go-logr/logr ... which can use zap as its log dest
+
+## errors:
 - https://godoc.org/golang.org/x/xerrors
 - https://godoc.org/golang.org/x/sync/errgroup
 - https://www.digitalocean.com/community/tutorials/creating-custom-errors-in-go
@@ -42,20 +96,41 @@ errors:
 
 ## Research:
 
-- sqlx allows scan a sql.db query row into a struct, try it out
+- https://encore.dev/blog/advanced-go-concurrency
 
+- https://pace.dev/blog/2018/05/09/how-I-write-http-services-after-eight-years
+
+- try GODEBUG
+
+https://eli.thegreenplace.net/2020/graceful-shutdown-of-a-tcp-server-in-go/
+
+- https://www.efekarakus.com/golang/2019/12/29/working-with-interfaces-in-go.html
+
+XXX net/http/pprof
+  https://medium.com/@arash.cordi/how-we-optimized-our-dns-server-using-go-tools-d753e1a5e709
+XXX https://golang.org/pkg/expvar/
+  - add some app specific metrics
+
+XXX rewrite using workgroups, or context?
+- https://dave.cheney.net/practical-go/presentations/qcon-china.html#_never_start_a_goroutine_without_knowning_when_it_will_stop
+
+XXX https://coreos.com/blog/introducing-operator-framework
+XXX typo: https://github.com/coreos/prometheus-operator/blob/53cee6376f5f7c45a2ff8a15a60dd342eb662ddc/cmd/operator/main.go#L96
+XXX try the prometheus operator...
+
+- sqlx allows scan a sql.db query row into a struct, try it out
 
 - http middleware:
   - https://github.com/urfave/negroni
   - chi vs gorilla?
     - https://github.com/go-chi/chi looks really nice for REST!
 
-
 - https://golang.org/pkg/net/http/#Hijacker for going to or from tcp?
   - write example code
 
 - https://golang.org/pkg/net/http/#Server.Shutdown
   - https://www.alexsears.com/2019/10/fun-with-concurrency-in-golang/
+
 ## 
 
 Projects, get involved?
@@ -110,7 +185,9 @@ https://github.com/uber-go/guide/blob/master/style.md
 example of app with integration testing:
 - https://semaphoreci.com/community/tutorials/building-and-testing-a-rest-api-in-go-with-gorilla-mux-and-postgresql
 
-packages:
+## modules:
+
+- https://blog.golang.org/v2-go-modules - not really good advice... :-(
 XXX https://blog.golang.org/migrating-to-go-modules
 XXX https://medium.com/@adiach3nko/package-management-with-go-modules-the-pragmatic-guide-c831b4eaaf31
 XXX https://www.digitalocean.com/community/tutorials/how-to-write-packages-in-go
@@ -118,6 +195,7 @@ XXX https://www.digitalocean.com/community/tutorials/how-to-write-packages-in-go
 testing:
 - https://medium.com/@povilasve/go-advanced-tips-tricks-a872503ac859
 - https://github.com/davecgh/go-spew
+- https://medium.com/@taowen/go-test-coverage-for-multi-package-project-d4f36f2b573a
 
 Best practices:
 https://github.com/dominikh/go-tools
@@ -253,7 +331,24 @@ its child, which should be reasonably portable, even to Windows
 - https://github.com/golang/go/blob/master/src/cmd/go/internal/base/base.go#L159-L170
 
 
+## Boilerplate
+
+- https://github.com/karlkeefer/pngr/blob/master/golang/errors/errors.go
+- https://github.com/jordan-wright/http-boilerplate/blob/master/cmd/boilerplate/main.go
+- https://lets-go.alexedwards.net/sample/02.00-foundations.html
+- https://peter.bourgon.org/go-best-practices-2016/#repository-structure
+- https://github.com/jordan-wright/http-boilerplate
+- https://github.com/golang-standards/project-layout
+- https://github.com/takama/k8sapp
+- https://github.com/gilcrest/go-api-basic
+
+
+
+## Concurrency in Go
+
 XXX  "Concurrency in Go" (~/Downloads pdf)
+
+## ....
 
 XXX https://github.com/Pungyeon/clean-go-article
 XXX https://dave.cheney.net/2013/04/30/curious-channels
@@ -272,9 +367,25 @@ XXX read https://golang.org/pkg/strings/
 XXX https://golang.org/doc/
 
 
-- https://www.youtube.com/watch?v=pBHFE4AJKU0
-- https://www.youtube.com/watch?v=srI1VsRDytw
-- https://worldwideadventurers.bandcamp.com/album/adventure-stories-volume-ii-pirates
-- https://www.youtube.com/watch?v=pfjVAu7s6k8
+## Archive
+
+Advice:
+- https://dave.cheney.net/practical-go/presentations/qcon-china.html
+- https://medium.com/rungo/anatomy-of-modules-in-go-c8274d215c16
+- https://medium.com/@nate510/don-t-use-go-s-default-http-client-4804cb19f779
+- https://building.echo.co.uk/microservices-opinions-and-advice/
+  - specific advice on log vs trace...
+  - Prometheus / Zipkin / Grafana - our holy trinity of monitoring
+- Walk-throughs:
+  - Node.js: https://github.com/danielfm/prometheus-for-developers
+  - Go: https://alex.dzyoba.com/blog/go-prometheus-service/, slightly
+    out of date, promclient's APIs have changed slightly.
+  - [Go production app](https://blog.gopheracademy.com/advent-2017/kubernetes-ready-service/)
 
 
+Tools:
+
+- https://github.com/valyala/fasthttp
+  - optim tips: https://github.com/valyala/fasthttp#fasthttp-best-practices
+  - https://github.com/valyala/fasthttp#tricks-with-byte-buffers
+  - https://godoc.org/github.com/valyala/fasthttp/reuseport
