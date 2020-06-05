@@ -1,7 +1,6 @@
 # Go
 
 https://leanpub.com/12fa-docker-golang
-https://leanpub.com/api-foundations
 
 ### go projects
 
