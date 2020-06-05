@@ -1,6 +1,7 @@
 # Go
 
-https://scene-si.org/2020/05/29/waiting-on-goroutines/
+https://leanpub.com/12fa-docker-golang
+https://leanpub.com/api-foundations
 
 ### go projects
 
