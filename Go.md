@@ -2,6 +2,9 @@
 
 https://leanpub.com/12fa-docker-golang
 
+
+https://blog.carlmjohnson.net/post/2020/go-cli-how-to-and-advice/
+
 ### go projects
 
 wtf:
