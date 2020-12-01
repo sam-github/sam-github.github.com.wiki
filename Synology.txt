@@ -1,0 +1,1 @@
+sudo mount -t cifs //serverURL/NAS01Shared --verbose -o username=sam,password=bar,sec=ntlm,vers=1.0 /mnt/share

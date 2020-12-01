@@ -1,5 +1,12 @@
 # Go
 
+- go help module-get
+- https://itnext.io/golang-error-handling-best-practice-a36f47b0b94c
+
+https://www.dropbox.com/s/ktpqgw14065pumq/AG%20-%20J%20Amsterdam%20-%20Working%20with%20Errors.pdf?dl=0 
+
+https://go101.org/article/channel-use-cases.html
+
 https://leanpub.com/12fa-docker-golang
 
 https://github.com/dave/courtney

@@ -1,5 +1,7 @@
 # Docker
 
+https://unixism.net/2020/06/containers-the-hard-way-gocker-a-mini-docker-written-in-go/
+
 
 add to docker notes:
 https://jdlm.info/articles/2019/09/06/lessons-building-node-app-docker.html
