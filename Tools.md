@@ -1,5 +1,9 @@
 # Notes on Tools
 
+## sent - text based presentation software
+
+- https://tools.suckless.org/sent/
+
 ## Keymappings
 
 - caps-lock:
