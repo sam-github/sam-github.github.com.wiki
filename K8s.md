@@ -54,6 +54,9 @@
   and then maybe start playing with the Prometheus Operator to monitor the app
   you deployed with kubectl run.
 
+## (Un)Graceful Shutdown
+
+- https://philpearl.github.io/post/k8s_ingress/
 
 ## Operators
 
