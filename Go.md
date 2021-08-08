@@ -1,5 +1,19 @@
 # Go
 
+    # with libc
+    sudo cgcreate -t katco:katco -a katco:katco -g memory:goplsgroup
+    sudo cgset -r memory.limit_in_bytes=$((8*1024*1024*1024)) goplsgroup
+    # in emacs init
+    (setq lsp-auto-guess-root t ; to translate emacs's concept of a project into a
+    gopls project (without this, gopls went from freezing my laptop to crashing)
+	    lsp-clients-go-server "cgexec"
+		    lsp-clients-go-server-args (list "-g" "memory:/goplsgroup"
+		    "gopls"))
+
+    while pidof gopls; do ps -C gopls v; sleep 1; done; dmesg | grep oom_reaper
+
+loov/goda - dep tracking inside a monorepo, output to dot, and other?
+
 - go help module-get
 - https://itnext.io/golang-error-handling-best-practice-a36f47b0b94c
 
