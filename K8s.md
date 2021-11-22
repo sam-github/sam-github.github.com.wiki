@@ -10,7 +10,7 @@
     ` / sum (rate(http_request_duration_seconds_count{job="shortd"}[10s]))`
     - not sure if by handler works with `/` because my handler always succeed
       or fail
-    `sum by(handler)(rate(http_request_duration_seconds_count{job="shortd",code!~"^2.*"}[10s])dd)`
+    `sum by(handler)(rate(http_request_duration_seconds_count{job="shortd",code!~"^2.*"}[10s]))`
     ` / sum by(handler) (rate(http_request_duration_seconds_count{job="shortd"}[10s]))`
   - req rate
     `sum by(handler)(rate(http_request_duration_seconds_count{job="shortd",code=~"^2.*"}[10s]))`
@@ -23,7 +23,7 @@
     - https://medium.com/@gsisimogang/instrumenting-golang-server-in-5-min-c1c32489add3
     - instrumentation example is a bit crap
 
-
+-- consistently report rate as ops/min? ops/hour?
 
 - good article:
   - https://povilasv.me/prometheus-go-metrics/
