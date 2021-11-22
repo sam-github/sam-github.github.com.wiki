@@ -1,5 +1,13 @@
 # Go
 
+https://github.com/DataDog/go-profiler-notes/blob/main/guide/README.md
+
+https://www.alexedwards.net/blog/which-go-router-should-i-use
+
+https://dmitryfrank.com/articles/mocking_time_in_go
+
+
+
     # with libc
     sudo cgcreate -t katco:katco -a katco:katco -g memory:goplsgroup
     sudo cgset -r memory.limit_in_bytes=$((8*1024*1024*1024)) goplsgroup
@@ -11,6 +19,8 @@
 		    "gopls"))
 
     while pidof gopls; do ps -C gopls v; sleep 1; done; dmesg | grep oom_reaper
+
+https://github.com/dave/courtney
 
 loov/goda - dep tracking inside a monorepo, output to dot, and other?
 
