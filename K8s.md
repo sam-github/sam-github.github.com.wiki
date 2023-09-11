@@ -1,5 +1,7 @@
 # Kubernetes
 
+https://kind.sigs.k8s.io/
+
 - Use "RED" metrics
   - err rate: code!=2xx -- express as percent of total rate
   - req rate: code==2xx -- display by endpoint, aggregate, and per pod

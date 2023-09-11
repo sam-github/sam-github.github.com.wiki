@@ -22,5 +22,3 @@ sudo sysctl -w net.ipv6.conf.lo.disable_ipv6=1
 - https://itsfoss.com/disable-ipv6-ubuntu-linux/
   - made the gifs on the page show up instantly, weird, but no change
     to dns
-
-
